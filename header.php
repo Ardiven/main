@@ -50,28 +50,28 @@
     <div class="relative flex h-16 items-center justify-between">
       <!-- Kiri: Logo dan Brand -->
       <div class="flex flex-1 items-center">
-        <div class="flex items-center">
+        <a class="flex items-center" href="index.php">
           <img src="http://localhost/tps-new/assets/img/tps.png" height="30" width="30" class="rounded" />
           <h1 class="flex items-center pl-3 font-bold text-sm sm:block">Tim Petra Sinergi</h1>
-        </div>
+        </a>
       </div>
 
       <!-- Kanan: Link navigasi desktop -->
-      <div class="hidden sm:flex ml-auto">
+      <div class="hidden lg:flex ml-auto">
         <div class="flex space-x-4">
-          <a href="astor/absensi/absensi.php" class="rounded-md hover:bg-gray-900 px-3 py-2 text-sm text-[#f68b1f] font-medium hover:text-white">presensi LEG</a>
-          <a href="login.php" class="rounded-md px-3 py-2 text-sm font-medium text-[#f68b1f] hover:bg-gray-700 hover:text-white">Home</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-gray-700 hover:text-white">Biodata</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-gray-700 hover:text-white">Daftar KTB</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-gray-700 hover:text-white">Kegiatan</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-gray-700 hover:text-white">Pendaftaran</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-gray-700 hover:text-white">F.A.Q</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-dark hover:bg-gray-700 hover:text-white">Login</a>
+          <a href="astor/absensi/absensi.php" class="rounded-md hover:bg-[#f68b1f] px-3 py-2 text-sm text-[#f68b1f] font-medium hover:text-white">presensi LEG</a>
+          <a href="login.php" class="rounded-md px-3 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Home</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Daftar KTB</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Kegiatan</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Pendaftaran</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">F.A.Q</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium bg-[#f68b1f] text-white hover:scale-115 transition-transform duration-300">Login</a>
         </div>
       </div>
 
       <!-- Mobile Menu Button (HARUS di dalam .relative.flex) -->
-      <div class="flex sm:hidden ml-auto">
+      <div class="flex lg:hidden ml-auto">
         <button type="button" id="mobile-menu-button" class="relative inline-flex items-center justify-center rounded-md p-2 hover:bg-gray-700 hover:text-white focus:ring-2 focus:ring-white focus:outline-none focus:ring-inset">
           <span class="sr-only">Open main menu</span>
           <!-- Hamburger icon -->
