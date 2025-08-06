@@ -11,10 +11,10 @@ if (mysqli_num_rows($qry) == 0) {
 	$query = mysqli_query($con, "SELECT * FROM maba WHERE id_kelompok = " . $_POST['kelompok'] . " ORDER BY nrp");
 	while ($row = mysqli_fetch_assoc($query)) {
 		$output .= '<tr class="">
-		<td class ="text-xl text-center border-r border-l border-orange-300 px-4 py-4">' . $i++ . '</td>
-		<td id="nama" class ="text-xl border-r border-l border-orange-300 px-4 py-4">' . $row["nama"] . '</td>
-		<td id="nrp" class ="text-xl border-r border-l border-orange-300 px-4 py-4">' . $row["nrp"] . '</td>
-		<td class ="text-xl border-r border-l border-orange-300 px-4 py-4">
+		<td class ="lg:text-2xl md:text-xl  sm:text-md text-xs text-center border-r border-l border-orange-300 px-4 py-4">' . $i++ . '</td>
+		<td id="nama" class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-4 py-4 max-w-[100px] sm:max-w-screen truncate overflow-hidden whitespace-nowrap" title="' . $row["nama"] . '">' . $row["nama"] . '</td>
+		<td id="nrp" class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-4 py-4 max-w-[100px] sm:max-w-screen truncate overflow-hidden whitespace-nowrap">' . $row["nrp"] . '</td>
+		<td class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-1 sm:px-4 py-4 ">
 		<div class="flex justify-center items-center">
 			<div class="flex justify-center items-center bg-[#FCDD79] py-1 px-2 rounded w-fit">
 				<select name="' . $row["nrp"] . '" class="form-control">
@@ -25,6 +25,7 @@ if (mysqli_num_rows($qry) == 0) {
 				</select>
 			</div>
 		</div>
+		
 		</td>
 		
 		</tr>';
@@ -37,10 +38,10 @@ if (mysqli_num_rows($qry) == 0) {
 	while ($row = mysqli_fetch_assoc($query)) {
 		$absen = mysqli_fetch_assoc(mysqli_query($con, "SELECT * FROM absen_eeg WHERE nrp_maba = '" . $row['nrp'] . "' AND materi = " . $_POST['sesi']));
 		$output .= '<tr>
-		<td class ="text-2xl text-center border-r border-l border-orange-300 px-4 py-4">' . $i++ . '</td>
-		<td id="nama" class ="text-2xl border-r border-l border-orange-300 px-4 py-4">' . $row["nama"] . '</td>
-		<td id="nrp" class ="text-2xl border-r border-l border-orange-300 px-4 py-4">' . $row["nrp"] . '</td>
-		<td class ="text-2xl border-r border-l border-orange-300 px-4 py-4 text-center">' . $absen["status"] . '</td>
+		<td class ="lg:text-2xl md:text-xl  sm:text-md text-xs text-center border-r border-l border-orange-300 px-4 py-4">' . $i++ . '</td>
+		<td id="nama" class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-4 py-4 max-w-[100px] sm:max-w-screen truncate overflow-hidden whitespace-nowrap" title="' . $row["nama"] . '">' . $row["nama"] . '</td>
+		<td id="nrp" class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-4 py-4 max-w-[100px] sm:max-w-screen truncate overflow-hidden whitespace-nowrap">' . $row["nrp"] . '</td>
+		<td class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 text-center sm:px-4 py-4 ">' . $absen["status"] . '</td>
 		</tr>';
 	}
 
