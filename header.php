@@ -38,13 +38,10 @@
     <script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/fixedcolumns/3.3.1/js/dataTables.fixedColumns.min.js"></script>
     <script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/buttons/1.5.6/js/buttons.html5.min.js"></script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap" rel="stylesheet">
 
   <!-- <link href="assets/css/style.css" rel="stylesheet"> -->
 </head>
-<body class="bg-white">
+<body class="bg-white font-['Plus_Jakarta_Sans']">
 <nav class="sticky top-0 z-50 bg-white shadow-md">
   <div class="mx-auto h-16 max-w-8xl px-2 sm:px-6 lg:px-8">
     <div class="relative flex h-16 items-center justify-between">
