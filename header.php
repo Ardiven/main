@@ -151,33 +151,17 @@
             }
         });
 
-        // Profile dropdown toggle for mobile
-        const profileButton = document.getElementById('profile-button');
-        const profileMenu = document.getElementById('profile-menu');
-
-        profileButton.addEventListener('click', function() {
-            profileMenu.classList.toggle('hidden');
-        });
-
-        // Profile dropdown toggle for desktop
-        const profileButtonDesktop = document.getElementById('profile-button-desktop');
-        const profileMenuDesktop = document.getElementById('profile-menu-desktop');
-
-        profileButtonDesktop.addEventListener('click', function() {
-            profileMenuDesktop.classList.toggle('hidden');
-        });
-
         // Close profile dropdown when clicking outside
-        document.addEventListener('click', function(e) {
-            // Mobile profile dropdown
-            if (!profileButton.contains(e.target) && !profileMenu.contains(e.target)) {
-                profileMenu.classList.add('hidden');
-            }
-            // Desktop profile dropdown
-            if (!profileButtonDesktop.contains(e.target) && !profileMenuDesktop.contains(e.target)) {
-                profileMenuDesktop.classList.add('hidden');
-            }
-        });
+        // document.addEventListener('click', function(e) {
+        //     // Mobile profile dropdown
+        //     if (!profileButton.contains(e.target) && !profileMenu.contains(e.target)) {
+        //         profileMenu.classList.add('hidden');
+        //     }
+        //     // Desktop profile dropdown
+        //     if (!profileButtonDesktop.contains(e.target) && !profileMenuDesktop.contains(e.target)) {
+        //         profileMenuDesktop.classList.add('hidden');
+        //     }
+        // });
 
         // Close mobile modal with Escape key
         document.addEventListener('keydown', function(e) {

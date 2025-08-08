@@ -1,113 +1,164 @@
 <?php
 require "../../connect.php";
 include "../../header.php";
+
+// Start session if not already started
 if (!isset($_SESSION)) {
     session_start();
 }
+
+// Session validation - uncomment these when ready to use
+// if (!isset($_SESSION['id_kelompok']) || $_SESSION['id_kelompok'] == 0) {
+//     header("location: http://tps.petra.ac.id/login.php");
+//     exit;
+// }
+// 
+// if (!isset($_SESSION['username']) || $_SESSION['jenis'] != "astor") {
+//     header("location: http://tps.petra.ac.id/login.php?illegal=0");
+//     exit;
+// }
+
+// For testing - remove these in production
 $_SESSION['id_kelompok'] = 1;
 $_SESSION['username'] = 'c14230245';
 
 function getSesi($con)
 {
     $output = '';
-    $getSesi = mysqli_query($con, "SELECT * FROM `jadwal_materi_eeg` WHERE status >0");
+    $getSesi = mysqli_query($con, "SELECT * FROM `jadwal_materi_eeg` WHERE status > 0 ORDER BY id");
+    
+    if (!$getSesi) {
+        return '<option value="">Error loading sessions</option>';
+    }
+    
     while ($row = mysqli_fetch_assoc($getSesi)) {
-        $output .= "<option  value='" . $row['id'] . "' >" . strtoupper($row['nama']) . "</option>";
+        $output .= "<option value='" . htmlspecialchars($row['id']) . "'>" . 
+                   htmlspecialchars(strtoupper($row['nama'])) . "</option>";
     }
     return $output;
 }
 ?>
-<html>
 
-<body>
-    <!-- Form Section -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Absensi LEG</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .file-display {
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
     <div class="container mx-auto my-3 px-4 sm:px-8 lg:px-12 max-w-full">
+        <!-- Header Section -->
         <div class="mb-6">
-            <p class="text-4xl sm:text-6xl lg:text-8xl font-bold text-[#F7AD1A] break-words">Halo!</p>
-            <p class="px-2 text-xl sm:text-2xl lg:text-3xl lg:font-bold text-[#6E5A30] break-words">Nama Panjang Astor</p>
-            <p class="text-[#6E5A30] px-2 break-words">lorem ipsum, quia dolor sit, amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt, ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+            <div class="text-4xl sm:text-6xl lg:text-8xl font-bold text-[#F7AD1A] break-words">Halo!</div>
+            <div class="px-2 text-xl sm:text-2xl lg:text-3xl lg:font-bold text-[#6E5A30] break-words">
+                <?php echo isset($_SESSION['username']) ? htmlspecialchars($_SESSION['username']) : 'Nama Astor'; ?>
+            </div>
+            <div class="text-[#6E5A30] px-2 break-words">
+                Silakan pilih materi dan isi data absensi mahasiswa baru dengan lengkap.
+            </div>
         </div>
         
         <form method="POST" enctype="multipart/form-data" id="theForm">
+            <!-- Session Selection -->
             <div class="text-center my-6">
                 <div class="relative inline-block w-full max-w-[371px]">
-                    <select id="sesi" class="text-[#6E5A30] appearance-none w-full h-[37px] bg-white border border-gray-300 px-4 pr-10 py-2 rounded shadow leading-tight focus:outline-none focus:shadow-outline text-center">
-                        <option hidden selected value="default">Pilih Materi</option>
+                    <select name="sesi" id="sesi" class="text-[#6E5A30] appearance-none w-full h-[37px] bg-white border border-gray-300 px-4 pr-10 py-2 rounded shadow leading-tight focus:outline-none focus:shadow-outline text-center" required>
+                        <option value="" selected>Pilih Materi</option>
                         <?php echo getSesi($con); ?>
                     </select>
-                    
                     <div class="pointer-events-none absolute inset-y-0 right-3 flex items-center text-gray-700">
                         ▼
                     </div>
                 </div>
             </div>
             
-           <div class="mt-4 overflow-x-auto min-w-full flex justify-center items-center">
-                    <table id="maba" class="min-w-max lg:min-h-96 w-full table-auto border-collapse border border-orange-300 text-sm text-left table-auto w-full ">
-                        <thead>
+            <!-- Student List Table -->
+            <div class="mt-4 overflow-x-auto min-w-full flex justify-center items-center" id="tableContainer" style="display: none;">
+                <table id="maba" class="min-w-max lg:min-h-96 w-full table-auto border-collapse border border-orange-300 text-sm text-left">
+                    <thead>
                         <tr>
                             <th class="px-2 py-2 lg:text-2xl md:text-xl sm:text-lg text-xs border border-orange-300 bg-[#FEE17F] text-center">No</th>
                             <th class="px-2 py-2 lg:text-2xl md:text-xl sm:text-lg text-xs border border-orange-300 bg-[#F7AD1A] text-center">Nama</th>
                             <th class="px-2 py-2 lg:text-2xl md:text-xl sm:text-lg text-xs border border-orange-300 bg-[#FEE17F] text-center">NRP</th>
                             <th class="px-2 py-2 lg:text-2xl md:text-xl sm:text-lg text-xs border border-orange-300 bg-[#F7AD1A] text-center">Keterangan</th>
                         </tr>
-                        </thead>
-                        <tbody id="list" class="space-y-6"></tbody>
-                    </table>
-                </div>
+                    </thead>
+                    <tbody id="list"></tbody>
+                </table>
+            </div>
 
-            <div class="font-bold text-sm md:text-base py-4">
+            <!-- Upload Instructions -->
+            <div class="font-bold text-sm md:text-base py-4" id="uploadInstructions" style="display: none;">
                 Upload file max. 2MB format jpg/png/pdf/rar/zip
             </div>
 
-            <!-- Upload sections -->
-            <div class="mb-4">
-                <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal LEG</span>
-                    <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
-                        Add File
-                    </button>
-                    <input type="file" class="hidden file-input" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" required>
-                    <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600 break-all"></div>
+            <!-- Upload Sections -->
+            <div id="uploadSections" style="display: none;">
+                <!-- Foto Awal LEG -->
+                <div class="mb-4">
+                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
+                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal LEG *</span>
+                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                            Add File
+                        </button>
+                        <input type="file" class="hidden file-input" name="fileToUploadStart" id="fileToUploadStart" 
+                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" required>
+                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                    </div>
                 </div>
-            </div>
 
-            <div class="mb-4">
-                <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir LEG</span>
-                    <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
-                        Add File
-                    </button>
-                    <input type="file" class="hidden file-input" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" required>
-                    <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600 break-all"></div>
+                <!-- Foto Akhir LEG -->
+                <div class="mb-4">
+                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
+                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir LEG *</span>
+                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                            Add File
+                        </button>
+                        <input type="file" class="hidden file-input" name="fileToUploadFinish" id="fileToUploadFinish" 
+                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" required>
+                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                    </div>
                 </div>
-            </div>
 
-            <div class="mb-4">
-                <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal Susulan LEG</span>
-                    <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
-                        Add File
-                    </button>
-                    <input type="file" class="hidden file-input" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
-                    <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600 break-all"></div>
+                <!-- Foto Awal Susulan LEG -->
+                <div class="mb-4">
+                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
+                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal Susulan LEG (Opsional)</span>
+                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                            Add File
+                        </button>
+                        <input type="file" class="hidden file-input" name="fileToUploadSusulanStart[]" 
+                               id="fileToUploadSusulanStart" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
+                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                    </div>
                 </div>
-            </div>
 
-            <div class="mb-4">
-                <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir Susulan LEG</span>
-                    <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
-                        Add File
-                    </button>
-                    <input type="file" class="hidden file-input" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
-                    <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600 break-all"></div>
+                <!-- Foto Akhir Susulan LEG -->
+                <div class="mb-4">
+                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
+                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir Susulan LEG (Opsional)</span>
+                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                            Add File
+                        </button>
+                        <input type="file" class="hidden file-input" name="fileToUploadSusulanFinish[]" 
+                               id="fileToUploadSusulanFinish" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
+                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                    </div>
                 </div>
             </div>
             
             <!-- Submit Button -->
-            <div class="flex justify-center py-8">
-                <button type="submit" name="input_data" id="input_data" class="bg-[#F7AD1A] text-white font-semibold py-4 px-4 rounded-xl w-full max-w-[367px] text-xl sm:text-3xl">
+            <div class="flex justify-center py-8" id="submitContainer" style="display: none;">
+                <button type="submit" name="input_data" id="input_data" 
+                        class="bg-[#F7AD1A] hover:bg-[#e69c15] text-white font-semibold py-4 px-4 rounded-xl w-full max-w-[367px] text-xl sm:text-3xl transition-colors">
                     Submit
                 </button>
             </div>
@@ -116,9 +167,10 @@ function getSesi($con)
 
     <script>
         document.addEventListener('DOMContentLoaded', function() {
+            // File upload functionality
             const uploadBoxes = document.querySelectorAll('.upload-box');
             
-            uploadBoxes.forEach((box, index) => {
+            uploadBoxes.forEach((box) => {
                 const addFileBtn = box.querySelector('.add-file-btn');
                 const fileInput = box.querySelector('.file-input');
                 const fileDisplay = box.querySelector('.file-display');
@@ -132,12 +184,19 @@ function getSesi($con)
                     const files = Array.from(e.target.files);
                     
                     if (files.length > 0) {
+                        // Check file size (2MB limit)
                         const invalidFiles = files.filter(file => file.size > 2 * 1024 * 1024);
                         if (invalidFiles.length > 0) {
-                            alert('Beberapa file melebihi batas 2MB');
+                            Swal.fire({
+                                icon: 'error', 
+                                title: 'Oops...', 
+                                text: 'Beberapa file melebihi batas 2MB. Silakan pilih file yang lebih kecil.'});
+                            e.target.value = '';
+                            fileDisplay.classList.add('hidden');
                             return;
                         }
                         
+                        // Display selected files
                         if (files.length === 1) {
                             fileDisplay.textContent = `Selected: ${files[0].name}`;
                         } else {
@@ -156,7 +215,8 @@ function getSesi($con)
         $(document).ready(function() {
             var ajaxCall;
             
-            const regis = function(formData) {
+            // Form submission
+            const submitForm = function(formData) {
                 if (ajaxCall != null) ajaxCall.abort();
 
                 ajaxCall = $.ajax({
@@ -164,18 +224,31 @@ function getSesi($con)
                     type: 'POST',
                     data: formData,
                     success: function(res) {
-                        console.log(formData);
-                        alert(res);
-                        if (res == "Pengisian presensi berhasil!"){
-                            document.location.href = 'assessment.php';
+                        if (res === "Pengisian presensi berhasil!") {
+                            Swal.fire({
+                                icon: 'success',
+                                title: 'Berhasil Melakukan Presensi',
+                                text: res
+                            }).then((result) => {
+                                if (result.isConfirmed) {
+                                    window.location.href = 'http://127.0.0.1/tps-new/';
+                                }
+                            });
                         } else {
+                            Swal.fire({
+                                icon: 'error',
+                                title: 'Gagal Melakukan Presensi',
+                                text: res
+                            });
                             $("#input_data").html("Submit");
-                            $("#input_data").css("pointer-events", "visible");
+                            $("#input_data").css("pointer-events", "auto");
                         }
                     },
-                    error: function(res) {
-                        console.log(res)
-                        document.location.href = 'absensi.php';
+                    error: function(xhr, status, error) {
+                        console.error('Error:', error);
+                        alert('Terjadi kesalahan saat mengirim data. Silakan coba lagi.');
+                        $("#input_data").html("Submit");
+                        $("#input_data").css("pointer-events", "auto");
                     },
                     cache: false,
                     contentType: false,
@@ -183,47 +256,88 @@ function getSesi($con)
                 });
             }
 
+            // Form submit handler
             $("#theForm").submit(function(e) {
                 e.preventDefault();
-                var formData = new FormData(this);
-                var c = confirm("Apakah validasi anda sudah benar?");
-                if (c) {
-                    $("#input_data").html("Submitting...");
-                    $("#input_data").css("pointer-events", "none");
-                    regis(formData);
+                
+                // Validate required fields
+                const sesi = $("#sesi").val();
+                if (!sesi) {
+                    Swal.fire({
+                        icon: 'error', 
+                        title: 'Oops...', 
+                        text: "Silakan pilih materi terlebih dahulu."
+                    });
+                    return;
                 }
-            });
+                
+                const startFile = $("#fileToUploadStart")[0].files[0];
+                const finishFile = $("#fileToUploadFinish")[0].files[0];
+                
+                if (!startFile || !finishFile) {
+                    Swal.fire({
+                        icon: 'error', 
+                        title: 'Oops...', 
+                        text:"Silakan upload foto awal dan foto akhir LEG."
 
-            $('#maba').prop('hidden', true);
-            $('#input_data').prop('hidden', true);
-            $('#sectable').prop('hidden', true);
-            $('#formastor').prop('hidden', true);
-
-            $('#sesi').change(function() {
-                $('#maba').prop('hidden', false);
-                $('#input_data').prop('hidden', false);
-                $('#sectable').prop('hidden', false);
-
-                var sesi = $(this).val();
-                var kelompok = <?= $_SESSION['id_kelompok']; ?>;
-                var dataku = "kelompok=" + kelompok + "&sesi=" + sesi;
-                $.ajax({
-                    url: 'absensi_ajax.php',
-                    type: 'POST',
-                    data: dataku,
-                    success: function(result) {
-                        if (result.b == "show") {
-                            $('#sectable').prop('hidden', true);
-                        } else {
-                            $('#sectable').prop('hidden', false);
-                        }
-                        $('#list').html(result.a);
-                    },
-                    error: function(res) {
-                        alert(res.statusText);
-                        $('#sectable').prop('hidden', true);
+                    });
+                    return;
+                }
+                
+                var formData = new FormData(this);
+                Swal.fire({
+                    icon: 'question', 
+                    title: 'Konfirmasi',
+                    text: "Apakah data yang Anda masukkan sudah benar?"
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        $("#input_data").html("Submitting...");
+                        $("#input_data").css("pointer-events", "none");
+                        submitForm(formData);
                     }
                 });
+            });
+
+            // Session change handler
+            $('#sesi').change(function() {
+                const sesiValue = $(this).val();
+                
+                if (sesiValue) {
+                    $('#tableContainer').show();
+                    $('#uploadInstructions').show();
+                    $('#uploadSections').show();
+                    $('#submitContainer').show();
+
+                    const kelompok = <?= $_SESSION['id_kelompok'] ?? 0; ?>;
+                    const requestData = {
+                        kelompok: kelompok,
+                        sesi: sesiValue
+                    };
+                    
+                    $.ajax({
+                        url: 'absensi_ajax.php',
+                        type: 'POST',
+                        data: requestData,
+                        dataType: 'json',
+                        success: function(result) {
+                            if (result && result.a) {
+                                $('#list').html(result.a);
+                            } else {
+                                $('#list').html('<tr><td colspan="4" class="text-center py-4">Tidak ada data mahasiswa</td></tr>');
+                            }
+                        },
+                        error: function(xhr, status, error) {
+                            console.error('AJAX Error:', error);
+                            alert('Gagal memuat data mahasiswa. Silakan coba lagi.');
+                            $('#list').html('<tr><td colspan="4" class="text-center py-4 text-red-500">Error memuat data</td></tr>');
+                        }
+                    });
+                } else {
+                    $('#tableContainer').hide();
+                    $('#uploadInstructions').hide();
+                    $('#uploadSections').hide();
+                    $('#submitContainer').hide();
+                }
             });
         });
     </script>
