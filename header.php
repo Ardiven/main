@@ -47,7 +47,7 @@
     <div class="relative flex h-16 items-center justify-between">
       <!-- Kiri: Logo dan Brand -->
       <div class="flex flex-1 items-center">
-        <a class="flex items-center" href="index.php">
+        <a class="flex items-center hover:scale-105 transition-transform duration-300" href="index.php">
           <img src="http://localhost/tps-new/assets/img/tps.png" height="30" width="30" class="rounded" />
           <h1 class="flex items-center pl-3 font-bold text-sm sm:block">Tim Petra Sinergi</h1>
         </a>
@@ -56,14 +56,14 @@
       <!-- Kanan: Link navigasi desktop -->
       <div class="hidden lg:flex ml-auto">
         <div class="flex space-x-4">
-          <a href="astor/absensi/absensi.php" class="rounded-md hover:bg-[#f68b1f] px-3 py-2 text-sm text-[#f68b1f] font-medium hover:text-white">presensi LEG</a>
+          <a href="astor/absensi/absensi.php" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">presensi LEG</a>
           <a href="login.php" class="rounded-md px-3 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Home</a>
           <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
           <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Daftar KTB</a>
           <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Kegiatan</a>
           <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Pendaftaran</a>
           <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">F.A.Q</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium bg-[#f68b1f] text-white hover:scale-115 transition-transform duration-300">Login</a>
+          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium bg-[#f68b1f] text-white hover:scale-110 transition-transform duration-300">Login</a>
         </div>
       </div>
 

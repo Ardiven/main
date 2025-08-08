@@ -81,7 +81,7 @@ function getSesi($con)
             </div>
             
             <!-- Student List Table -->
-            <div class="mt-4 overflow-x-auto min-w-full flex justify-center items-center" id="tableContainer" style="display: none;">
+            <div class="mt-4 overflow-x-auto min-w-full flex justify-center items-center pb-8" id="tableContainer" style="display: none;">
                 <table id="maba" class="min-w-max lg:min-h-96 w-full table-auto border-collapse border border-orange-300 text-sm text-left">
                     <thead>
                         <tr>
@@ -96,7 +96,7 @@ function getSesi($con)
             </div>
 
             <!-- Upload Instructions -->
-            <div class="font-bold text-sm md:text-base py-4" id="uploadInstructions" style="display: none;">
+            <div class="font-bold text-sm md:text-4xl py-8" id="uploadInstructions" style="display: none;">
                 Upload file max. 2MB format jpg/png/pdf/rar/zip
             </div>
 
@@ -151,6 +151,60 @@ function getSesi($con)
                         <input type="file" class="hidden file-input" name="fileToUploadSusulanFinish[]" 
                                id="fileToUploadSusulanFinish" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
                         <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="selfAssesment" style="display: none;">
+                <div class="py-6">
+                    <div class="font-bold text-sm md:text-4xl py-4">Self Assesment</div>
+                    <div class="text-sm md:text-base">lorem ipsum, quia dolor sit, amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt, ut labore et dolore magnam aliquam quaerat voluptatem. </div>
+                </div>
+                <div>
+                    <div class="py-2">
+                        Bagaimana LEG mu hari ini?
+                    </div>
+                    <div class="text-sm md:text-base py-1">
+                        <textarea 
+                            name="no1" 
+                            id="no1" 
+                            class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
+                            placeholder="Suasana diskusi di kelas & respon Maba di LEG hari ini"></textarea>
+
+                    </div>
+                    <div class="text-sm md:text-base py-1">
+                        <textarea 
+                            name="no1" 
+                            id="no1" 
+                            class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
+                            placeholder="Persiapan pribadimu sebelum LEG"></textarea>
+
+                    </div>
+                </div>
+                <div>
+                    <div class="py-2">
+                        Apa ada kendala ynag kamu hadapi hari ini?
+                    </div>
+                    <div class="text-sm md:text-base py-1">
+                        <textarea 
+                            name="no1" 
+                            id="no1" 
+                            class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
+                            placeholder=""></textarea>
+
+                    </div>
+                </div>
+                <div>
+                    <div class="py-2">
+                        Bagaimana materi ini membantu kamu secara personal?
+                    </div>
+                    <div class="text-sm md:text-base py-1">
+                        <textarea 
+                            name="no1" 
+                            id="no1" 
+                            class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
+                            placeholder=""></textarea>
+
                     </div>
                 </div>
             </div>
@@ -307,6 +361,7 @@ function getSesi($con)
                     $('#uploadInstructions').show();
                     $('#uploadSections').show();
                     $('#submitContainer').show();
+                    $('#selfAssesment').show();
 
                     const kelompok = <?= $_SESSION['id_kelompok'] ?? 0; ?>;
                     const requestData = {
