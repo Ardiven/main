@@ -27,12 +27,6 @@ if (!isset($_SESSION['username']) || empty($_SESSION['username'])) {
     exit;
 }
 
-// For production, uncomment this validation
-// if ($_SESSION['jenis'] != "astor") {
-//     echo "Akses ditolak. Anda bukan astor.";
-//     exit;
-// }
-
 // Validate required POST data
 if (!isset($_POST['sesi']) || empty($_POST['sesi'])) {
     echo "Sesi tidak dipilih. Silakan pilih materi terlebih dahulu.";

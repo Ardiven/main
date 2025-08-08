@@ -65,7 +65,7 @@ function getSesi($con)
         <div class="mb-6">
             <div class="text-4xl sm:text-6xl lg:text-8xl font-bold text-[#F7AD1A] break-words">Halo!</div>
             <div class="px-2 text-xl sm:text-2xl lg:text-3xl lg:font-bold text-[#6E5A30] break-words">
-                <?php echo isset($_SESSION['username']) ? htmlspecialchars($_SESSION['username']) : 'Nama Astor'; ?>
+                <?php echo isset($_SESSION['nama']) ? htmlspecialchars($_SESSION['nama']) : 'Astor'; ?>
             </div>
             <div class="text-[#6E5A30] px-2 break-words">
                 Silakan pilih materi dan isi data absensi mahasiswa baru dengan lengkap.
@@ -274,7 +274,6 @@ function getSesi($con)
     <script>
         $(document).ready(function() {
             var ajaxCall;
-            
             // Form submission
             const submitForm = function(formData) {
                 if (ajaxCall != null) ajaxCall.abort();
@@ -285,19 +284,52 @@ function getSesi($con)
                     data: formData,
                     success: function(res) {
                         if (res === "Pengisian presensi berhasil!") {
+                            assessmentForm(formData);
+                        } else {
+                            Swal.fire({
+                                icon: 'error',
+                                title: 'Oops...',
+                                text: res
+                            });
+                            $("#input_data").html("Submit");
+                            $("#input_data").css("pointer-events", "auto");
+                        }
+                    },
+                    error: function(xhr, status, error) {
+                        console.error('Error:', error);
+                        Swal.fire({'title': 'Oops...', 'text': status, 'icon': 'error', 'confirmButtonText': 'OK'});
+                        $("#input_data").html("Submit");
+                        $("#input_data").css("pointer-events", "auto");
+                    },
+                    cache: false,
+                    contentType: false,
+                    processData: false
+                });
+            }
+
+            const assessmentForm = function(formData) {
+                if (ajaxCall != null) ajaxCall.abort();
+
+                ajaxCall = $.ajax({
+                    url: "assessment_submit.php",
+                    type: 'POST',
+                    data: formData,
+                    success: function(res) {
+                        if (res === "Berhasil") {
                             Swal.fire({
                                 icon: 'success',
-                                title: 'Berhasil Melakukan Presensi',
-                                text: res
+                                title: 'Berhasil',
+                                text: 'Terima kasih Astor untuk pelayanan hari ini. God Bless You 🫶'
                             }).then((result) => {
                                 if (result.isConfirmed) {
                                     window.location.href = 'http://127.0.0.1/tps-new/';
                                 }
                             });
                         } else {
+                            console.log(res);
                             Swal.fire({
                                 icon: 'error',
-                                title: 'Gagal Melakukan Presensi',
+                                title: 'Gagal Mengisi Assessment',
                                 text: res
                             });
                             $("#input_data").html("Submit");
@@ -373,6 +405,7 @@ function getSesi($con)
                                 $("#input_data").html("Submitting...");
                                 $("#input_data").css("pointer-events", "none");
                                 submitForm(formData);
+                                
                             }
                         });
                     }else if (result.isDenied) {
@@ -393,7 +426,7 @@ function getSesi($con)
                             if (result.isConfirmed) {
                                 $("#input_data").html("Submitting...");
                                 $("#input_data").css("pointer-events", "none");
-                                submitForm(formData);
+                                assessmentForm(formData);
                             }
                         });
                     }
