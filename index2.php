@@ -61,7 +61,7 @@
 <body class="font-sans text-text-primary">
     
     <!-- Hero Section -->
-    <section id="hero" class="w-full relative overflow-hidden pt-36 pb-24 hero-skew">
+    <section id="hero_old" class="w-full relative overflow-hidden pt-36 pb-24 hero-skew">
         <div class="container mx-auto px-4">
             <div class="flex flex-wrap items-center">
                 <div class="lg:w-1/2 w-full lg:flex lg:flex-col lg:justify-center lg:items-stretch pt-5 lg:pt-0 order-2 lg:order-1">
@@ -83,7 +83,7 @@
 
     <main>
         <!-- Testimonials/Kegiatan Section -->
-        <section id="testimonials" class="bg-gray-50 py-16">
+        <section id="kegiatan" class="bg-gray-50 py-16">
     <div class="container mx-auto px-4">
         <div class="text-center mb-12">
             <h2 class="text-3xl font-bold text-gray-800 mb-2">Kegiatan</h2>

@@ -1,5 +1,15 @@
+<?php
+include "connect.php";
+if (!isset($_SESSION)) {
+    session_start();
+}
+
+$nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
+
+?>
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 
 <head>
     <meta charset="utf-8">
@@ -14,12 +24,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://unpkg.com/boxicons@2.1.3/dist/boxicons.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <link rel='icon' href='images/logo.png' type='images/logo.png' sizes='16x16'>
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
+    <!-- <link href="css/bootstrap.min.css" rel="stylesheet"> -->
+    <!-- <link href="css/style.css" rel="stylesheet"> -->
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
@@ -54,16 +64,20 @@
       </div>
 
       <!-- Kanan: Link navigasi desktop -->
-      <div class="hidden lg:flex ml-auto">
+      <div class="hidden lg:flex mx-auto">
         <div class="flex space-x-4">
-          <a href="astor/absensi/absensi.php" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">presensi LEG</a>
-          <a href="login.php" class="rounded-md px-3 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Home</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Daftar KTB</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Kegiatan</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Pendaftaran</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">F.A.Q</a>
-          <a href="#" class="rounded-md px-2 py-2 text-sm font-medium bg-[#f68b1f] text-white hover:scale-110 transition-transform duration-300">Login</a>
+          <a href="#" class="rounded-md mr-0 px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Home</a>
+          <?php if (isset($_SESSION['username'])): ?>
+            <a href="astor/absensi/absensi.php" class="rounded-md mr-1 px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">presensi LEG</a>
+            <a href="#" id="btnBiodata" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
+            <a href="#" id="btnKTB" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Daftar KTB</a>
+            <a href="logout.php" class="rounded-md px-2 py-2 text-md font-medium bg-[#f68b1f] text-white hover:scale-105 transition-transform duration-300">Logout</a>
+          <?php else: ?>
+          <a href="#kegiatan" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Kegiatan</a>
+          <a href="#pendaftaranAstor" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Pendaftaran</a>
+          <a href="#" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">F.A.Q</a>
+          <a href="login.php" class="rounded-md px-2 py-2 text-md font-medium bg-[#f68b1f] text-white hover:scale-105 transition-transform duration-300">Login</a>
+          <?php endif; ?>
         </div>
       </div>
 
@@ -98,9 +112,8 @@
             <div class="relative bg-white rounded-lg shadow-xl max-w-sm w-full mx-auto transform transition-all">
                 <!-- Modal Header -->
                 <div class="flex items-center justify-between p-4 border-b border-gray-200">
-                    <h3 class="text-lg font-medium text-gray-900">Menu</h3>
                     <button id="close-modal" class="text-gray-400 hover:text-gray-600 focus:outline-none">
-                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                         </svg>
                     </button>
@@ -109,16 +122,68 @@
                 <!-- Modal Body -->
                 <div class="p-4">
                     <div class="space-y-2">
-                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Dashboard</a>
-                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Team</a>
-                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Projects</a>
-                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Calendar</a>
+                      <?php if(isset($_SESSION['username'])):?>
+                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors"><i class='bx  bxs-home'  ></i> Home</a>
+                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Biodata</a>
+                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Daftar KTB</a>
+                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Presensi LEG</a>
+                        <a href="#" class="block w-full text-left px-4 py-3 text-base font-medium text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Log Out</a>
+
+                      <?php else:?>
+                        <a href="#" class="flex items-center w-full text-left px-4 py-3 text-base font-medium hover:bg-gray-100 rounded-md transition-colors" style="color: #6E5A30;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#FFBF40" viewBox="0 0 24 24" class="mr-3">
+                                <path d="M3 13h1v7c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h1c.4 0 .77-.24.92-.62.16-.37.07-.8-.22-1.09l-8.99-9a.996.996 0 0 0-1.41 0l-9.01 9c-.29.29-.37.72-.22 1.09s.52.62.92.62Z"></path>
+                            </svg>
+                            Home
+                        </a>
+                        
+                        <a href="#kegiatan" class="flex items-center w-full text-left px-4 py-3 text-base font-medium hover:bg-gray-100 rounded-md transition-colors" style="color: #6E5A30;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#FFBF40" viewBox="0 0 24 24" class="mr-3">
+                                <path d="m19,2H5c-.55,0-1,.45-1,1v4h-2v2h2v2h-2v2h2v2h-2v2h2v4c0,.55.45,1,1,1h14c1.1,0,2-.9,2-2V4c0-1.1-.9-2-2-2Zm-6.5,5c1.43,0,2.5,1.07,2.5,2.5s-1.07,2.5-2.5,2.5-2.5-1.07-2.5-2.5,1.07-2.5,2.5-2.5Zm4.5,10h-9v-1c0-1.66,1.34-3,3-3h3c1.66,0,3,1.34,3,3v1Z"></path>
+                            </svg>
+                            Kegiatan
+                        </a>
+                        
+                        <a href="#" class="flex items-center w-full text-left px-4 py-3 text-base font-medium hover:bg-gray-100 rounded-md transition-colors" style="color: #6E5A30;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#FFBF40" viewBox="0 0 24 24" class="mr-3">
+                                <path d="m15.5,14c.83,0,1.5-.67,1.5-1.5V3.5c0-.83-.67-1.5-1.5-1.5H3.5c-.83,0-1.5.67-1.5,1.5v9c0,.83.67,1.5,1.5,1.5h1.5v2.96c0,.42.48.65.81.39l4.19-3.35h5.5Z"></path>
+                                <path d="m20.5,8h-1.5v4.5c0,1.93-1.57,3.5-3.5,3.5h-4.8l-1.51,1.21c.25.47.74.79,1.31.79h3.5l4.19,3.35c.33.26.81.03.81-.39v-2.96h1.5c.83,0,1.5-.67,1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5Z"></path>
+                            </svg>
+                            F.A.Q
+                        </a>
+                        
+                        <a href="#" class="flex items-center w-full text-left px-4 py-3 text-base font-medium hover:bg-gray-100 rounded-md transition-colors" style="color: #6E5A30;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#FFBF40" viewBox="0 0 24 24" class="mr-3">
+                                <path d="m10 17 6-5-6-5v4H3v2h7z"></path>
+                                <path d="M19 3h-7v2h7v14h-7v2h7c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2"></path>
+                            </svg>
+                            Log In To TPS
+                        </a>
+
+                      <?php endif;?>
                     </div>
                 </div>
             </div>
         </div>
     </div>
     <script>
+      document.getElementById('btnKTB').addEventListener('click', function(event) {
+          event.preventDefault(); // cegah link lompat ke atas
+          Swal.fire({
+              icon: 'info',
+              title: 'Info',
+              text: 'Halo, <?php echo $nama['nama']; ?>! Kamu sudah terdaftar di sebuah KTB',
+          })
+      });
+
+      document.getElementById('btnBiodata').addEventListener('click', function(event) {
+          event.preventDefault(); // cegah link lompat ke atas
+          Swal.fire({
+              icon: 'info',
+              title: 'Soon',
+              text: 'Halo, <?php echo $nama['nama']; ?>! Fitur ini sedang dalam pengembangan',
+          })
+      });
         const mobileMenuButton = document.getElementById('mobile-menu-button');
         const mobileModal = document.getElementById('mobile-modal');
         const closeModal = document.getElementById('close-modal');
@@ -169,5 +234,7 @@
                 toggleMobileMenu();
             }
         });
+
+
     </script>
     

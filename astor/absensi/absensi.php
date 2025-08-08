@@ -1,26 +1,29 @@
 <?php
 require "../../connect.php";
 include "../../header.php";
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
 
 // Start session if not already started
 if (!isset($_SESSION)) {
     session_start();
 }
-
+// $_SESSION['id_kelompok'] = 1;
 // Session validation - uncomment these when ready to use
-// if (!isset($_SESSION['id_kelompok']) || $_SESSION['id_kelompok'] == 0) {
-//     header("location: http://tps.petra.ac.id/login.php");
-//     exit;
-// }
-// 
-// if (!isset($_SESSION['username']) || $_SESSION['jenis'] != "astor") {
-//     header("location: http://tps.petra.ac.id/login.php?illegal=0");
-//     exit;
-// }
+if (!isset($_SESSION['id_kelompok']) || $_SESSION['id_kelompok'] == 0) {
+    echo "<script>alert('Session tidak valid. Silakan login kembali.'); window.location.href = 'login.php';</script>";
+    exit;
+}
+
+if (!isset($_SESSION['username']) || $_SESSION['jenis'] != "astor") {
+    // header("location: http://tps.petra.ac.id/login.php?illegal=0");
+    echo "<script>alert('Session tidak valid. Silakan login kembali.'); window.location.href = 'login.php';</script>";
+    exit;
+}
 
 // For testing - remove these in production
-$_SESSION['id_kelompok'] = 1;
-$_SESSION['username'] = 'c14230245';
+
+// $_SESSION['username'] = 'c14230245';
 
 function getSesi($con)
 {
@@ -37,6 +40,9 @@ function getSesi($con)
     }
     return $output;
 }
+
+
+
 ?>
 
 <!DOCTYPE html>
@@ -110,7 +116,7 @@ function getSesi($con)
                             Add File
                         </button>
                         <input type="file" class="hidden file-input" name="fileToUploadStart" id="fileToUploadStart" 
-                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" required>
+                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip">
                         <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
                     </div>
                 </div>
@@ -123,7 +129,7 @@ function getSesi($con)
                             Add File
                         </button>
                         <input type="file" class="hidden file-input" name="fileToUploadFinish" id="fileToUploadFinish" 
-                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" required>
+                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip">
                         <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
                     </div>
                 </div>
@@ -174,8 +180,8 @@ function getSesi($con)
                     </div>
                     <div class="text-sm md:text-base py-1">
                         <textarea 
-                            name="no1" 
-                            id="no1" 
+                            name="no2" 
+                            id="no2" 
                             class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
                             placeholder="Persiapan pribadimu sebelum LEG"></textarea>
 
@@ -187,8 +193,8 @@ function getSesi($con)
                     </div>
                     <div class="text-sm md:text-base py-1">
                         <textarea 
-                            name="no1" 
-                            id="no1" 
+                            name="no3" 
+                            id="no3" 
                             class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
                             placeholder=""></textarea>
 
@@ -200,8 +206,8 @@ function getSesi($con)
                     </div>
                     <div class="text-sm md:text-base py-1">
                         <textarea 
-                            name="no1" 
-                            id="no1" 
+                            name="no4" 
+                            id="no4" 
                             class="w-full bg-[#D9D9D9] resize-none placeholder:text-gray-500 p-3 leading-[2rem] h-[60px] focus:outline-none rounded-xl" 
                             placeholder=""></textarea>
 
@@ -311,68 +317,134 @@ function getSesi($con)
             }
 
             // Form submit handler
-            $("#theForm").submit(function(e) {
-                e.preventDefault();
+           $("#theForm").submit(function(e) {
+                e.preventDefault(); // cegah submit dulu, validasi manual
                 
                 // Validate required fields
                 const sesi = $("#sesi").val();
+                const p1 = $("#no1").val();
+                const p2 = $("#no2").val();
+                const p3 = $("#no3").val();
+                const p4 = $("#no4").val();
+                var formData = new FormData(this);
                 if (!sesi) {
                     Swal.fire({
                         icon: 'error', 
                         title: 'Oops...', 
                         text: "Silakan pilih materi terlebih dahulu."
                     });
-                    return;
+                    return; // stop di sini
                 }
                 
                 const startFile = $("#fileToUploadStart")[0].files[0];
                 const finishFile = $("#fileToUploadFinish")[0].files[0];
-                
-                if (!startFile || !finishFile) {
-                    Swal.fire({
-                        icon: 'error', 
-                        title: 'Oops...', 
-                        text:"Silakan upload foto awal dan foto akhir LEG."
-
-                    });
-                    return;
-                }
-                
-                var formData = new FormData(this);
                 Swal.fire({
-                    icon: 'question', 
+                    icon: 'question',
                     title: 'Konfirmasi',
-                    text: "Apakah data yang Anda masukkan sudah benar?"
+                    text: "Apa yang ingin kamu simpan?",
+                    showDenyButton: true,
+                    confirmButtonText: "Presensi Dan Assessment",
+                    denyButtonText: `Hanya Assessment`,
                 }).then((result) => {
                     if (result.isConfirmed) {
-                        $("#input_data").html("Submitting...");
-                        $("#input_data").css("pointer-events", "none");
-                        submitForm(formData);
+                        if (!startFile || !finishFile) {
+                            Swal.fire({
+                                icon: 'error', 
+                                title: 'Oops...', 
+                                text:"Silakan upload foto awal dan foto akhir LEG."
+                            });
+                            return;
+                        }
+                        if (!p1 || !p2 || !p3 || !p4) {
+                            Swal.fire({
+                                icon: 'error', 
+                                title: 'Oops...', 
+                                text:"Silakan isi semua Assessment."
+                            });
+                            return;
+                        }
+                        Swal.fire({
+                            icon: 'question', 
+                            title: 'Konfirmasi',
+                            text: "Apakah data yang Anda masukkan sudah benar?",
+                            showCancelButton: true
+                        }).then((result) => {
+                            if (result.isConfirmed) {
+                                $("#input_data").html("Submitting...");
+                                $("#input_data").css("pointer-events", "none");
+                                submitForm(formData);
+                            }
+                        });
+                    }else if (result.isDenied) {
+                        if (!p1 || !p2 || !p3 || !p4) {
+                            Swal.fire({
+                                icon: 'error', 
+                                title: 'Oops...', 
+                                text:"Silakan isi semua Assessment."
+                            });
+                            return;
+                        }
+                        Swal.fire({
+                            icon: 'question', 
+                            title: 'Konfirmasi',
+                            text: "Apakah data yang Anda masukkan sudah benar?",
+                            showCancelButton: true
+                        }).then((result) => {
+                            if (result.isConfirmed) {
+                                $("#input_data").html("Submitting...");
+                                $("#input_data").css("pointer-events", "none");
+                                submitForm(formData);
+                            }
+                        });
                     }
-                });
+                })
             });
 
+
             // Session change handler
-            $('#sesi').change(function() {
+           $('#sesi').change(function() {
                 const sesiValue = $(this).val();
                 
                 if (sesiValue) {
                     $('#tableContainer').show();
-                    $('#uploadInstructions').show();
-                    $('#uploadSections').show();
-                    $('#submitContainer').show();
-                    $('#selfAssesment').show();
-
-                    const kelompok = <?= $_SESSION['id_kelompok'] ?? 0; ?>;
-                    const requestData = {
-                        kelompok: kelompok,
-                        sesi: sesiValue
-                    };
                     
+                    const kelompok = <?= $_SESSION['id_kelompok'] ?? 0; ?>;
+                    
+                    // Cek presensi dulu lewat AJAX
+                    $.ajax({
+                        url: 'cekpresensi.php',
+                        type: 'POST',
+                        data: { 
+                            username: "<?= $_SESSION['username']; ?>",
+                            materi: sesiValue
+                        },
+                        dataType: 'json',
+                        success: function(res) {
+                            if (res.adaData) {
+                                Swal.fire({
+                                    icon: 'warning',
+                                    title: 'Peringatan',
+                                    text: 'Anda telah melakukan presensi pada materi ini sebelumnya. Apakah Anda ingin melanjutkan presensi?',
+                                });
+                                $('#uploadInstructions').hide();
+                                $('#uploadSections').hide();
+                            } else {
+                                Swal.fire({
+                                    icon: 'info',
+                                    title: 'Informasi',
+                                    text: 'Anda belum melakukan presensi pada materi ini sebelumnya.',
+                                });
+                                $('#uploadInstructions').show();
+                                $('#uploadSections').show();
+                            }
+                        }
+                    });
+
+                    // Load daftar mahasiswa
                     $.ajax({
                         url: 'absensi_ajax.php',
                         type: 'POST',
-                        data: requestData,
+                        data: { kelompok: kelompok, sesi: sesiValue },
                         dataType: 'json',
                         success: function(result) {
                             if (result && result.a) {
@@ -383,15 +455,19 @@ function getSesi($con)
                         },
                         error: function(xhr, status, error) {
                             console.error('AJAX Error:', error);
-                            alert('Gagal memuat data mahasiswa. Silakan coba lagi.');
                             $('#list').html('<tr><td colspan="4" class="text-center py-4 text-red-500">Error memuat data</td></tr>');
                         }
                     });
+
+                    $('#submitContainer').show();
+                    $('#selfAssesment').show();
+
                 } else {
                     $('#tableContainer').hide();
                     $('#uploadInstructions').hide();
                     $('#uploadSections').hide();
                     $('#submitContainer').hide();
+                    $('#selfAssesment').hide();
                 }
             });
         });

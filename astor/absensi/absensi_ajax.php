@@ -3,6 +3,8 @@ require "../../connect.php";
 //tambahan
 header('Content-Type: application/json');
 
+$_SESSION['materi'] = $_POST['sesi'];
+
 $output = "";
 $qry = mysqli_query($con, "SELECT * FROM absen_eeg WHERE id_kelompok = " . $_POST['kelompok'] . " AND materi = " . $_POST['sesi']);
 if (mysqli_num_rows($qry) == 0) {
