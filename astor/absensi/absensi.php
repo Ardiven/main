@@ -110,61 +110,65 @@ function getSesi($con)
             <div id="uploadSections" style="display: none;">
                 <!-- Foto Awal LEG -->
                 <div class="mb-4">
-                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal LEG *</span>
-                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal LEG *</span>
+                    <div class="upload-box relative bg-[#D9D9D9] rounded p-4 min-h-[32px] max-h-[60px] flex flex-row sm:justify-between items-start sm:items-center">
+                        <div class="file-display hidden mt-2 sm:mt-0 text-sm text-gray-600 px-2 max-w-[200px] sm:max-w-[900px] truncate overflow-hidden whitespace-nowrap"></div>
+                        <button type="button" class="bg-[#F3F3F3] hover:scale-105 transition-transform duration-300 text-dark px-3 py-1 rounded text-sm add-file-btn ml-auto">
                             Add File
                         </button>
                         <input type="file" class="hidden file-input" name="fileToUploadStart" id="fileToUploadStart" 
-                               accept=".jpg,.jpeg,.png,.pdf,.rar,.zip">
-                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                            accept=".jpg,.jpeg,.png,.pdf,.rar,.zip">
                     </div>
                 </div>
 
+
                 <!-- Foto Akhir LEG -->
                 <div class="mb-4">
-                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir LEG *</span>
-                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir LEG *</span>
+                    <div class="upload-box relative bg-[#D9D9D9] rounded p-4 min-h-[32px] max-h-[60px] flex flex-row sm:justify-between items-start sm:items-center">
+                        <div class="file-display hidden mt-2 sm:mt-0 text-sm text-gray-600 px-2 max-w-[200px] sm:max-w-[900px] truncate overflow-hidden whitespace-nowrap"></div>
+                        <button type="button" class="bg-[#F3F3F3] hover:scale-105 transition-transform duration-300 text-dark px-3 py-1 rounded text-sm add-file-btn ml-auto">
                             Add File
                         </button>
                         <input type="file" class="hidden file-input" name="fileToUploadFinish" id="fileToUploadFinish" 
                                accept=".jpg,.jpeg,.png,.pdf,.rar,.zip">
-                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                       
                     </div>
                 </div>
 
                 <!-- Foto Awal Susulan LEG -->
                 <div class="mb-4">
-                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal Susulan LEG (Opsional)</span>
-                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Awal Susulan LEG (Opsional)</span>
+                    <div class="upload-box relative bg-[#D9D9D9] rounded p-4 min-h-[32px] max-h-[60px] flex flex-row sm:justify-between items-start sm:items-center">
+                        <div class="file-display hidden px-2 mt-2 sm:mt-0 text-sm text-gray-600 max-w-[200px] sm:max-w-[900px] truncate overflow-hidden whitespace-nowrap"></div>
+                        <button type="button" class="bg-[#F3F3F3] hover:scale-105 transition-transform duration-300 text-dark px-3 py-1 rounded text-sm add-file-btn ml-auto">
                             Add File
                         </button>
                         <input type="file" class="hidden file-input" name="fileToUploadSusulanStart[]" 
                                id="fileToUploadSusulanStart" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
-                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                        
                     </div>
                 </div>
 
                 <!-- Foto Akhir Susulan LEG -->
                 <div class="mb-4">
-                    <div class="upload-box relative bg-gray-300 rounded p-4 min-h-[80px] flex flex-col sm:flex-row items-start sm:items-center">
-                        <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir Susulan LEG (Opsional)</span>
-                        <button type="button" class="bg-blue-500 hover:bg-blue-600 text-white px-3 py-1 rounded text-sm add-file-btn">
+                    <span class="text-gray-700 font-medium mb-2 sm:mb-0 flex-1">Foto Akhir Susulan LEG (Opsional)</span>
+                    <div class="upload-box relative bg-[#D9D9D9] rounded p-4 min-h-[32px] max-h-[60px] flex flex-row sm:justify-between items-start sm:items-center">
+                        <div class="file-display hidden px-2 sm:mt-0 sm:ml-4 text-sm text-gray-600 max-w-[200px] sm:max-w-[900px] truncate overflow-hidden whitespace-nowrap"></div>
+                        <button type="button" class="bg-[#F3F3F3] hover:scale-105 transition-transform duration-300 text-dark px-3 py-1 rounded text-sm add-file-btn ml-auto">
                             Add File
                         </button>
                         <input type="file" class="hidden file-input" name="fileToUploadSusulanFinish[]" 
                                id="fileToUploadSusulanFinish" accept=".jpg,.jpeg,.png,.pdf,.rar,.zip" multiple>
-                        <div class="file-display hidden mt-2 sm:mt-0 sm:ml-4 text-sm text-gray-600"></div>
+                        
                     </div>
                 </div>
             </div>
 
             <div id="selfAssesment" style="display: none;">
                 <div class="py-6">
-                    <div class="font-bold text-sm md:text-4xl py-4">Self Assesment</div>
-                    <div class="text-sm md:text-base">lorem ipsum, quia dolor sit, amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt, ut labore et dolore magnam aliquam quaerat voluptatem. </div>
+                    <div class="font-bold text-xl md:text-4xl py-4">Self Assesment</div>
+                    <div class="text-sm md:text-base">lorem ipsum, quia dolor sit, amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt, ut labore et dolore magnam aliquam quaerat voluptatem. Lorem ipsum, quia dolor sit, amet, consectetur, adipisci</div>
                 </div>
                 <div>
                     <div class="py-2">
@@ -453,22 +457,19 @@ function getSesi($con)
                         },
                         dataType: 'json',
                         success: function(res) {
-                            if (res.adaData) {
-                                Swal.fire({
-                                    icon: 'warning',
-                                    title: 'Peringatan',
-                                    text: 'Anda telah melakukan presensi pada materi ini sebelumnya. Apakah Anda ingin melanjutkan presensi?',
-                                });
+                            if (res.presensi) {
                                 $('#uploadInstructions').hide();
                                 $('#uploadSections').hide();
-                            } else {
-                                Swal.fire({
-                                    icon: 'info',
-                                    title: 'Informasi',
-                                    text: 'Anda belum melakukan presensi pada materi ini sebelumnya.',
-                                });
+                            }else {
                                 $('#uploadInstructions').show();
                                 $('#uploadSections').show();
+                                $('#submitContainer').show();
+                            }
+                            if(res.assesment) {
+                                $('#selfAssesment').hide();
+                            }else {
+                                $('#selfAssesment').show();
+                                $('#submitContainer').show();
                             }
                         }
                     });
@@ -491,10 +492,6 @@ function getSesi($con)
                             $('#list').html('<tr><td colspan="4" class="text-center py-4 text-red-500">Error memuat data</td></tr>');
                         }
                     });
-
-                    $('#submitContainer').show();
-                    $('#selfAssesment').show();
-
                 } else {
                     $('#tableContainer').hide();
                     $('#uploadInstructions').hide();
