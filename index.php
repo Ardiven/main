@@ -1,3 +1,4 @@
+
 <?php include 'header.php'; ?>
 
 <!-- ======= Hero Section ======= -->
@@ -47,11 +48,10 @@
     </div>
 </section>
 
-<!-- SOP Astor & Kode Etik  -->
+<!-- SOP Astor, Kode Etik & FAQ Section -->
 <section id="sop" class="py-16 bg-white">
     <style>
-
-      /* styles SOP */
+        /* ========== BASIC STYLES ========== */
         .sop-title {
             font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
             font-weight: 700;
@@ -75,7 +75,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0 25px;
+            padding: 0 35px 0 25px;
             margin-bottom: 15px;
         }
         
@@ -100,7 +100,7 @@
             transition: transform 0.3s ease;
         }
         
-        /* styles modal */
+        /* ========== MODAL STYLES ========== */
         .modal-overlay {
             display: none;
             position: fixed;
@@ -178,6 +178,7 @@
             padding: 40px;
         }
         
+        /* ========== SOP LIST STYLES ========== */
         .sop-list {
             list-style: none;
             counter-reset: sop-counter;
@@ -191,10 +192,10 @@
             position: relative;
             padding-left: 60px;
             font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
-            font-weight: 600; /* Semibold */
-            font-size: 14px; /* 14px */
+            font-weight: 600;
+            font-size: 14px;
             line-height: 1.5;
-            color: #6E5A30; /* Color #6E5A30 */
+            color: #6E5A30;
         }
         
         .sop-list li::before {
@@ -205,11 +206,10 @@
             font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
             font-weight: 700;
             font-size: 24px;
-            color: #6E5A30; /* Nomor juga #6E5A30 */
+            color: #6E5A30; 
             width: 40px;
         }
         
-        /* GARIS YANG TEPAT - TIDAK KEPANJANGAN */
         .sop-list li:not(:last-child)::after {
             content: "";
             position: absolute;
@@ -225,21 +225,18 @@
             color: #666;
         }
         
-        /* FIXED: Contoh section tidak terlalu kekanan */
+        /* ========== CONTOH SECTION STYLES ========== */
         .contoh-section {
-            margin: 20px 0;
+            margin: 30px 0 30px -40px;
+            padding: 15px 0;
             font-size: 14px;
             line-height: 1.4;
-            background: #f8f9fa;
-            padding: 20px;
-            border-radius: 10px;
-            border-left: 4px solid #FF8B00;
         }
         
         .contoh-title {
             font-weight: 700;
             margin-bottom: 10px;
-            color: #FF8B00;
+            color: #6E5A30;
         }
         
         .contoh-list {
@@ -249,11 +246,11 @@
         }
         
         .contoh-list li {
-            margin-bottom: 8px;
+            margin-bottom: 12px;
             padding-left: 0;
             counter-increment: none;
             font-weight: 400; 
-            color: #333; 
+            color: #6E5A30; 
         }
         
         .contoh-list li::before {
@@ -261,10 +258,10 @@
         }
         
         .contoh-list li::after {
-            content: none;
+            content: none !important;
         }
 
-        /* bagian tips untuk SOP E. Personal dan Relational */
+        /* ========== TIPS SECTION STYLES ========== */
         .tips-section {
             margin-top: 30px;
             padding-top: 20px;
@@ -309,8 +306,22 @@
             color: #6E5A30;
             width: 20px;
         }
-        
-        /* responsive buat mobile */
+
+        /* ========== FAQ ANSWER STYLES ========== */
+        .faq-answer {
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #6E5A30;
+        }
+
+        .faq-answer p {
+            margin: 0;
+            text-align: justify;
+        }
+
+        /* ========== RESPONSIVE STYLES ========== */
         @media (max-width: 768px) {
             .sop-title {
                 font-size: 28px;
@@ -358,19 +369,102 @@
             }
             
             .contoh-section {
-                margin: 20px 0 20px 35px; 
-                padding: 15px;
+                margin: 25px 0 25px -30px;
+                padding: 12px 0;
             }
             
             .tips-list li {
                 padding-left: 25px;
                 font-size: 13px;
             }
+            
+            .tips-title {
+                font-size: 14px;
+            }
+
+            .faq-answer {
+                font-size: 13px;
+                line-height: 1.5;
+            }
         }
-        
+
+        @media (max-width: 480px) {
+            .sop-title {
+                font-size: 24px;
+            }
+            
+            .sop-item {
+                height: auto;
+                min-height: 50px;
+                padding: 15px 30px 15px 20px;
+            }
+            
+            .sop-item h3 {
+                font-size: 13px;
+                line-height: 1.3;
+            }
+            
+            .modal-overlay {
+                padding: 10px;
+            }
+            
+            .modal-content {
+                border-radius: 12px;
+                max-height: 92vh;
+            }
+            
+            .modal-header, .modal-body {
+                padding: 20px 15px;
+            }
+            
+            .big-letter {
+                font-size: 40px;
+                margin-right: 10px;
+            }
+            
+            .section-title {
+                font-size: 20px;
+                line-height: 1.2;
+            }
+            
+            .sop-list li {
+                padding-left: 40px;
+                font-size: 12px;
+                line-height: 1.4;
+            }
+            
+            .sop-list li::before {
+                font-size: 18px;
+                width: 30px;
+            }
+            
+            .contoh-section {
+                margin: 20px 0 20px -20px;
+                padding: 10px 0;
+            }
+            
+            .tips-list li {
+                padding-left: 22px;
+                font-size: 12px;
+            }
+            
+            .tips-list li::before {
+                font-size: 14px;
+                width: 18px;
+            }
+            
+            .tips-title {
+                font-size: 13px;
+            }
+
+            .faq-answer {
+                font-size: 12px;
+                line-height: 1.4;
+            }
+        }
     </style>
     
-    <!-- SOP ASTOR  -->
+    <!-- ========== SOP ASTOR SECTION ========== -->
     <div class="text-center mb-12">
         <h2 class="sop-title">SOP ASTOR</h2>
     </div>
@@ -402,7 +496,7 @@
         </div>
     </div>
     
-    <!-- Kode Etik ASTOR  -->
+    <!-- ========== KODE ETIK ASTOR SECTION ========== -->
     <div class="text-center mt-16 mb-12">
         <h2 class="sop-title">Kode Etik ASTOR</h2>
     </div>
@@ -423,10 +517,47 @@
             <span class="sop-arrow">›</span>
         </div>
     </div>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <div class="text-center mt-16 mb-12">
+        <h2 class="sop-title">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="sop-container">
+        <div class="sop-item" onclick="openModal('modal-faq-a')">
+            <h3>A. Apa maksudnya menjadi calon ASTOR</h3>
+            <span class="sop-arrow">›</span>
+        </div>
+        
+        <div class="sop-item" onclick="openModal('modal-faq-b')">
+            <h3>B. Apa menjadi calon ASTOR pasti bakal menjadi ASTOR?</h3>
+            <span class="sop-arrow">›</span>
+        </div>
+        
+        <div class="sop-item" onclick="openModal('modal-faq-c')">
+            <h3>C. Kalau kuliah saya dipaketkan atau ada keterbatasan SKS bagaimana bisa mengambil kelas Servant Leader (SL)</h3>
+            <span class="sop-arrow">›</span>
+        </div>
+        
+        <div class="sop-item" onclick="openModal('modal-faq-d')">
+            <h3>D. Kalau saya tidak menjadi Frontline bagaimana?</h3>
+            <span class="sop-arrow">›</span>
+        </div>
+        
+        <div class="sop-item" onclick="openModal('modal-faq-e')">
+            <h3>E. Kalau saya mau ikut WGG tapi di divisi lain apa boleh?</h3>
+            <span class="sop-arrow">›</span>
+        </div>
+        
+        <div class="sop-item" onclick="openModal('modal-faq-f')">
+            <h3>F. Kalau saya sudah ada KTB Life apa tetap perlu ikut KTB untuk ASTOR?</h3>
+            <span class="sop-arrow">›</span>
+        </div>
+    </div>
+
+    <!-- ========== SOP MODALS ========== -->
     
-
-
-    <!-- A. Persiapan -->
+    <!-- Modal A. Persiapan -->
     <div id="modal-persiapan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -446,7 +577,7 @@
         </div>
     </div>
 
-    <!-- B. Pembukaan -->
+    <!-- Modal B. Pembukaan -->
     <div id="modal-pembukaan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -466,7 +597,7 @@
         </div>
     </div>
 
-    <!-- C. Penyampaian -->
+    <!-- Modal C. Penyampaian -->
     <div id="modal-penyampaian" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -486,7 +617,7 @@
         </div>
     </div>
 
-    <!-- D. Penutupan -->
+    <!-- Modal D. Penutupan -->
     <div id="modal-penutupan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -502,7 +633,7 @@
         </div>
     </div>
 
-    <!-- E. Personal dan Relational -->
+    <!-- Modal E. Personal dan Relational -->
     <div id="modal-personal" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -529,9 +660,9 @@
         </div>
     </div>
 
-
-    <!-- KODE ETIK -->
-    <!-- A. Pelaksanaan LIFE ENRICHMENT GRACE -->
+    <!-- ========== KODE ETIK MODALS ========== -->
+    
+    <!-- Modal A. Pelaksanaan LIFE ENRICHMENT GRACE -->
     <div id="modal-pelaksanaan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -548,7 +679,7 @@
         </div>
     </div>
 
-    <!-- B. Kewajiban ASTOR -->
+    <!-- Modal B. Kewajiban ASTOR -->
     <div id="modal-kewajiban" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -574,9 +705,8 @@
             </div>
         </div>
     </div>
-
-    <!-- C. Prosedur Teknis Pelaksanaan -->
-    <div id="modal-prosedur" class="modal-overlay">
+<!-- Modal C. Prosedur Teknis Pelaksanaan -->
+<div id="modal-prosedur" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">C.</div>
@@ -585,10 +715,102 @@
             <div class="modal-body">
                 <ol class="sop-list">
                     <li>Hadir pada waktu yang telah ditentukan (Jumat, 10.30-12.30)</li>
-                    <li>Menggunakan pakaian bebas dan rapih sesuai standar universitas</li>
+                    <li>Menggunakan pakaian bebas dan rapi sesuai standar universitas</li>
                     <li>Dilarang membawa dan menggunakan barang-barang atau mengundang orang lain di luar kebutuhan kegiatan Life Enrichment Grace</li>
                     <li>Menjaga dan memelihara inventaris UK Petra dan merapikan kembali ruangan kelas yang digunakan serta menjaga kebersihan.</li>
                 </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== FAQ MODALS ========== -->
+
+    <!-- Modal FAQ A -->
+    <div id="modal-faq-a" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="big-letter">A.</div>
+                <div class="section-title">Apa maksudnya menjadi calon ASTOR</div>
+            </div>
+            <div class="modal-body">
+                <div class="faq-answer">
+                    <p>Calon Astor adalah mahasiswa yang sudah mengisi tes tulis online, mengikuti wawancara, dan dinyatakan lanjut proses pembekalan calon Astor.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal FAQ B -->
+    <div id="modal-faq-b" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="big-letter">B.</div>
+                <div class="section-title">Apa menjadi calon ASTOR pasti bakal menjadi ASTOR?</div>
+            </div>
+            <div class="modal-body">
+                <div class="faq-answer">
+                    <p>Dalam 1 semester ke depan, calon Astor akan didampingi dalam pembinaan agar berproses dan bertumbuh bersama. Setelah itu calon Astor akan diajak menggumulkan dan memutuskan bersama apakah siap melayani sebagai Astor.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal FAQ C -->
+    <div id="modal-faq-c" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="big-letter">C.</div>
+                <div class="section-title">Kalau kuliah saya dipaketkan atau ada keterbatasan SKS bagaimana bisa mengambil kelas Servant Leader (SL)</div>
+            </div>
+            <div class="modal-body">
+                <div class="faq-answer">
+                    <p>Tersedia opsi untuk sit in, yaitu mahasiswa dapat mengikuti kelas SL tanpa perlu mendaftar melalui PRS. Nantinya, nilai yang diperoleh dapat diambil jika mahasiswa mendaftar kelas SL melalui PRS di semester genap berikutnya.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal FAQ D -->
+    <div id="modal-faq-d" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="big-letter">D.</div>
+                <div class="section-title">Kalau saya tidak menjadi Frontline bagaimana?</div>
+            </div>
+            <div class="modal-body">
+                <div class="faq-answer">
+                    <p>Astor dan WGG adalah sebuah kesatuan rangkaian pelayanan. Jadi, Astor dianjurkan menjadi bagian dari Divisi Persiapan (PERAN) WGG. Apabila benar-benar berhalangan, segera hubungi OA TPS.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal FAQ E -->
+    <div id="modal-faq-e" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="big-letter">E.</div>
+                <div class="section-title">Kalau saya mau ikut WGG tapi di divisi lain apa boleh?</div>
+            </div>
+            <div class="modal-body">
+                <div class="faq-answer">
+                    <p>Astor dan WGG ada sebuah kesatuan rangkaian pelayanan. Jadi, Astor dianjurkan menjadi bagian Divisi Persiapan (PERAN) WGG. Jika bisa mengikuti WGG maka Calon Astor akan diarahkan untuk mendaftar di Divisi PERAN.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal FAQ F -->
+    <div id="modal-faq-f" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="big-letter">F.</div>
+                <div class="section-title">Kalau saya sudah ada KTB Life apa tetap perlu ikut KTB untuk ASTOR?</div>
+            </div>
+            <div class="modal-body">
+                <div class="faq-answer">
+                    <p>Yes, KTB Life dan KTB untuk Astor memiliki jadwal, mentor, dan pembahasan yang berbeda.</p>
+                </div>
             </div>
         </div>
     </div>
@@ -762,8 +984,6 @@
 <!-- Swiper CSS & JS -->
 <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
 <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
-
-
 
 <script>
 window.openModal = function(modalId) {
