@@ -1,5 +1,5 @@
 <?php
-require "../connect.php";
+require "../../connect.php";
 
   // CEK KELOMPOK WGG
 if(!isset($_SESSION['id_kelompok'])){
