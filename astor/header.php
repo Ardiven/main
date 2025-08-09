@@ -48,13 +48,13 @@ $jurusan = substr($username, 0, 1);
 
     <script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/fixedcolumns/3.3.1/js/dataTables.fixedColumns.min.js"></script>
     <script type="text/javascript" charset="utf8" src="https://cdn.datatables.net/buttons/1.5.6/js/buttons.html5.min.js"></script>
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
     <style>
         body {
-            font-family: 'Titillium Web', sans-serif;
+            font-family: 'plus jakarta sans', sans-serif;
         }
         th {
             text-align: center;
@@ -101,12 +101,11 @@ $jurusan = substr($username, 0, 1);
         }
     </style>
     <script src="js/bootstrap.min.js"></script>
-    <link href="fontawesome-free-5.10.1-web/fontawesome-free-5.10.1-web/css/all.css" rel="stylesheet">
     <!--load all styles -->
     <!-- <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet"> -->
 </head>
 
-<body>
+<body class="font-['Plus_Jakarta_Sans']">
     <nav class="navbar navbar-default navbar-fixed-top" role="navigation">
         <div class="container top">
             <div class="navbar-header">

@@ -4,5 +4,5 @@
         session_start(); 
     } 
 	session_destroy();
-	header("location: detail.php");
+	header("location: http://127.0.0.1/tps-new/index.php");
  ?>

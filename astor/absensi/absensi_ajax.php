@@ -3,6 +3,8 @@ require "../../connect.php";
 //tambahan
 header('Content-Type: application/json');
 
+$_SESSION['materi'] = $_POST['sesi'];
+
 $output = "";
 $qry = mysqli_query($con, "SELECT * FROM absen_eeg WHERE id_kelompok = " . $_POST['kelompok'] . " AND materi = " . $_POST['sesi']);
 if (mysqli_num_rows($qry) == 0) {
@@ -41,7 +43,7 @@ if (mysqli_num_rows($qry) == 0) {
 		<td class ="lg:text-2xl md:text-xl  sm:text-md text-xs text-center border-r border-l border-orange-300 px-4 py-4">' . $i++ . '</td>
 		<td id="nama" class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-4 py-4 max-w-[100px] sm:max-w-screen truncate overflow-hidden whitespace-nowrap" title="' . $row["nama"] . '">' . $row["nama"] . '</td>
 		<td id="nrp" class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 px-4 py-4 max-w-[100px] sm:max-w-screen truncate overflow-hidden whitespace-nowrap">' . $row["nrp"] . '</td>
-		<td class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 text-center sm:px-4 py-4 ">' . $absen["status"] . '</td>
+		<td class ="lg:text-2xl md:text-xl sm:text-md text-xs border-r border-l border-orange-300 text-center sm:px-4 py-4">' . $absen["status"] . '</td>
 		</tr>';
 	}
 

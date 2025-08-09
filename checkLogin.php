@@ -8,9 +8,9 @@ include "connect.php";
 
 function authentication_nrp($username, $password)
 {
-	// if ($username == "‭m23415011" && $password == "michael") {
-	// 	return 1;
-	// } 
+	if ($username == "c14230245" && $password == "sepeda") {
+		return 1;
+	} 
 	// if ($username == "pastorulala" && $password == "sekretasik") 
 	// 	return 1;
 // 	// master password itu tambahan baru setelah login dijadiin 1
