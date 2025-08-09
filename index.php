@@ -1,7 +1,7 @@
 
 <?php include 'header.php'; ?>
 
-<!-- ======= Hero Section ======= -->
+<!--  Hero Section  -->
 <section id="hero">
     <div>
         <div class=" mt-2">
@@ -51,7 +51,6 @@
 <!-- SOP Astor, Kode Etik & FAQ Section -->
 <section id="sop" class="py-16 bg-white">
     <style>
-        /* ========== BASIC STYLES ========== */
         .sop-title {
             font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
             font-weight: 700;
@@ -100,7 +99,7 @@
             transition: transform 0.3s ease;
         }
         
-        /* ========== MODAL STYLES ========== */
+        /* modal */
         .modal-overlay {
             display: none;
             position: fixed;
@@ -178,7 +177,7 @@
             padding: 40px;
         }
         
-        /* ========== SOP LIST STYLES ========== */
+        /* sop list */
         .sop-list {
             list-style: none;
             counter-reset: sop-counter;
@@ -225,7 +224,7 @@
             color: #666;
         }
         
-        /* ========== CONTOH SECTION STYLES ========== */
+        /* contoh */
         .contoh-section {
             margin: 30px 0 30px -40px;
             padding: 15px 0;
@@ -261,7 +260,7 @@
             content: none !important;
         }
 
-        /* ========== TIPS SECTION STYLES ========== */
+        /* tips */
         .tips-section {
             margin-top: 30px;
             padding-top: 20px;
@@ -307,7 +306,7 @@
             width: 20px;
         }
 
-        /* ========== FAQ ANSWER STYLES ========== */
+        /* FAQ */
         .faq-answer {
             font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
             font-weight: 400;
@@ -321,7 +320,7 @@
             text-align: justify;
         }
 
-        /* ========== RESPONSIVE STYLES ========== */
+        /* mobile */
         @media (max-width: 768px) {
             .sop-title {
                 font-size: 28px;
@@ -464,7 +463,7 @@
         }
     </style>
     
-    <!-- ========== SOP ASTOR SECTION ========== -->
+    <!-- SOP ASTOR -->
     <div class="text-center mb-12">
         <h2 class="sop-title">SOP ASTOR</h2>
     </div>
@@ -496,7 +495,7 @@
         </div>
     </div>
     
-    <!-- ========== KODE ETIK ASTOR SECTION ========== -->
+    <!-- KODE ETIK -->
     <div class="text-center mt-16 mb-12">
         <h2 class="sop-title">Kode Etik ASTOR</h2>
     </div>
@@ -518,7 +517,7 @@
         </div>
     </div>
 
-    <!-- ========== FAQ SECTION ========== -->
+    <!-- FAQ -->
     <div class="text-center mt-16 mb-12">
         <h2 class="sop-title">Frequently Asked Questions</h2>
     </div>
@@ -555,9 +554,9 @@
         </div>
     </div>
 
-    <!-- ========== SOP MODALS ========== -->
+    <!-- SOP -->
     
-    <!-- Modal A. Persiapan -->
+    <!-- A. Persiapan -->
     <div id="modal-persiapan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -577,7 +576,7 @@
         </div>
     </div>
 
-    <!-- Modal B. Pembukaan -->
+    <!-- B. Pembukaan -->
     <div id="modal-pembukaan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -597,7 +596,7 @@
         </div>
     </div>
 
-    <!-- Modal C. Penyampaian -->
+    <!-- C. Penyampaian -->
     <div id="modal-penyampaian" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -617,7 +616,7 @@
         </div>
     </div>
 
-    <!-- Modal D. Penutupan -->
+    <!-- D. Penutupan -->
     <div id="modal-penutupan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -633,7 +632,7 @@
         </div>
     </div>
 
-    <!-- Modal E. Personal dan Relational -->
+    <!-- E. Personal dan Relational -->
     <div id="modal-personal" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -660,9 +659,9 @@
         </div>
     </div>
 
-    <!-- ========== KODE ETIK MODALS ========== -->
+    <!-- KODE ETIK -->
     
-    <!-- Modal A. Pelaksanaan LIFE ENRICHMENT GRACE -->
+    <!-- A. Pelaksanaan LIFE ENRICHMENT GRACE -->
     <div id="modal-pelaksanaan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -679,7 +678,7 @@
         </div>
     </div>
 
-    <!-- Modal B. Kewajiban ASTOR -->
+    <!-- B. Kewajiban ASTOR -->
     <div id="modal-kewajiban" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -705,7 +704,7 @@
             </div>
         </div>
     </div>
-<!-- Modal C. Prosedur Teknis Pelaksanaan -->
+<!-- . Prosedur Teknis Pelaksanaan -->
 <div id="modal-prosedur" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -723,9 +722,9 @@
         </div>
     </div>
 
-    <!-- ========== FAQ MODALS ========== -->
+    <!-- FAQ POP UP -->
 
-    <!-- Modal FAQ A -->
+    <!-- FAQ A -->
     <div id="modal-faq-a" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -740,7 +739,7 @@
         </div>
     </div>
 
-    <!-- Modal FAQ B -->
+    <!-- FAQ B -->
     <div id="modal-faq-b" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -755,7 +754,7 @@
         </div>
     </div>
 
-    <!-- Modal FAQ C -->
+    <!-- FAQ C -->
     <div id="modal-faq-c" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -770,7 +769,7 @@
         </div>
     </div>
 
-    <!-- Modal FAQ D -->
+    <!-- FAQ D -->
     <div id="modal-faq-d" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -785,7 +784,7 @@
         </div>
     </div>
 
-    <!-- Modal FAQ E -->
+    <!-- FAQ E -->
     <div id="modal-faq-e" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
@@ -800,7 +799,7 @@
         </div>
     </div>
 
-    <!-- Modal FAQ F -->
+    <!-- FAQ F -->
     <div id="modal-faq-f" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
