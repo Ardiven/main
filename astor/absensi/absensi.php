@@ -8,16 +8,19 @@ ini_set('display_errors', 1);
 if (!isset($_SESSION)) {
     session_start();
 }
-// $_SESSION['id_kelompok'] = 1;
-// Session validation - uncomment these when ready to use
-if (!isset($_SESSION['id_kelompok']) || $_SESSION['id_kelompok'] == 0) {
-    echo "<script>alert('Session tidak valid. Silakan login kembali.'); window.location.href = 'login.php';</script>";
-    exit;
-}
 
 if (!isset($_SESSION['username']) || $_SESSION['jenis'] != "astor") {
     // header("location: http://tps.petra.ac.id/login.php?illegal=0");
     echo "<script>alert('Session tidak valid. Silakan login kembali.'); window.location.href = 'login.php';</script>";
+    exit;
+}else{
+    $row = mysqli_fetch_array(mysqli_query($con, "SELECT id, nrp, nama, id_kelompok FROM astor WHERE nrp = '" . $_SESSION['username'] . "'"));
+    $_SESSION['id_kelompok'] = $row['id_kelompok'];
+}
+// $_SESSION['id_kelompok'] = 1;
+// Session validation - uncomment these when ready to use
+if (!isset($_SESSION['id_kelompok']) || $_SESSION['id_kelompok'] == 0) {
+    echo "<script>alert('Session id kelompok tidak valid. Silakan login kembali.'); window.location.href = 'login.php';</script>";
     exit;
 }
 
@@ -440,65 +443,87 @@ function getSesi($con)
 
             // Session change handler
            $('#sesi').change(function() {
-                const sesiValue = $(this).val();
-                
-                if (sesiValue) {
-                    $('#tableContainer').show();
-                    
-                    const kelompok = <?= $_SESSION['id_kelompok'] ?? 0; ?>;
-                    
-                    // Cek presensi dulu lewat AJAX
-                    $.ajax({
-                        url: 'cekpresensi.php',
-                        type: 'POST',
-                        data: { 
-                            username: "<?= $_SESSION['username']; ?>",
-                            materi: sesiValue
-                        },
-                        dataType: 'json',
-                        success: function(res) {
-                            if (res.presensi) {
-                                $('#uploadInstructions').hide();
-                                $('#uploadSections').hide();
-                            }else {
-                                $('#uploadInstructions').show();
-                                $('#uploadSections').show();
-                                $('#submitContainer').show();
-                            }
-                            if(res.assesment) {
-                                $('#selfAssesment').hide();
-                            }else {
-                                $('#selfAssesment').show();
-                                $('#submitContainer').show();
-                            }
-                        }
-                    });
-
-                    // Load daftar mahasiswa
-                    $.ajax({
-                        url: 'absensi_ajax.php',
-                        type: 'POST',
-                        data: { kelompok: kelompok, sesi: sesiValue },
-                        dataType: 'json',
-                        success: function(result) {
-                            if (result && result.a) {
-                                $('#list').html(result.a);
-                            } else {
-                                $('#list').html('<tr><td colspan="4" class="text-center py-4">Tidak ada data mahasiswa</td></tr>');
-                            }
-                        },
-                        error: function(xhr, status, error) {
-                            console.error('AJAX Error:', error);
-                            $('#list').html('<tr><td colspan="4" class="text-center py-4 text-red-500">Error memuat data</td></tr>');
-                        }
-                    });
+    const sesiValue = $(this).val();
+    
+    if (sesiValue) {
+        $('#tableContainer').show();
+        $('#selfAssesment').show();
+        
+        const kelompok = <?= $_SESSION['id_kelompok'] ?? 0; ?>;
+        
+        // Load daftar mahasiswa
+        $.ajax({
+            url: 'absensi_ajax.php',
+            type: 'POST',
+            data: { kelompok: kelompok, sesi: sesiValue },
+            dataType: 'json',
+            success: function(result) {
+                if (result && result.a) {
+                    $('#list').html(result.a);
                 } else {
-                    $('#tableContainer').hide();
+                    $('#list').html('<tr><td colspan="4" class="text-center py-4">Tidak ada data mahasiswa</td></tr>');
+                }
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error:', error);
+                console.error('Response:', xhr.responseText); // Tambahkan ini untuk debug
+                $('#list').html('<tr><td colspan="4" class="text-center py-4 text-red-500">Error memuat data</td></tr>');
+            }
+        });
+
+        // Cek presensi
+        $.ajax({
+            url: 'cekpresensi.php',
+            type: 'POST',
+            data: { 
+                username: "<?= $_SESSION['username']; ?>",
+                materi: sesiValue
+            },
+            dataType: 'json',
+            success: function(res) {
+                console.log('Response from cekpresensi:', res); // Debug log
+                
+                // Cek apakah sudah presensi
+                if (res.presensi) {
+                    alert(res.presensi);
                     $('#uploadInstructions').hide();
                     $('#uploadSections').hide();
-                    $('#submitContainer').hide();
-                    $('#selfAssesment').hide();
+                    $('#submitContainer').hide(); // Tambahkan ini
+                } else {
+                    // Belum presensi, tampilkan form
+                    $('#uploadInstructions').show();
+                    $('#uploadSections').show();
+                    $('#submitContainer').show();
                 }
+                
+                // Handle assessment message (jika ada)
+                if (res.assessment) {
+                    alert(res.assessment);
+                }
+                
+                // Selalu tampilkan self assessment
+                $('#selfAssesment').show();
+            },
+            error: function(xhr, status, error) {
+                console.error('AJAX Error cekpresensi:', error);
+                console.error('Status:', status);
+                console.error('Response Text:', xhr.responseText);
+                
+                // Jika error, tetap tampilkan form (fallback)
+                $('#uploadInstructions').show();
+                $('#uploadSections').show();
+                $('#submitContainer').show();
+                $('#selfAssesment').show();
+            }
+        });
+        
+    } else {
+        $('#tableContainer').hide();
+        $('#uploadInstructions').hide();
+        $('#uploadSections').hide();
+        $('#submitContainer').hide();
+        $('#selfAssesment').hide();
+    }
             });
         });
     </script>

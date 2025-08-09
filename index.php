@@ -6,8 +6,8 @@
     <div>
         <div class=" mt-2">
             <div>
-                <img class="hidden sm:flex" src="assets/img/kalendernew.png" alt="">
-                <img class="sm:hidden" src="assets/img/kalenderhp.png" alt="">
+                <img class="hidden md:flex" src="assets/img/kalendernew.png" alt="">
+                <img class="md:hidden" src="assets/img/kalenderhp.png" alt="">
             </div>
         </div>
     </div>
@@ -518,7 +518,7 @@
     </div>
 
     <!-- FAQ -->
-    <div class="text-center mt-16 mb-12">
+    <div class="text-center mt-16 mb-12" id="faq">
         <h2 class="sop-title">Frequently Asked Questions</h2>
     </div>
 

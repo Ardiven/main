@@ -3,9 +3,11 @@ include "connect.php";
 if (!isset($_SESSION)) {
     session_start();
 }
+if (isset($_SESSION['username'])) {
+    $nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
+    $_SESSION['nama'] = $nama['nama'];
+}
 
-$nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
-$_SESSION['nama'] = $nama['nama'];
 
 ?>
 
@@ -76,7 +78,7 @@ $_SESSION['nama'] = $nama['nama'];
           <?php else: ?>
             <a href="#kegiatan" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Kegiatan</a>
             <a href="#pendaftaranAstor" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Pendaftaran</a>
-            <a href="#" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">F.A.Q</a>
+            <a href="#faq" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">F.A.Q</a>
             <a href="login.php" class="rounded-md px-2 py-2 text-md font-medium bg-[#f68b1f] text-white hover:scale-105 transition-transform duration-300">Login</a>
           <?php endif; ?>
         </div>
