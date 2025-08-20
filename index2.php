@@ -1,29 +1,4 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About TPS - Tim Petra Sinergi</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'primary': '#5777ba',
-                        'primary-dark': '#47536e',
-                        'primary-light': '#7b94c9',
-                        'text-primary': '#585a61',
-                        'text-secondary': '#515f7d',
-                        'bg-light': '#f2f5fa',
-                        'bg-section': '#e8ecf5',
-                        'footer-bg': '#eff2f8'
-                    },
-                }
-            }
-        }
-    </script>
+
     <style>
         .masthead {
             height: 100vh;
@@ -57,21 +32,20 @@
             transform: skewY(135deg);
         }
     </style>
-</head>
-<body class="font-sans text-text-primary">
-    
     <!-- Hero Section -->
-    <section id="hero_old" class="w-full relative overflow-hidden pt-36 pb-24 hero-skew">
+    <section id="hero_old" class="w-full relative overflow-hidden pt-36 pb-24 hero-skew max-w[1129px]">
         <div class="container mx-auto px-4">
             <div class="flex flex-wrap items-center">
                 <div class="lg:w-1/2 w-full lg:flex lg:flex-col lg:justify-center lg:items-stretch pt-5 lg:pt-0 order-2 lg:order-1">
                     <div>
-                        <h1 class="text-5xl lg:text-6xl font-medium leading-tight text-primary font-special mb-4">About TPS</h1>
-                        <h2 class="text-text-secondary mb-12 text-xl">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</h2>
-                        <a href="https://instagram.com/timpetrasinergi" class="inline-block font-heading font-medium text-base px-6 py-3 pl-12 rounded bg-primary-dark text-white relative transition-all duration-500 hover:bg-primary mb-3">
-                            <i class="fab fa-instagram absolute text-xl left-5 top-2"></i>
-                            Instagram
-                        </a>
+                        <h1 class="text-5xl lg:text-6xl font-medium leading-tight text-[##5777ba] font-special mb-4">About TPS</h1>
+                        <h2 class="text-[#515f7d] mb-12 text-xl">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</h2>
+                        <a href="https://instagram.com/timpetrasinergi" class="flex flex-row font-heading font-medium text-base px-6 py-3 pl-12 rounded bg-[#47536e] text-white relative transition-all duration-500 hover:bg-[#5777ba] mb-3 max-w-[140px]">
+                            <svg  xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="absolute left-3 top-3"  
+                                fill="currentColor" viewBox="0 0 24 24" >
+                                <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                <path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008M16.806 6.129a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"></path><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.61 4.61 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 2.99 2.99 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 2.99 2.99 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"></path>
+                            </svg>Instagram</a>
                     </div>
                 </div>
                 <div class="lg:w-1/2 w-full lg:flex lg:flex-col lg:items-stretch order-1 lg:order-2">
@@ -171,10 +145,10 @@
 </section>
 
         <!-- Pendaftaran Astor Section -->
-        <section id="pendaftaranAstor" class="py-16 bg-bg-light">
+        <section id="pendaftaranAstor" class="py-16 bg-[#f2f5fa]">
             <div class="container mx-auto px-4">
                 <div class="text-center pb-8">
-                    <h2 class="text-4xl font-normal mb-5 text-primary font-special">Pendaftaran Astor</h2>
+                    <h2 class="text-4xl font-normal mb-5 text-[##5777ba] font-special">Pendaftaran Astor</h2>
                 </div>
 
                 <div class="mb-12">
@@ -204,7 +178,7 @@
     </main>
 
  <!-- Footer -->
-    <footer id="footer" class="bg-white text-primary-dark text-sm bg-footer-bg">
+    <footer id="footer" class="bg-white text-[#47536e] text-sm bg-footer-bg">
         <!-- Footer Top -->
         <div class="footer-top py-16 bg-white">
             <div class="container mx-auto px-4">
@@ -212,7 +186,7 @@
                     
                     <!-- Footer Contact -->
                     <div class="footer-contact mb-8">
-                        <h3 class="text-xl font-bold text-primary-dark mb-8 font-heading">Tim Petra Sinergi</h3>
+                        <h3 class="text-xl font-bold text-[#47536e] mb-8 font-heading">Tim Petra Sinergi</h3>
                         <p class="text-sm leading-6 font-heading text-gray-600">
                             Gedung S.102-103 <br>
                             Universitas Kristen Petra<br>
@@ -223,54 +197,54 @@
 
                     <!-- Footer Links -->
                     <div class="footer-links mb-8">
-                        <h4 class="text-base font-bold text-primary-dark relative pb-3 mb-3">Links</h4>
+                        <h4 class="text-base font-bold text-[#47536e] relative pb-3 mb-3">Links</h4>
                         <ul class="list-none p-0 m-0">
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="index.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Home</a>
+                                <a href="index.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Home</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="http://tps.petra.ac.id/openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Open Recruitment</a>
+                                <a href="http://tps.petra.ac.id/openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Open Recruitment</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="index.php#testimonials" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Kegiatan</a>
+                                <a href="index.php#testimonials" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Kegiatan</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="index.php#faq" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">F.A.Q</a>
+                                <a href="index.php#faq" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">F.A.Q</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="http://tps.petra.ac.id/login.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Login To TPS</a>
+                                <a href="http://tps.petra.ac.id/login.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Login To TPS</a>
                             </li>
                         </ul>
                     </div>
 
                     <!-- Our Team Links -->
                     <div class="footer-links mb-8">
-                        <h4 class="text-base font-bold text-primary-dark relative pb-3 mb-3">Our Team</h4>
+                        <h4 class="text-base font-bold text-[#47536e] relative pb-3 mb-3">Our Team</h4>
                         <ul class="list-none p-0 m-0">
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Community Maintain</a>
+                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Community Maintain</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Creative</a>
+                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Creative</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Event</a>
+                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Event</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Office</a>
+                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Office</a>
                             </li>
                             <li class="py-2 flex items-center">
                                 <i class="fas fa-chevron-right pr-1 text-blue-300 text-lg leading-none"></i>
-                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-primary">Secretariat</a>
+                                <a href="../openrec/openrec.php" class="text-gray-600 transition-colors duration-300 inline-block leading-none hover:text-[##5777ba]">Secretariat</a>
                             </li>
                         </ul>
                     </div>
@@ -278,14 +252,18 @@
                     <!-- Social Networks -->
                     <div class="footer-links mb-8">
                         <section id="contactus">
-                            <h4 class="text-base font-bold text-primary-dark relative pb-3 mb-3">Our Social Networks</h4>
+                            <h4 class="text-base font-bold text-[#47536e] relative pb-3 mb-3">Our Social Networks</h4>
                             <p class="mb-3">Tetap update dengan kami lewat media sosial TPS</p>
                             <div class="social-links mt-3">
-                                <a href="https://instagram.com/timpetrasinergi" class="instagram text-lg inline-block bg-primary text-white leading-none p-2 mr-1 rounded-full text-center w-9 h-9 transition-colors duration-300 hover:bg-gray-800">
-                                    <i class="fab fa-instagram"></i>
+                                <a href="https://instagram.com/timpetrasinergi" class="instagram text-lg inline-block bg-[#5777ba] text-white leading-none p-2 mr-1 rounded-full text-center w-9 h-9 transition-colors duration-300 hover:bg-gray-800">
+                                    <svg  xmlns="http://www.w3.org/2000/svg" width="full" height="full"  
+                                        fill="currentColor" viewBox="0 0 24 24" >
+                                        <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                                        <path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008M16.806 6.129a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"></path><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.61 4.61 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 2.99 2.99 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 2.99 2.99 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"></path>
+                                    </svg>
                                 </a>
-                                <a href="https://line.me/R/ti/p/@szg5752d" class="line text-lg inline-block bg-primary text-white leading-none p-2 mr-1 rounded-full text-center w-9 h-9 transition-colors duration-300 hover:bg-gray-800">
-                                    <img src="img/line.png" class="h-5 -mt-1 -ml-0.5" alt="Line">
+                                <a href="https://line.me/R/ti/p/@szg5752d" class="line text-lg inline-block bg-[#5777ba] text-white leading-none p-2 mr-1 rounded-full text-center w-9 h-9 transition-colors duration-300 hover:bg-gray-800">
+                                    <img src="img/line.png" class="h-6 -mt-1 -ml-0.5" alt="Line">
                                 </a>
                             </div>
                         </section>
@@ -297,18 +275,22 @@
         <!-- Copyright -->
         <div class="container mx-auto px-4 py-4">
             <div class="md:flex md:justify-between md:items-center">
-                <div class="copyright text-center md:text-left text-primary-dark">
+                <div class="copyright text-center md:text-left text-[#47536e]">
                     &copy; 2025 <strong><span>Tim Petra Sinergi</span></strong>
                 </div>
-                <div class="credits text-center md:text-right text-primary-dark text-xs mt-1 md:mt-0">
+                <div class="credits text-center md:text-right text-[#47536e] text-xs mt-1 md:mt-0">
                 </div>
             </div>
         </div>
     </footer>
 
     <!-- Back to Top Button -->
-    <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-primary text-white transition-all duration-500 hover:bg-primary-light z-50" id="back-to-top">
-        <i class="fas fa-chevron-up text-2xl absolute top-2 left-3"></i>
+    <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-[#47536e] text-white transition-all duration-500 hover:bg-[#7b94c9] z-50" id="back-to-top">
+        <svg  xmlns="http://www.w3.org/2000/svg" width="full" height="full"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="M13 18V9.91l3.29 3.3 1.42-1.42L12 6.09l-5.71 5.7 1.42 1.42L11 9.91V18z"></path>
+        </svg>
     </a>
 
     <script>

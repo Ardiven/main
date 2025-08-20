@@ -55,10 +55,13 @@ if($result=='0' && $nrp != ''){
 	mysqli_query($con,"INSERT INTO `assessment_leg`
    (`id`, `nrp`, `materi`, `suasana_diskusi`, `persiapan_pribadi`, `kendala`, `manfaat_materi`) 
    VALUES (DEFAULT,'$nrp',$sesi, '$p1', '$p2', '$p3', '$p4')");
-}
-if (mysqli_affected_rows($con) > 0) {
+   if (mysqli_affected_rows($con) > 0) {
     echo "Berhasil";
-} else {
-    echo "Gagal Input Data";
+	} else {
+		echo "Gagal Input Data";
+	}
+}else{
+	echo "Maaf Assessment Sudah Tidak Bisa Di Input";
 }
+
 ?>

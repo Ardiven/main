@@ -3,7 +3,7 @@ ini_set('display_errors', 1);
 error_reporting(E_ALL);
 
 // Include required files
-include_once __DIR__ . '/../connect.php';
+include_once '../../connect.php';
 include 'functions.php';
 include_once __DIR__ . '/upload/drive.php';
 
@@ -33,6 +33,8 @@ if (!isset($_POST['sesi']) || empty($_POST['sesi'])) {
     exit;
 }
 
+
+
 // Initialize variables
 $nrp = $_SESSION['username'];
 $id_klmpk = $_SESSION['id_kelompok'];
@@ -40,6 +42,15 @@ $sesi = intval($_POST['sesi']);
 date_default_timezone_set("Asia/Jakarta");
 $waktu = date('Y-m-d H:i:s');
 $result = '0';
+
+$maba = mysqli_fetch_assoc(mysqli_query($con, "SELECT nrp FROM maba WHERE id_kelompok = $id_kelompok"));
+
+while ($maba) {
+    if (!$_POST['kh-' . $maba['nrp']]){
+        echo "Data Keaktifan Maba Belum diisi.";
+
+    }
+};
 
 // Validate file uploads
 $maxFileSize = 2 * 1024 * 1024; // 2 MB

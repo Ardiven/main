@@ -9,16 +9,16 @@ if (!isset($_SESSION)) {
 ?>
 
 <?php
-if (isset($_POST['submit'])) {
-  include "connect.php";
-  $username = $_POST['username'];
-//   $username = strtolower($username);
-  $jenis = $_POST['jenis'];
-  $password = $_POST['password'];
-  checkLogin($username, $password, $jenis);
+// if (isset($_POST['submit'])) {
+//   include "connect.php";
+//   $username = $_POST['username'];
+// //   $username = strtolower($username);
+//   $jenis = $_POST['jenis'];
+//   $password = $_POST['password'];
+//   checkLogin($username, $password, $jenis);
 
-  // header("location:login.php?wrong=1");
-}
+//   // header("location:login.php?wrong=1");
+// }
 ?>
 
 <!DOCTYPE html>
@@ -386,7 +386,7 @@ if (isset($_POST['submit'])) {
 
       <!-- Icon -->
       <div class="fadeIn first">
-        <img src="images/logo.png" style="width:100px;height:100px;" id="icon" alt="User Icon" />
+        <img src="assets/img/tps.png" style="width:100px;height:100px;" id="icon" alt="User Icon" />
       </div>
 
       <!-- Login Form -->

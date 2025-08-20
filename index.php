@@ -1,4 +1,3 @@
-
 <?php include 'header.php'; ?>
 
 <!--  Hero Section  -->
@@ -6,18 +5,18 @@
     <div>
         <div class=" mt-2">
             <div>
-                <img class="hidden md:flex" src="assets/img/kalendernew.png" alt="">
-                <img class="md:hidden" src="assets/img/kalenderhp.png" alt="">
+                <img class="hidden md:flex" src="assets/img/newkaldk.png" alt="">
+                <img class="md:hidden" src="assets/img/newkalmb.png" alt="">
             </div>
         </div>
     </div>
     <div class="text-center pt-4">
-        <a href="#" class="bg-[#ff8b00] border border-gray-300 rounded-lg text-xs sm:text-sm p-1 text-white inline-block">
+        <a href="https://calendar.google.com/calendar/u/2?cid=ZmZhYTkzM2Y2YzEzYTg4ZTg5OTEwZmEzNjBkMjY5OTg4M2RjMjlkZmEyYTk3ZTJiYmM4YmUyYWI4MmYxOTg5Y0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" class="bg-[#ff8b00] border border-gray-300 rounded-lg text-xs md:text-sm py-1 px-2 sm:px-3 sm:py-2 text-white inline-block">
             Get the calendar here
         </a>
     </div>
     <div class="px-3">
-        <h1 class=" text-md text-[#ff8b00] font-bold mt-6">Upcoming Events</h1>
+        <h1 class=" text-md sm:text-2xl lg:text-3xl text-[#ff8b00] font-bold mt-6">Upcoming Events</h1>
         <div class="flex justify-center">
             <img class="w-full h-full py-2" src="assets/img/UE.png" alt="">
         </div>
@@ -31,19 +30,21 @@
     </div>
     <div class="px-3 bg-[#f7ad1a] text-white py-6 text-center">
         <div class="mx-auto sm:w-1/2">
-            <h1 class="font-semibold text-xl mb-2">2 Korintus 4:1</h1>
-            <p>Oleh kemurahan Allah kami telah menerima pelayanan ini.</p>
-            <p>Karena itu kami tidak tawar hati</p>
+            <h1 class="font-semibold text-xl md:text-2xl mb-2">2 Korintus 4:1</h1>
+            <p class="text-xs sm:text-md lg:text-lg">Oleh kemurahan Allah kami telah menerima pelayanan ini.</p>
+            <p class="text-xs sm:text-md lg:text-lg">Karena itu kami tidak tawar hati</p>
         </div>
     </div>
-    <div class="px-3 flex bg-[#ff8b00] text-white py-6">
-        <div class="w-1/2 pr-2">
-            <h1 class="text-white text-xl font-semibold mb-4">Visi Besar</h1>
-            <p class="mb-4 text-xs">Mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</p>
-        </div>
-        <div class="w-1/2 pl-2">
-            <h1 class="text-white text-xl font-semibold mb-4">Visi Tahunan</h1>
-            <p class="mb-4 text-xs sm:text-md">ASTOR belajar hidup berpusat pada Kristus melalui pemahaman yang benarkan Tuhan dan diri, sehingga dapat membagikan injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup</p>
+    <div class="px-3 flex bg-[#ff8b00] text-white py-6 justify-center">
+        <div class="max-w-[1129px] flex flex-row justify-between">
+            <div class="max-w-1/2 pr-2">
+                <h1 class="text-white text-xl md:text-2xl font-semibold mb-4">Visi Besar</h1>
+                <p class="mb-4 text-xs sm:text-md lg:text-lg">Mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</p>
+            </div>
+            <div class="max-w-1/2 pl-2">
+                <h1 class="text-white text-xl md:text-2xl font-semibold mb-4">Visi Tahunan</h1>
+                <p class="mb-4 text-xs sm:text-md lg:text-lg">ASTOR belajar hidup berpusat pada Kristus melalui pemahaman yang benarkan Tuhan dan diri, sehingga dapat membagikan injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup</p>
+            </div>
         </div>
     </div>
 </section>
