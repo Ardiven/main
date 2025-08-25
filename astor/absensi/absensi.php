@@ -451,11 +451,16 @@ function getSesi($con)
             </div>
             
             <!-- Submit Button -->
-            <div class="flex justify-center py-8" id="submitContainer" style="display: none;">
-                <button type="submit" name="input_data" id="input_data" 
-                        class="bg-[#F7AD1A] hover:bg-[#e69c15] text-white font-semibold py-4 px-4 rounded-xl w-full max-w-[367px] text-xl sm:text-3xl transition-colors">
-                    Submit
-                </button>
+            <div class="flex justify-center py-2" id="submitContainer" style="display: none;">
+                <div class="flex flex-col justify-center py-8">
+                    <div class="flex flex-row mb-[20px]">
+                        <input type="checkbox" class="w-5 h-5 mr-2 text-orange-500 border-2 border-gray-300 focus:ring-orange-500 focus:ring-2" required>Apakah sudah Merapikan Ruangan LEG?
+                    </div>
+                    <button type="submit" name="input_data" id="input_data" 
+                            class="bg-[#F7AD1A] hover:bg-[#e69c15] text-white font-semibold py-4 px-4 rounded-xl w-full max-w-[367px] text-xl sm:text-3xl transition-colors">
+                        Submit
+                    </button>
+                </div>
             </div>
         </form>
     </div>

@@ -64,11 +64,25 @@
     box-shadow: 0 8px 25px rgba(0,0,0,0.15);
     /* Aspect ratio 16:9 untuk responsive */
     aspect-ratio: 16 / 9;
+    /* FORCE iframe positioning for mobile */
+    isolation: isolate;
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
   }
   
   #player {
     width: 100% !important;
     height: 100% !important;
+  }
+  
+  /* FORCE iframe to stay in container */
+  .video-player-container iframe {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    border: none !important;
   }
   
   .playlist-link {
@@ -98,6 +112,13 @@
     height: 20px;
   }
   
+  /* Prevent zoom on input for mobile */
+  input, textarea, select {
+    font-size: 16px !important;
+    transform-origin: left top;
+    transform: scale(1);
+  }
+  
   @media (max-width: 768px) {
     .video-title {
       font-size: 2rem;
@@ -105,6 +126,28 @@
     
     .content-container {
       padding: 15px;
+    }
+    
+    .video-player-container {
+      margin-bottom: 30px;
+    }
+    
+    /* Responsive YouTube link button */
+    .playlist-link {
+      width: 90%;
+      max-width: none;
+      padding: 15px 20px;
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .video-title {
+      font-size: 1.8rem;
+    }
+    
+    .content-container {
+      padding: 10px;
     }
   }
 </style>
@@ -167,11 +210,61 @@ function onYouTubeIframeAPIReady() {
   }
 }
 
+// MOBILE OPTIMIZATION - Set viewport dan prevent redirect
+function optimizeForMobile() {
+  // Set viewport meta yang optimal
+  let viewport = document.querySelector('meta[name="viewport"]');
+  if (viewport) {
+    viewport.setAttribute('content', 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover');
+  } else {
+    viewport = document.createElement('meta');
+    viewport.name = 'viewport';
+    viewport.content = 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover';
+    document.head.appendChild(viewport);
+  }
+  
+  // Tambahkan meta untuk iOS web app
+  const webAppMeta = document.createElement('meta');
+  webAppMeta.name = 'apple-mobile-web-app-capable';
+  webAppMeta.content = 'yes';
+  document.head.appendChild(webAppMeta);
+}
+
+// PREVENT YouTube redirect attempts
+function preventYouTubeRedirect() {
+  // Override window.open untuk intercept redirect
+  const originalOpen = window.open;
+  window.open = function(url, name, specs) {
+    if (url && (url.includes('youtube.com') || url.includes('youtu.be'))) {
+      console.log('Blocked YouTube redirect:', url);
+      // Jangan buka tab baru, tetap di player
+      return null;
+    }
+    return originalOpen.call(this, url, name, specs);
+  };
+  
+  // Intercept link clicks
+  document.addEventListener('click', function(e) {
+    const target = e.target;
+    if (target.tagName === 'A' && target.href && 
+        (target.href.includes('youtube.com') || target.href.includes('youtu.be')) &&
+        !target.classList.contains('playlist-link')) {
+      e.preventDefault();
+      console.log('Prevented YouTube link redirect');
+      return false;
+    }
+  }, true);
+}
+
 // Load video data via AJAX
 function loadVideoData() {
   document.getElementById('loadingContainer').style.display = 'flex';
   document.getElementById('contentContainer').style.display = 'none';
   document.getElementById('errorContainer').style.display = 'none';
+  
+  // Setup mobile optimizations
+  optimizeForMobile();
+  preventYouTubeRedirect();
   
   fetch('get_video_data.php', {
     method: 'POST',
@@ -192,6 +285,8 @@ function loadVideoData() {
       
       if (youtubeAPIReady) {
         createPlayer();
+        // Tambahkan mobile play trigger setelah player dibuat
+        setTimeout(addMobilePlayTrigger, 1000);
       }
     } else {
       showError(data.message || 'Gagal memuat data video');
@@ -210,43 +305,236 @@ function showError(message) {
   document.getElementById('errorMessage').textContent = message;
 }
 
+// ENHANCED createPlayer dengan force web play
 function createPlayer() {
   if (player) {
     player.destroy();
+  }
+  
+  // Deteksi mobile
+  const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+  const isAndroid = /Android/.test(navigator.userAgent);
+  
+  console.log('Creating player - Mobile:', isMobile, 'iOS:', isIOS, 'Android:', isAndroid);
+  
+  // Parameter khusus untuk force play di web
+  const playerVars = {
+    'autoplay': 0,
+    'controls': 1,
+    'rel': 0,
+    'showinfo': 0,
+    'modestbranding': 1,
+    'fs': 1,  // Enable fullscreen button
+    'cc_load_policy': 1,  // Show closed captions
+    'iv_load_policy': 3,  // Hide video annotations
+    
+    // PARAMETER KUNCI untuk force web playback
+    'playsinline': 1,           // Force inline play (iOS)
+    'origin': window.location.origin,  // Required untuk security
+    'enablejsapi': 1,           // Enable JS API
+    'widget_referrer': window.location.href,
+    
+    // Coba force web player
+    'html5': 1,                 // Force HTML5 player
+    'wmode': 'opaque',         // Untuk z-index issues
+    
+    // Parameter eksperimental
+    'disablekb': 0,            // Enable keyboard controls
+    'hl': 'id',                // Set language
+    'cc_lang_pref': 'id'       // Caption language
+  };
+  
+  // KHUSUS iOS - parameter tambahan
+  if (isIOS) {
+    playerVars.playsinline = 1;
+    // Coba parameter undocumented
+    playerVars.webkit_playsinline = 1;
   }
   
   player = new YT.Player('player', {
     width: '100%',
     height: '100%',
     videoId: currentVideoData.youtube_id,
-    playerVars: {
-      'autoplay': 0,
-      'controls': 1,
-      'rel': 0,
-      'showinfo': 0,
-      'modestbranding': 1,
-      'fs': 1,  // Enable fullscreen button
-      'cc_load_policy': 1,  // Show closed captions
-      'iv_load_policy': 3,  // Hide video annotations
-      'playsinline': 1  // For mobile devices
-    },
+    host: 'https://www.youtube-nocookie.com', // Gunakan nocookie domain
+    playerVars: playerVars,
     events: { 
       'onStateChange': onPlayerStateChange,
-      'onReady': onPlayerReady
+      'onReady': onPlayerReady,
+      'onError': onPlayerError
     }
   });
 }
 
+// FORCE USER INTERACTION untuk mobile
+function addMobilePlayTrigger() {
+  const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+  
+  if (isMobile) {
+    const playerContainer = document.querySelector('.video-player-container');
+    
+    // Tambahkan overlay play button
+    const playOverlay = document.createElement('div');
+    playOverlay.id = 'mobile-play-overlay';
+    playOverlay.innerHTML = `
+      <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        z-index: 1000;
+        border-radius: 8px;
+      " onclick="forceMobilePlay()">
+        <div style="
+          background: rgba(255,255,255,0.9);
+          border-radius: 50%;
+          width: 80px;
+          height: 80px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+          transition: all 0.3s ease;
+        " onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="#333">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+        <div style="
+          position: absolute;
+          bottom: 20px;
+          left: 50%;
+          transform: translateX(-50%);
+          color: white;
+          font-size: 14px;
+          text-align: center;
+        ">
+          Tap to play in web browser
+        </div>
+      </div>
+    `;
+    
+    playerContainer.appendChild(playOverlay);
+  }
+}
+
+// Function untuk force play dengan user interaction
+function forceMobilePlay() {
+  const overlay = document.getElementById('mobile-play-overlay');
+  if (overlay) {
+    overlay.style.display = 'none';
+  }
+  
+  if (player && player.playVideo) {
+    try {
+      console.log('Forcing mobile play...');
+      player.playVideo();
+    } catch (error) {
+      console.log('Force play error:', error);
+      // Fallback: coba load ulang player
+      setTimeout(() => {
+        createPlayer();
+      }, 500);
+    }
+  }
+}
+
+// Enhanced onReady handler
 function onPlayerReady(event) {
   console.log('Player ready:', currentVideoData.title);
+  
+  // Remove overlay setelah player ready (delay untuk mobile)
+  const overlay = document.getElementById('mobile-play-overlay');
+  if (overlay) {
+    setTimeout(() => {
+      // Hanya hide jika bukan mobile atau sudah user interaction
+      const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+      if (!isMobile) {
+        overlay.style.display = 'none';
+      }
+    }, 1500);
+  }
   
   if (currentVideoData.last_progress) {
     player.seekTo(currentVideoData.last_progress);
   }
+  
+  // Force focus ke player (mobile fix)
+  try {
+    const iframe = document.querySelector('#player iframe');
+    if (iframe) {
+      iframe.focus();
+    }
+  } catch (error) {
+    console.log('Focus error:', error);
+  }
+}
+
+// Enhanced error handler
+function onPlayerError(event) {
+  console.log('Player error:', event.data);
+  
+  // Error codes:
+  // 2 - Invalid parameter
+  // 5 - HTML5 player error
+  // 100 - Video not found
+  // 101, 150 - Embedding not allowed
+  
+  if (event.data === 101 || event.data === 150) {
+    // Video tidak bisa di-embed, tapi coba force reload
+    console.log('Embedding restricted, trying alternative approach...');
+    
+    setTimeout(() => {
+      // Coba dengan parameter berbeda
+      createPlayerWithAlternativeParams();
+    }, 2000);
+  }
+}
+
+// Alternative player parameters jika gagal
+function createPlayerWithAlternativeParams() {
+  if (player) {
+    player.destroy();
+  }
+  
+  console.log('Trying alternative player parameters...');
+  
+  player = new YT.Player('player', {
+    width: '100%',
+    height: '100%',
+    videoId: currentVideoData.youtube_id,
+    // Coba tanpa nocookie
+    playerVars: {
+      'autoplay': 0,
+      'controls': 1,
+      'playsinline': 1,
+      'rel': 0,
+      'modestbranding': 1,
+      'origin': window.location.origin,
+      'enablejsapi': 1
+    },
+    events: { 
+      'onStateChange': onPlayerStateChange,
+      'onReady': onPlayerReady,
+      'onError': onPlayerError
+    }
+  });
 }
 
 function onPlayerStateChange(event) {
+  // Remove overlay saat video mulai playing
   if (event.data === YT.PlayerState.PLAYING) {
+    const overlay = document.getElementById('mobile-play-overlay');
+    if (overlay) {
+      overlay.style.display = 'none';
+    }
+    
     startTime = Date.now();
     isPlaying = true;
   }
