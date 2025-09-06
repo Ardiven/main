@@ -10,19 +10,17 @@ $result = mysqli_query($con, $sql);
 $page = isset($_GET['page']) ? $_GET['page'] : 'dashboard';
 $selected_leg = isset($_GET['leg']) ? $_GET['leg'] : 'LEG 1';
 
-// mock data, nnti ini query
-$presensi_count = 20;
-$assessment_count = 15;
-$legs = ['LEG 1', 'LEG 2', 'LEG 3', 'LEG 4', 'LEG 5'];
-$incomplete_groups = [
-    
-];
 if (isset($_SESSION['leg_presensi'])){
     $resp = $_SESSION['leg_presensi'];
     foreach ($resp as $r){
         array_push($incomplete_groups, $r['nama']);
     }
  
+}
+
+if(!isset($_SESSION['username']) || !isset($_SESSION['jenis'])){
+    header("location:index.php");
+    exit;
 }
 
 
