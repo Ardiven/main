@@ -1,5 +1,5 @@
 <?php
-include "connect.php";
+include "../connect.php";
 
 // Function untuk get data absensi
 function getAbsensi(){
@@ -17,6 +17,10 @@ $presensi_count = 20;
 $assessment_count = 15;
 $legs = ['LEG 1', 'LEG 2', 'LEG 3', 'LEG 4', 'LEG 5'];
 $incomplete_groups = [
+    'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
+    'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
+    'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
+    'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
     'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
     'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
     'COMMUNICATION 3', 'COMMUNICATION 4', 'COMMUNICATION 4',
