@@ -1,5 +1,5 @@
 <?php
-include "connect.php";
+// include "connect.php";
 if (!isset($_SESSION)) {
     session_start();
 }

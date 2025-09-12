@@ -1,4 +1,6 @@
-
+<?php
+// include 'header.php';
+?>
     <style>
         .masthead {
             height: 100vh;
@@ -23,32 +25,31 @@
         .hero-skew::before {
             content: '';
             position: absolute;
-            right: -100%;
-            top: 20%;
-            width: 250%;
+            right: -110%;
+            top: 60%;
+            width: 300%;
             height: 200%;
             z-index: -1;
-            background-color: #e8ecf5;
-            transform: skewY(135deg);
+            background-color: #FEE180;
+            opacity:0.3;
+            transform: skewY(150deg);
         }
     </style>
     <!-- Hero Section -->
-    <section id="hero_old" class="w-full relative overflow-hidden pt-36 pb-24 hero-skew max-w[1129px]">
+    <section id="hero_old" class="w-full max-h-[960px] relative overflow-hidden pt-12 pb-6 hero-skew max-w[1129px]">
         <div class="container mx-auto px-4">
-            <div class="flex flex-wrap items-center">
-                <div class="lg:w-1/2 w-full lg:flex lg:flex-col lg:justify-center lg:items-stretch pt-5 lg:pt-0 order-2 lg:order-1">
-                    <div>
-                        <h1 class="text-5xl lg:text-6xl font-medium leading-tight text-[##5777ba] font-special mb-4">About TPS</h1>
-                        <h2 class="text-[#515f7d] mb-12 text-xl">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</h2>
-                        <a href="https://instagram.com/timpetrasinergi" class="flex flex-row font-heading font-medium text-base px-6 py-3 pl-12 rounded bg-[#47536e] text-white relative transition-all duration-500 hover:bg-[#5777ba] mb-3 max-w-[140px]">
-                            <svg  xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="absolute left-3 top-3"  
-                                fill="currentColor" viewBox="0 0 24 24" >
-                                <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
-                                <path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248m0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008M16.806 6.129a1.078 1.078 0 1 0 0 2.156 1.078 1.078 0 1 0 0-2.156"></path><path d="M20.533 6.111A4.6 4.6 0 0 0 17.9 3.479a6.6 6.6 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.6 6.6 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.6 6.6 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71s0 2.753.056 3.71c.015.748.156 1.486.419 2.187a4.6 4.6 0 0 0 2.634 2.632 6.6 6.6 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.6 6.6 0 0 0 2.186-.419 4.61 4.61 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.6 6.6 0 0 0-.421-2.217m-1.218 9.532a5 5 0 0 1-.311 1.688 2.99 2.99 0 0 1-1.712 1.711 5 5 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a5 5 0 0 1-1.669-.311 2.99 2.99 0 0 1-1.719-1.711 5.1 5.1 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654s0-2.686.053-3.655a5 5 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5 5 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a5 5 0 0 1 1.67.311 3 3 0 0 1 1.712 1.712 5.1 5.1 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655s0 2.698-.043 3.654z"></path>
-                            </svg>Instagram</a>
-                    </div>
+            <div class="flex flex-wrap">
+                <div class="lg:w-1/2 w-full ml-33 mt-34 lg:flex lg:flex-col px-8">
+                    <h1 class="text-5xl lg:text-4xl font-medium leading-tight text-[#6E5A30] font-special mb-4">Hi We Are <span class="font-bold">Tim Petra Sinergi!</span></h1>
+                    <h2 class="text-[#6E5A30] mb-12 font-medium text-lg">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirk an hidup yang berhasil dan bermakna</h2>
+                    <a href="https://instagram.com/timpetrasinergi" class="border border-[#FF8B00] text-[#6E5A30] px-4 py-1 rounded-full flex flex-row items-center max-w-fit">More About Us
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="30" height="30"  
+                            fill="currentColor" viewBox="0 0 24 24" >
+                            <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                            <path d="M6 13h8.09l-3.3 3.29 1.42 1.42 5.7-5.71-5.7-5.71-1.42 1.42 3.3 3.29H6z"></path>
+                        </svg></a>
                 </div>
-                <div class="lg:w-1/2 w-full lg:flex lg:flex-col lg:items-stretch order-1 lg:order-2">
+                <div class="lg:w-5/14 w-full lg:flex lg:flex-col lg:items-stretch order-1 lg:order-2">
                     <img src="assets/img/tps.png" class="w-full h-auto" alt="">
                 </div>
             </div>
@@ -285,7 +286,7 @@
     </footer>
 
     <!-- Back to Top Button -->
-    <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-[#47536e] text-white transition-all duration-500 hover:bg-[#7b94c9] z-50" id="back-to-top">
+    <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-[#FF8B00] text-white transition-all duration-500 hover:scale-110 transform  z-50" id="back-to-top">
         <svg  xmlns="http://www.w3.org/2000/svg" width="full" height="full"  
             fill="currentColor" viewBox="0 0 24 24" >
             <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->

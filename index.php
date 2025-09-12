@@ -817,7 +817,15 @@
 
 </section>
 
-<?php include 'index2.php'; ?>
+<?php
+ include 'abouttps.php';
+ include 'values.php'; 
+ include 'kegiatan.php'; 
+ include 'astor.php'; 
+ include 'whatwedo.php'; 
+ include 'footer.php'; 
+ include 'popup.php'; 
+ ?>
 
 
   <!-- Vendor JS Files -->
