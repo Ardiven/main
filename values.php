@@ -1,5 +1,6 @@
 <?php
 ?>
+<!-- Values Section -->
 <section id="values" class="values-section-wrapper">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
     <style>
@@ -32,7 +33,7 @@
         .values-section-wrapper .values-grid {
             display: grid;
             grid-template-columns: repeat(5, 1fr);
-            gap: 30px;
+            gap: 20px;
             align-items: start;
         }
         
@@ -45,10 +46,9 @@
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             position: relative;
             overflow: hidden;
-            height: 570px;
+            height: 600px;
             display: flex;
             flex-direction: column;
-            margin-bottom: 60px;
         }
         
         .values-section-wrapper .value-card:hover {
@@ -62,8 +62,8 @@
             left: 25px;
             font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 2.5rem;
-            font-weight: 700;
-            color: #6E5A30;
+            font-weight: 530;
+            color: #F7AD1A;
             z-index: 1;
             margin: 0;
         }
@@ -79,21 +79,21 @@
         }
         
         .values-section-wrapper .value-icon img {
-            width: 140%;
-            height: 140%;
+            width: 180% !important;
+            height: 200% !important;
             object-fit: contain;
         }
         
         .values-section-wrapper .value-text {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 0.85rem;
+            font-size: 1rem;
             font-weight: 400;
-            line-height: 1.4;
+            line-height: 1.7;
             color: #333;
             text-align: left;
             position: relative;
             z-index: 2;
-            height: 150px;
+            height: 330px;
             margin: 0;
             padding-top: 10px;
             flex-shrink: 0;
