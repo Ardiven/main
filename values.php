@@ -34,6 +34,7 @@
             line-height: 100%;
             color: #6E5A30;
             margin-bottom: 60px;
+            margin-top: 60px;
         }
         
         .values-grid {
@@ -55,6 +56,7 @@
             height: 500px;
             display: flex;
             flex-direction: column;
+            margin-bottom: 60px;
         }
         
         .value-card:hover {
@@ -84,8 +86,8 @@
         }
         
         .value-icon img {
-            max-width: 120%;
-            max-height: 120%;
+            max-width: 100%;
+            max-height: 100%;
             object-fit: contain;
         }
         
@@ -98,8 +100,10 @@
             text-align: left;
             position: relative;
             z-index: 2;
-            margin-top: auto;
+            height: 200px;
+            margin-top: 0; 
             padding-top: 10px;
+            flex-shrink: 0; 
         }
         
         /* Responsive untuk tablet */
@@ -168,10 +172,11 @@
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1 class="values-title">Our Values</h1>
-        
-        <div class="values-grid">
+    <div class="values-section">
+        <div class="container">
+            <h1 class="values-title">Our Values</h1>
+            
+            <div class="values-grid">
             <!-- Value 1 -->
             <div class="value-card">
                 <div class="value-number">1</div>
