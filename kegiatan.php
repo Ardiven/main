@@ -1,5 +1,5 @@
 <section id="kegiatan" class="bg-[#FCF9EF] py-16">
-        <div class="container mx-auto px-4 max-w-7xl">
+        <div class="container mx-auto px-16 max-w-7xl">
             <div class="text-center mb-12">
                 <h2 class="text-3xl font-bold text-[#6E5A30] mb-2">Kegiatan Pembinaan</h2>
                 <p class="text-[#6E5A30]">Kegiatan apa saja yang dikelola oleh Tim Petra Sinergi</p>
@@ -10,7 +10,7 @@
                 <div class="swiper-wrapper">
                     <!-- Slide 1 -->
                     <div class="swiper-slide">
-                        <div class="bg-white shadow-md rounded-2xl h-full min-h-[400px] flex flex-col justify-between overflow-hidden mx-1 md:mx-2">
+                        <div class="bg-white rounded-2xl h-full min-h-[400px] flex flex-col justify-between overflow-hidden ">
                             <div class="h-48 overflow-hidden rounded-t-2xl">
                                 <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500&h=300&fit=crop&crop=center" alt="Kegiatan SL" class="w-full h-full object-cover">
                             </div>
