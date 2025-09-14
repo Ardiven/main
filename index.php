@@ -818,7 +818,7 @@
 </section>
 
 <?php
-//  include 'abouttps.php'; 
+ include 'abouttps.php'; 
  include 'values.php'; 
  include 'kegiatan.php'; 
  include 'astor.php'; 
