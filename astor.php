@@ -1,4 +1,4 @@
-<script src="https://cdn.tailwindcss.com"></script>
+<!-- <script src="https://cdn.tailwindcss.com"></script> -->
 <style>
     .bg-classroom {
         background-image: url('assets/img/astor25.jpg');
@@ -16,8 +16,6 @@
 <!-- Main Section with Background -->
 <section class="relative">
     <div class="bg-classroom w-full lg:h-[400px] md:h-[250px] sm:h-[200px] h-[129px] flex items-end">
-        <!-- Dark overlay for better text readability -->
-        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
         <!-- Content overlay -->
         <div class="relative z-10 text-white flex flex-col px-4 sm:px-6 md:px-12 lg:px-48 pb-8">
             <h1 class="lg:text-[155px] md:text-[80px] sm:text-[60px] text-[48px] font-bold leading-none">

@@ -25,7 +25,7 @@
             font-weight: 700;
             font-size: 36px;
             line-height: 100%;
-            color: #6E5A30;
+            color: #FF8B00;
             margin: 0 0 60px 0;
         }
         
