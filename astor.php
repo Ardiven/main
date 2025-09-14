@@ -15,7 +15,7 @@
 
 <!-- Main Section with Background -->
 <section class="relative">
-    <div class="bg-classroom w-full lg:h-[400px] md:h-[250px] sm:h-[200px] h-[180px] flex items-end">
+    <div class="bg-classroom w-full lg:h-[400px] md:h-[250px] sm:h-[200px] h-[129px] flex items-end">
         <!-- Dark overlay for better text readability -->
         <div class="absolute inset-0 bg-black bg-opacity-40"></div>
         <!-- Content overlay -->
@@ -31,12 +31,12 @@
 </section>
 
 <!-- Community Section -->
-<section class="bg-white pt-16">
+<section class="bg-white pt-12">
     <div class="container mx-auto px-4 max-w-[1219px]">
-        <div class="grid sm:grid-cols-2 grid-cols-1 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
+        <div class="grid grid-cols-2 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
             <!-- Text Content -->
             <div class="space-y-6">
-                <h2 class="text-2xl lg:text-2xl md:text-xl sm:text-lg text-[#6E5A30] leading-tight">
+                <h2 class="text-[13px] lg:text-2xl md:text-xl sm:text-lg text-[#6E5A30] leading-tight">
                     <span class="font-bold">Komunitas</span> orang yang <span class="font-bold">menerima</span>
                     <span class="font-bold">Kasih Tuhan</span> yang ditunjukkan lewat
                     <span class="font-bold">pengorbanan-Nya di kayu salib</span> dan
@@ -48,80 +48,80 @@
             </div>
 
             <!-- Image -->
-            <div class="flex justify-center sm:order-2 order-first">
+            <div class="flex justify-center">
                 <img src="assets/img/asto111.jpg" 
                      alt="Happy students celebrating" 
-                     class="rounded-lg shadow-lg w-full max-w-[586px] h-[250px] object-cover">
+                     class="rounded-lg shadow-lg w-full max-w-[586px] h-[176px] sm:h-[250px] object-cover">
             </div>
         </div>
     </div>
 </section>
 
 <!-- Requirements Section -->
-<section class="py-18">
+<section class="py-12 sm:py-18">
     <div class="container mx-auto px-4 max-w-[1219px]">
-        <div class="grid sm:grid-cols-2 grid-cols-1 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
+        <div class="grid  grid-cols-2 gap-3 lg:gap-24 md:gap-12 sm:gap-6 items-center">
             <!-- Image -->
-            <div class="flex justify-center order-first sm:order-first">
+            <div class="flex justify-center">
                 <img src="assets/img/asto111.jpg" 
                      alt="Learning session in classroom" 
-                     class="rounded-lg shadow-lg w-full max-w-[586px] h-[250px] object-cover">
+                     class="rounded-lg shadow-lg w-full max-w-[586px] h-[173px] sm:h-[250px] object-cover">
             </div>
 
             <!-- Requirements Content -->
-            <div class="space-y-2">
+            <div class="space-y-0">
                 <div>
-                    <h3 class="text-lg md:text-base sm:text-sm text-[#6E5A30] mb-2">
+                    <h3 class="text-xs md:text-base sm:text-sm text-[#6E5A30] ">
                         Apa syarat menjadi <span class="font-bold">Astor</span>?
                     </h3>
                 </div>
 
                 <div class="space-y-0">
-                    <div class="flex items-start space-x-2">
-                        <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                    <div class="flex items-start space-x-1">
+                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                             IPK yang diiselsaikan (hingga semester genap) ≥ 2.50
                         </p>
                     </div>
 
-                    <div class="flex items-start space-x-2">
-                        <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                    <div class="flex items-start space-x-1">
+                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                             Beriman Kristiani
                         </p>
                     </div>
 
-                    <div class="flex items-start space-x-2">
-                        <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                    <div class="flex items-start space-x-1">
+                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                             Terkorkati di LEG dan ingin melanjutkan proses belajar
                         </p>
                     </div>
 
-                    <div class="flex items-start space-x-2">
-                        <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                    <div class="flex items-start space-x-1">
+                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                             Mau belajar membangun hidup melalui pelayanan Astor
                         </p>
                     </div>
 
-                    <div class="flex items-start space-x-2">
-                        <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                    <div class="flex items-start space-x-1">
+                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                             Bersedia mengikuti rangkaian pembinaan Astor
                         </p>
                     </div>
 
-                    <div class="ml-5 sm:ml-4 space-y-1">
-                        <div class="flex items-start space-x-2">
-                            <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                            <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                    <div class="ml-5 sm:ml-4 space-y-0">
+                        <div class="flex items-start space-x-1">
+                            <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                            <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                                 Semester Genap: KTB, Pastor, SL*, DM, Peralatan WGO, I-Camp
                             </p>
                         </div>
-                        <div class="flex items-start space-x-2">
-                            <div class="w-1.5 h-1.5 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                            <p class="text-[#6E5A30] text-sm md:text-[13px] sm:text-xs leading-relaxed sm:leading-normal">
+                        <div class="flex items-start space-x-1">
+                            <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                            <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
                                 Semester Gasal: KTB, Pastor, Briefing LEG
                             </p>
                         </div>
