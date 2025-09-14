@@ -1,5 +1,4 @@
-<?php
-?>
+
 <!-- Values Section -->
 <section id="values" class="values-section-wrapper">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -7,7 +6,7 @@
         .values-section-wrapper {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background: white;
-            padding: 50px 20px;
+            padding: 50px 40px;
             width: 100%;
         }
         
@@ -98,95 +97,33 @@
             padding-top: 10px;
             flex-shrink: 0;
         }
+
+        .mySwiper2 {
+            display: none  !important;
+        }
+        .valuesDS {
+            display: flex;
+        }
+
         
         /* Responsive untuk tablet */
         @media (max-width: 1200px) {
-            .values-section-wrapper .values-grid {
-                grid-template-columns: repeat(3, 1fr);
-                gap: 25px;
+            .mySwiper2 {
+                display: block  !important;
             }
-            
-            .values-section-wrapper .value-card {
-                height: 650px;
-                padding: 20px;
-            }
-            
-            .values-section-wrapper .value-icon {
-                height: 200px;
-                margin: 35px 15px 20px;
-            }
-            
-            .values-section-wrapper .value-number {
-                font-size: 2rem;
-                top: 15px;
-                left: 20px;
-            }
-            
-            .values-section-wrapper .value-text {
-                height: 130px;
+            .valuesDS {
+                display: none !important;
             }
         }
         
         /* Responsive untuk mobile */
-        @media (max-width: 768px) {
-            .values-section-wrapper .values-title {
-                font-size: 28px;
-                margin-bottom: 40px;
-            }
-            
-            .values-section-wrapper .values-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 20px;
-            }
-            
-            .values-section-wrapper .value-card {
-                height: 580px;
-                padding: 18px;
-            }
-            
-            .values-section-wrapper .value-icon {
-                height: 180px;
-                margin: 30px 10px 15px;
-            }
-            
-            .values-section-wrapper .value-number {
-                font-size: 1.8rem;
-                top: 12px;
-                left: 15px;
-            }
-            
-            .values-section-wrapper .value-text {
-                font-size: 0.8rem;
-                height: 120px;
-            }
-        }
-        
-        @media (max-width: 480px) {
-            .values-section-wrapper .values-grid {
-                grid-template-columns: 1fr;
-                gap: 15px;
-            }
-            
-            .values-section-wrapper .value-card {
-                height: 620px;
-                padding: 20px;
-            }
-            
-            .values-section-wrapper .value-icon {
-                height: 200px;
-                margin: 35px 15px 20px;
-            }
-            
-            .values-section-wrapper .value-text {
-                height: 150px;
-            }
-        }
+       
     </style>
     
     <div class="values-container">
         <h1 class="values-title">Our Values</h1>
         
-        <div class="values-grid">
+        <div class="values-grid valuesDS">
             <!-- Value 1 -->
             <div class="value-card">
                 <div class="value-number">1</div>
@@ -242,5 +179,107 @@
                 </div>
             </div>
         </div>
+
+        <!-- Swiper Container -->
+    <div class="swiper mySwiper2">
+        <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide my-2 px-2 max-w-2xl">
+               <div class="value-card">
+                <div class="value-number">1</div>
+                <div class="value-icon">
+                    <img src="img/Visual Values/Visual Values-01.png" alt="Berpusat pada Kristus">
+                </div>
+                <div class="value-text">
+                    Kristus yang telah mati bagi dosa kita, dan bangkit menjadi pembela kita, menjadi dasar hidup dari apa yang kita kejar, cintai, dan anggap paling penting.
+                </div>
+            </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide my-2 px-2 max-w-2xl">
+                <div class="value-card">
+                    <div class="value-number">2</div>
+                    <div class="value-icon">
+                        <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
+                    </div>
+                    <div class="value-text">
+                        Proses menjadi murid yang mengikuti, belajar, dan
+                    </div>
+            </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide my-2 px-2 max-w-2xl">
+               <div class="value-card">
+                <div class="value-number">3</div>
+                <div class="value-icon">
+                    <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
+                </div>
+                <div class="value-text">
+                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                </div>
+            </div>
+            </div>
+
+            <div class="swiper-slide my-2 px-2 max-w-2xl">
+               <div class="value-card">
+                    <div class="value-number">4</div>
+                    <div class="value-icon">
+                        <img src="img/Visual Values/Visual Values-04.png" alt="Authentic Growth">
+                    </div>
+                    <div class="value-text">
+                        TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide my-2 px-2 max-w-2xl">
+               <div class="value-card">
+                    <div class="value-number">5</div>
+                    <div class="value-icon">
+                        <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
+                    </div>
+                    <div class="value-text">
+                        TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+        <div class="swiper-pagination mt-8"></div>
     </div>
+    </div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    if (typeof Swiper !== 'undefined') {
+        var swiper = new Swiper(".mySwiper2", {
+            loop: true,
+            grabCursor: true,
+            spaceBetween: 30,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            breakpoints: {
+                0: {
+                    slidesPerView: 1
+                },
+                640: {
+                    slidesPerView: 2
+                },
+                960: {
+                    slidesPerView: 3
+                }
+            }
+        });
+    }
+});
+</script>
+    
 </section>
