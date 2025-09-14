@@ -1,8 +1,8 @@
-<section id="kegiatan" class="bg-[#FCF9EF] py-16">
+<section id="kegiatan" class="bg-[#F7AD1A] py-16">
         <div class="container mx-auto px-16 max-w-7xl">
             <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-[#6E5A30] mb-2">Kegiatan Pembinaan</h2>
-                <p class="text-[#6E5A30]">Kegiatan apa saja yang dikelola oleh Tim Petra Sinergi</p>
+                <h2 class="text-3xl font-bold text-white mb-2">Kegiatan Pembinaan</h2>
+                <p class="text-white">Kegiatan apa saja yang dikelola oleh Tim Petra Sinergi</p>
             </div>
 
             <!-- Swiper Container -->
