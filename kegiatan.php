@@ -1,5 +1,5 @@
 <section id="kegiatan" class="bg-[#F7AD1A] py-16">
-        <div class="container mx-auto px-16 max-w-7xl">
+        <div class="container mx-auto px-4 sm:px-16 max-w-7xl">
             <div class="text-center mb-12">
                 <h2 class="text-3xl font-bold text-white mb-2">Kegiatan Pembinaan</h2>
                 <p class="text-white">Kegiatan apa saja yang dikelola oleh Tim Petra Sinergi</p>
@@ -61,15 +61,8 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- Slide 4 -->
-                    
-
-                    <!-- Slide 5 -->
                     
                 </div>
-
-                <!-- Pagination -->
                 <div class="swiper-pagination mt-8"></div>
             </div>
         </div>

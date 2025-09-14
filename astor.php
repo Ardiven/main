@@ -32,7 +32,7 @@
 
 <!-- Community Section -->
 <section class="bg-white pt-12">
-    <div class="container mx-auto px-4 max-w-[1219px]">
+    <div class="container mx-auto px-6 max-w-[1219px]">
         <div class="grid grid-cols-2 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
             <!-- Text Content -->
             <div class="space-y-6">
@@ -59,7 +59,7 @@
 
 <!-- Requirements Section -->
 <section class="py-12 sm:py-18">
-    <div class="container mx-auto px-4 max-w-[1219px]">
+    <div class="container mx-auto px-6 max-w-[1219px]">
         <div class="grid  grid-cols-2 gap-3 lg:gap-24 md:gap-12 sm:gap-6 items-center">
             <!-- Image -->
             <div class="flex justify-center">
