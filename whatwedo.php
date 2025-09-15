@@ -7,21 +7,19 @@
     width: 100%;
     min-height: 200px;
     background: #FCF9EF;
-    padding: 40px 0;
     overflow: hidden;
 }
 
 .whatwedo-container {
     position: relative;
-    max-width: 1440px;
+    max-width: 1220px;
     margin: 0 auto;
-    padding: 0 45px;
 }
 
 .whatwedo-background-block {
     position: absolute;
     width: 60%;
-    height: 80%;
+    height: 70%;
     left: -45px;
     top: 0;
     background: #FCF9EF;
@@ -31,9 +29,9 @@
 .whatwedo-content {
     position: relative;
     display: flex;
-    align-items: stretch;
+    align-items: center;
     justify-content: space-between;
-    min-height: 300px;
+    min-height: 200px;
     z-index: 2;
 }
 
@@ -45,10 +43,11 @@
 
 .whatwedo-title {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
+    font-weight: 500;
     font-size: 64px;
     line-height: 1.1;
     color: #FF8B00;
+    margin-top: 40px;
     margin-bottom: 40px;
     letter-spacing: 0%;
 }
@@ -69,6 +68,7 @@
     border: none;
     cursor: pointer;
     transition: all 0.3s ease;
+    margin-bottom: 40;
 }
 
 .whatwedo-btn-text {
@@ -93,21 +93,19 @@
 }
 
 .whatwedo-right {
-    flex: 0 0 50%;
+    flex: 1;
     display: flex;
     justify-content: flex-end;
-    align-items: center;
+    align-items: stretch; 
 }
 
 .whatwedo-image {
     width: 100%;
     height: 100%;
-    max-width: none;
-    border-radius: 12px;
     object-fit: cover;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    align-items: center;
+    object-position: right center;
 }
+
 
 
 /* Responsive Design */

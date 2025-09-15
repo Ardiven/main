@@ -1,10 +1,12 @@
-<!-- Footer Section -->
 <footer class="footer">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
 <style>
 .footer {
     width: 100%;
     background: white;
-    color: #8B7355;
+    color: #6E5A30;
     padding: 60px 0 40px;
     font-family: 'Plus Jakarta Sans', sans-serif;
 }
@@ -26,7 +28,7 @@
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-weight: 700;
     font-size: 18px;
-    color: #8B7355;
+    color: #6E5A30;
     margin-bottom: 20px;
 }
 
@@ -36,7 +38,7 @@
     font-weight: 400;
     font-size: 14px;
     line-height: 1.6;
-    color: #8B7355;
+    color: #6E5A30;
     text-decoration: none;
     display: block;
     margin-bottom: 8px;
@@ -51,6 +53,7 @@
     margin-top: 20px;
     display: flex;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .footer-section .social-footer-links a {
@@ -62,9 +65,11 @@
     text-decoration: none;
     font-size: 14px;
     transition: all 0.3s ease;
+    white-space: nowrap;
+    width: fit-content;
 }
 
-/* Instagram Button - Orange background */
+/* instagram */
 .footer-section .social-footer-links a.instagram {
     background: #FF8B00;
     color: white;
@@ -77,7 +82,7 @@
     box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
 }
 
-/* LINE Button - White background with orange border */
+/* line */
 .footer-section .social-footer-links a.line {
     background: white;
     color: #FF8B00;
@@ -91,52 +96,38 @@
     box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
 }
 
-/* Icons */
-.footer-section .social-footer-links a::before {
-    content: '';
-    width: 20px;
-    height: 20px;
+.footer-section .social-footer-links a.instagram i {
+    font-size: 18px;
     margin-right: 8px;
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    flex-shrink: 0;
-}
-
-.footer-section .social-footer-links a.instagram::before {
-    content: '📷';
-    background: none;
-    font-size: 16px;
-    width: auto;
-    height: auto;
-}
-
-.footer-section .social-footer-links a.line::before {
-    content: 'L';
-    background: #00C300;
-    color: white;
-    font-weight: bold;
-    font-size: 12px;
-    width: 18px;
-    height: 18px;
-    border-radius: 3px;
     display: flex;
     align-items: center;
-    justify-content: center;
 }
 
-.footer-bottom {
-    border-top: 1px solid #D0C4A6;
-    padding-top: 20px;
-    text-align: center;
+.footer-section .social-footer-links a.line .line-icon {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    object-fit: contain;
+    filter: brightness(50%) saturate(100%) invert(45%) sepia(77%) saturate(1945%) hue-rotate(21deg) brightness(101%) contrast(102%);
+    transition: filter 0.3s ease;
+}
+
+.footer-section .social-footer-links a.line:hover .line-icon {
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
 }
 
 .footer-copyright {
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-weight: 400;
     font-size: 14px;
-    color: #8B7355;
+    text-align: left;
+    color: #6E5A30;
 }
+
+.footer-copyright .brand {
+    font-weight: 700;
+}
+
 
 /* Responsive Footer Design */
 @media (max-width: 992px) {
@@ -178,8 +169,15 @@
     }
     
     .footer-section .social-footer-links {
-        flex-direction: column;
-        align-items: center;
+        justify-content: center;
+    }
+    
+    .footer-section .social-footer-links a {
+        width: fit-content;
+    }
+    
+    .footer-bottom {
+        text-align: center;
     }
 }
 </style>
@@ -218,17 +216,22 @@
                 <p>Tetap update dengan kami lewat media sosial TPS</p>
                 <div class="social-footer-links">
                     <a href="https://instagram.com/timpetrasinergi" class="instagram" target="_blank">
-                        <i class='bx bxl-instagram'></i>@timpetrasinergi
+                        <i class='bx bxl-instagram'></i>
+                        @timpetrasinergi
                     </a>
-                    <a href="#" class="line" target="_blank">
-                        <i class="fa-brands fa-line"></i>@40a54826
+                    <a href="https://line.me/ti/p/@40a54826" class="line" target="_blank">
+                        <img src="img/line1.png" alt="LINE" class="line-icon">
+                        @40a54826
                     </a>
                 </div>
             </div>
         </div>
         
         <div class="footer-bottom">
-            <p class="footer-copyright">© 2025 Tim Petra Sinergi</p>
+            <p class="footer-copyright">
+                © 2025 <span class="brand">Tim Petra Sinergi</span>
+
+                </p>
         </div>
     </div>
 </footer>
