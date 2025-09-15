@@ -203,12 +203,12 @@
             
             <div class="footer-section">
                 <h3>Our team</h3>
-                <a href="#community">Community Maintain</a>
-                <a href="#event">Event</a>
-                <a href="#secretariat">Secretariat</a>
-                <a href="#production">Production House</a>
-                <a href="#branding">Branding</a>
-                <a href="#event-office">Event Office</a>
+                <a href="ourteam.php">Community Maintain</a>
+                <a href="ourteam.php">Event</a>
+                <a href="ourteam.php">Secretariat</a>
+                <a href="ourteam.php">Production House</a>
+                <a href="ourteam.php">Branding</a>
+                <a href="ourteam.php">Event Office</a>
             </div>
             
             <div class="footer-section">

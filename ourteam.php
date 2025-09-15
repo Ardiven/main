@@ -1,185 +1,118 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tim Petra Sinergi - Open Recruitment</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="shortcut icon" href="../../images/logo white text.png" />
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'petra-blue': '#47536e',
-                        'petra-light': '#6b7c95'
-                    }
-                }
-            }
-        }
-    </script>
-</head>
-<body class="bg-gray-50">
-    <!-- Header -->
-    <header class="fixed top-0 w-full bg-white shadow-lg z-50">
-        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <img src="../../images/logo white text.png" alt="TPS Logo" class="h-12 w-10">
-                <h1 class="text-xl font-bold text-petra-blue">Tim Petra Sinergi</h1>
-            </div>
-            <nav class="hidden lg:block">
-                <a href="#" class="bg-petra-blue text-white px-6 py-2 rounded-full hover:bg-petra-light transition-colors duration-300">
-                    Home
-                </a>
-            </nav>
-        </div>
-    </header>
+<?php include 'header.php'; ?>
 
     <!-- Main Content -->
-    <main class="pt-20">
+    <div class="max-w-[1129px] mx-auto pt-12">
         <!-- Hero Section -->
-        <section class="bg-gradient-to-br from-petra-blue to-petra-light py-16">
-            <div class="container mx-auto px-4 text-center">
-                <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Open Recruitment</h2>
-                <p class="text-xl text-white/90 max-w-4xl mx-auto leading-relaxed">
-                    Tim Petra Sinergi terdiri dari 5 bagian tim besar yang membantu pengelolaan pembinaan Mahasiswa Baru dan Astor.
-                </p>
-                <p class="text-lg text-white/80 max-w-3xl mx-auto mt-4">
-                    Terdapat beberapa skill dan keminatan yang dibutuhkan untuk mendukung tim yang ada. Berikut keminatan yang bisa teman-teman pilih:
+        <section class="px-4 ">
+            <div class="container  px-4 ">
+                <h2 class="text-[40px] font-bold text-[#FF8B00] mb-6">Meet Our Team</h2>
+                <p class="text-[14px] max-w-[344px] text-[#6E5A30] max-w-4xl  ">
+                    Tim Petra Sinergi terdiri dari 7 bagian tim besar yang membantu pengelolaan pembinaan Mahasiswa Baru dan Astor.
                 </p>
             </div>
         </section>
 
         <!-- Specializations Section -->
-        <section class="py-16">
+        <section class="py-16 ">
             <div class="container mx-auto px-4">
-                <div class="grid lg:grid-cols-12 gap-8 items-start">
-                    <!-- Left Column - Specializations -->
-                    <div class="lg:col-span-8">
-                        <div class="grid md:grid-cols-2 gap-8">
-                            <!-- Administration -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Admin.png" alt="Admin" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Administrasi</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan di bidang Administrasi ditujukan untuk teman-teman yang memiliki skill dan ketertarikan dalam hal penyusunan data, scheduling, surat-menyurat, hingga pemeriksaan detail terkait absensi dan barang.
-                                    </p>
+               
+                <!-- Left Column - Specializations -->
+                <div class="">
+                    <div class="grid grid-rows-8 md:grid-cols-12 sm:grid-cols-2 sm:grid-rows-4 md:grid-rows-9 gap-0 sm:gap-8">
+                        <!-- Administration -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Admin" class="w-full h-full object-contain">
                                 </div>
-                            </div>
-
-                            <!-- Design -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Design.png" alt="Design" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Design</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan di bidang Design ditujukan untuk teman-teman yang tertarik dalam produksi konten terutama konten design dan gambar.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Video -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Video.png" alt="Video" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Video</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan di bidang Video ditujukan untuk teman-teman yang tertarik dalam produksi konten terutama konten yang berupa audio visual.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Event -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Event.png" alt="Event" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Event</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan di bidang Event ditujukan untuk teman-teman yang tertarik dalam mengembangkan konsep dan menjalankan sebuah program acara.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Social Media -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Socmed.png" alt="Social Media" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Social Media & Content Creator</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan di bidang Social Media dan Content Creator ditujukan untuk teman-teman yang tertarik di dunia digital terutama pengamatan terhadap social media dan pembuatan konten kreatif.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Content Writing -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/ScriptCopywriting.png" alt="Content Writing" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Content Writing</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan di bidang Content Writing ditujukan untuk teman-teman yang memiliki ketertarikan dan skill dalam menulis baik sebagai script video, brief maupun caption Instagram.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Community Maintaining -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Commain.png" alt="Community" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Community Maintaining</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan Community Maintaining ditujukan untuk teman-teman yang tertarik dalam melihat kebutuhan dari seseorang maupun sekumpulan orang dalam komunitas.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Web/IT -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/Web_IT.png" alt="Web IT" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Web/IT</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan Web/IT ditujukan untuk teman-teman yang tertarik dan memiliki skill dalam pengembangan website.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <!-- Data Analyst -->
-                            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 group">
-                                <div class="flex flex-col items-center text-center">
-                                    <div class="w-24 h-24 bg-gray-100 rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                        <img src="img/icon/2023/DataAnalyst.png" alt="Data Analyst" class="w-16 h-16 object-contain">
-                                    </div>
-                                    <h3 class="text-xl font-semibold text-petra-blue mb-3">Keminatan Data Analyst</h3>
-                                    <p class="text-gray-600 leading-relaxed">
-                                        Keminatan Data Analyst ditujukan untuk teman-teman yang tertarik dalam pengolahan dan analisis data.
-                                    </p>
-                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
                             </div>
                         </div>
-                    </div>
 
-                    <!-- Right Column - Image -->
-                    <div class="lg:col-span-4 flex justify-center">
-                        <div class="relative">
-                            <img src="img/icon/Web.jpg" alt="Team Photo" class="rounded-2xl shadow-2xl max-w-full h-auto">
+                        <!-- Design -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 bg-white min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Design" class="w-16 h-16 object-contain">
+                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Video -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-9 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Video" class="w-16 h-16 object-contain">
+                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Event -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Event" class="w-16 h-16 object-contain">
+                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Social Media" class="w-16 h-16 object-contain">
+                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Content Writing -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-1 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Content Writing" class="w-16 h-16 object-contain">
+                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Community Maintaining -->
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
+                            <div class="flex flex-col items-center ">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                    <img src="img/icon/Office.png" alt="Community" class="w-16 h-16 object-contain">
+                                </div>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <p class="text-[#6E5A30] text-[14px]">
+                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                </p>
+                            </div>
+                        </div>
+                            <!-- Right Column - Image -->
+
+                        <div class="relative my-auto row-span-1 md:col-span-4 md:row-span-6 md:col-start-9 md:row-start-4">
+                            <img src="img/icon/Office.png" alt="Team Photo" class="max-w-full h-auto">
                             <div class="absolute inset-0 bg-petra-blue/10 rounded-2xl"></div>
                         </div>
                     </div>
@@ -187,54 +120,23 @@
             </div>
         </section>
 
-        <!-- CTA Section -->
-        <section class="py-16 bg-white">
-            <div class="container mx-auto px-4 text-center">
-                <a href="detail.php" class="inline-flex items-center bg-petra-blue text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-petra-light transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
-                    Next
-                    <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                </a>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="py-16 bg-gray-100">
-            <div class="container mx-auto px-4">
-                <div class="bg-white rounded-2xl shadow-lg p-8 max-w-2xl mx-auto text-center">
-                    <h3 class="text-2xl font-bold text-petra-blue mb-4">Masih bingung dan ingin bertanya?</h3>
-                    <p class="text-gray-600 mb-6">
-                        Hubungi kami melalui Line Official Account untuk informasi lebih lanjut
-                    </p>
-                    <a href="https://line.me/R/ti/p/@szg5752d" class="inline-flex items-center bg-green-500 text-white px-6 py-3 rounded-full hover:bg-green-600 transition-colors duration-300 shadow-lg hover:shadow-xl">
-                        <svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.628-.629.628M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
-                        </svg>
-                        Contact Us: @szg5752d
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-petra-blue text-white py-8">
-        <div class="container mx-auto px-4 text-center">
-            <div class="flex items-center justify-center space-x-3 mb-4">
-                <img src="../../images/logo white text.png" alt="TPS Logo" class="h-8 w-6">
-                <h3 class="text-lg font-semibold">Tim Petra Sinergi</h3>
-            </div>
-            <p class="text-white/80">&copy; 2023 Tim Petra Sinergi. All rights reserved.</p>
-        </div>
-    </footer>
+       
 
     <!-- Back to Top Button -->
-    <button id="backToTop" class="fixed bottom-8 right-8 bg-petra-blue text-white p-3 rounded-full shadow-lg hover:bg-petra-light transition-all duration-300 opacity-0 pointer-events-none">
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-[#FF8B00] text-white p-3 rounded-full shadow-lg hover:scale-110 transform transition-all duration-300 opacity-0 pointer-events-none">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
         </svg>
     </button>
+
+    <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-[#FF8B00] text-white transition-all duration-500 hover:scale-110 transform  z-50" id="back-to-top">
+        <svg  xmlns="http://www.w3.org/2000/svg" width="full" height="full"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="M13 18V9.91l3.29 3.3 1.42-1.42L12 6.09l-5.71 5.7 1.42 1.42L11 9.91V18z"></path>
+        </svg>
+    </a>
+</div>
 
     <script>
         // Back to top functionality
@@ -301,5 +203,3 @@
         `;
         document.head.appendChild(style);
     </script>
-</body>
-</html>

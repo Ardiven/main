@@ -203,7 +203,7 @@
                 This is<br>
                 <span class="subtitle">What We Do</span>
             </h1>
-            <a href="#team" class="whatwedo-btn">
+            <a href="ourteam.php" class="whatwedo-btn">
                 <span class="whatwedo-btn-text">More About Our Team</span>
             </a>
         </div>

@@ -6,7 +6,7 @@
         .values-section-wrapper {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background: white;
-            padding: 50px 40px;
+            padding: 50px 20px;
             width: 100%;
         }
         
@@ -115,6 +115,7 @@
                 display: none !important;
             }
         }
+        
         
         /* Responsive untuk mobile */
        
