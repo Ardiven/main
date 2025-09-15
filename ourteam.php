@@ -1,7 +1,7 @@
 <?php include 'header.php'; ?>
 
     <!-- Main Content -->
-    <div class="max-w-[1129px] mx-auto">
+    <div class="max-w-[1129px] mx-auto pt-12">
         <!-- Hero Section -->
         <section class="px-4 ">
             <div class="container  px-4 ">
@@ -17,12 +17,12 @@
             <div class="container mx-auto px-4">
                
                 <!-- Left Column - Specializations -->
-                <div class="lg:col-span-8">
-                    <div class="grid grid-cols-12 grid-rows-9 gap-8">
+                <div class="">
+                    <div class="grid grid-rows-8 md:grid-cols-12 sm:grid-cols-2 sm:grid-rows-4 md:grid-rows-9 gap-0 sm:gap-8">
                         <!-- Administration -->
-                        <div class="col-span-4 row-span-3 bg-white rounded-xl min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px]  rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
+                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Admin" class="w-full h-full object-contain">
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
@@ -33,7 +33,7 @@
                         </div>
 
                         <!-- Design -->
-                        <div class="col-span-4 row-span-3 col-start-5 bg-white min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 bg-white min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Design" class="w-16 h-16 object-contain">
@@ -46,7 +46,7 @@
                         </div>
 
                         <!-- Video -->
-                        <div class="col-span-4 row-span-3 col-start-9 bg-white rounded-xl min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-9 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Video" class="w-16 h-16 object-contain">
@@ -59,7 +59,7 @@
                         </div>
 
                         <!-- Event -->
-                        <div class="col-span-4 row-span-3 row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Event" class="w-16 h-16 object-contain">
@@ -72,7 +72,7 @@
                         </div>
 
                         <!-- Social Media -->
-                        <div class="col-span-4 row-span-3 col-start-5 row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Social Media" class="w-16 h-16 object-contain">
@@ -85,7 +85,7 @@
                         </div>
 
                         <!-- Content Writing -->
-                        <div class=" col-span-4 row-span-3 col-start-1 row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-1 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Content Writing" class="w-16 h-16 object-contain">
@@ -98,7 +98,7 @@
                         </div>
 
                         <!-- Community Maintaining -->
-                        <div class="col-span-4 row-span-3 col-start-5 row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] p-6 group">
+                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/icon/Office.png" alt="Community" class="w-16 h-16 object-contain">
@@ -111,7 +111,7 @@
                         </div>
                             <!-- Right Column - Image -->
 
-                        <div class="relative col-span-4 row-span-6 col-start-9 row-start-4">
+                        <div class="relative my-auto row-span-1 md:col-span-4 md:row-span-6 md:col-start-9 md:row-start-4">
                             <img src="img/icon/Office.png" alt="Team Photo" class="max-w-full h-auto">
                             <div class="absolute inset-0 bg-petra-blue/10 rounded-2xl"></div>
                         </div>
