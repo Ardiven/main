@@ -53,7 +53,7 @@
     margin-top: 20px;
     display: flex;
     gap: 15px;
-    flex-wrap: wrap;
+    
 }
 
 .footer-section .social-footer-links a {
@@ -214,7 +214,7 @@
             <div class="footer-section">
                 <h3>Our social media networks</h3>
                 <p>Tetap update dengan kami lewat media sosial TPS</p>
-                <div class="social-footer-links">
+                <div class="social-footer-links flex flex-row">
                     <a href="https://instagram.com/timpetrasinergi" class="instagram" target="_blank">
                         <i class='bx bxl-instagram'></i>
                         @timpetrasinergi
