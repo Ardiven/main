@@ -45,7 +45,8 @@
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             position: relative;
             overflow: hidden;
-            height: 600px;
+            height: fit-content;
+            /* max-height: 650px; */
             display: flex;
             flex-direction: column;
         }
@@ -57,7 +58,7 @@
         
         .values-section-wrapper .value-number {
             position: absolute;
-            top: 20px;
+            top: 10px;
             left: 25px;
             font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 2.5rem;
@@ -68,18 +69,18 @@
         }
         
         .values-section-wrapper .value-icon {
-            height: 220px;
+            height: 90px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 40px 20px 30px;
+            margin: 60px 10px 20px 10px ;
             position: relative;
             z-index: 2;
         }
         
         .values-section-wrapper .value-icon img {
-            width: 180% !important;
-            height: 200% !important;
+            width: fit-content !important;
+            height: fit-content !important;
             object-fit: contain;
         }
         
@@ -92,7 +93,8 @@
             text-align: left;
             position: relative;
             z-index: 2;
-            height: 330px;
+            height: fit-content;
+            min-height: 500px;
             margin: 0;
             padding-top: 10px;
             flex-shrink: 0;
@@ -114,6 +116,19 @@
             .valuesDS {
                 display: none !important;
             }
+            .values-section-wrapper .value-card {
+                max-height: 680px;
+            }
+            .values-section-wrapper .value-icon {
+                margin: 60px 20px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .values-section-wrapper .value-text {
+                font-size: 18px;
+            }
+            
         }
         
         
@@ -143,7 +158,7 @@
                     <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
                 </div>
                 <div class="value-text">
-                    Proses menjadi murid yang mengikuti, belajar, dan
+                    Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, guru kita, supaya kita jadi serupa dengan Kristus.
                 </div>
             </div>
             
@@ -154,7 +169,7 @@
                     <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
                 </div>
                 <div class="value-text">
-                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditembus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling menajamkan dan menyadari bagian apa dalam diri yang perlu untuk terus dibentuk.
                 </div>
             </div>
             
@@ -165,7 +180,7 @@
                     <img src="img/Visual Values/Visual Values-04.png" alt="Authentic Growth">
                 </div>
                 <div class="value-text">
-                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                    Mulai dari menyadari dan menerima diri apa adanya karena kita sudah diterima dan dikasihi oleh Tuhan. Setelah itu bertumbuh dalam keinginan, cara berpikir, dan perilaku yang bukan lagi menjadi produk masa lalu, tapi terbangun dengan memberikan kekecewaan, kemarahan, dan luka kepada Tuhan supaya diproses dan terus-terusan dibentuk di dalam Tuhan.
                 </div>
             </div>
             
@@ -176,7 +191,7 @@
                     <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
                 </div>
                 <div class="value-text">
-                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                    Refleksi iman … karena kita tau bahwa kita adalah orang jahat, orang berdosa, dan tidak punya harapan, tapi Tuhan Yesus berinisiatif datang, menyelamatkan, dan memberikan harapan untuk kita.
                 </div>
             </div>
         </div>
@@ -205,7 +220,7 @@
                         <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
                     </div>
                     <div class="value-text">
-                        Proses menjadi murid yang mengikuti, belajar, dan
+                        Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, guru kita, supaya kita jadi serupa dengan Kristus.
                     </div>
             </div>
             </div>
@@ -218,7 +233,7 @@
                     <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
                 </div>
                 <div class="value-text">
-                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditembus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling menajamkan dan menyadari bagian apa dalam diri yang perlu untuk terus dibentuk.
                 </div>
             </div>
             </div>
@@ -230,7 +245,7 @@
                         <img src="img/Visual Values/Visual Values-04.png" alt="Authentic Growth">
                     </div>
                     <div class="value-text">
-                        TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                        Mulai dari menyadari dan menerima diri apa adanya karena kita sudah diterima dan dikasihi oleh Tuhan. Setelah itu bertumbuh dalam keinginan, cara berpikir, dan perilaku yang bukan lagi menjadi produk masa lalu, tapi terbangun dengan memberikan kekecewaan, kemarahan, dan luka kepada Tuhan supaya diproses dan terus-terusan dibentuk di dalam Tuhan.
                     </div>
                 </div>
             </div>
@@ -242,7 +257,7 @@
                         <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
                     </div>
                     <div class="value-text">
-                        TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                        Refleksi iman … karena kita tau bahwa kita adalah orang jahat, orang berdosa, dan tidak punya harapan, tapi Tuhan Yesus berinisiatif datang, menyelamatkan, dan memberikan harapan untuk kita.
                     </div>
                 </div>
             </div>
