@@ -88,11 +88,10 @@
     color: #FF8B00;
     border: 2px solid #FF8B00;
     padding: 8px 16px;
-    min-width: 100px;   /* biar panjangnya lebih proporsional */
+    min-width: 100px;
     text-align: center;
     justify-content: center;
 }
-
 
 .footer-section .social-footer-links a.line:hover {
     background: #FF8B00;
@@ -142,6 +141,7 @@
     }
 }
 
+/* Mobile Layout - 2x2 Grid */
 @media (max-width: 768px) {
     .footer {
         padding: 40px 0 30px;
@@ -152,49 +152,96 @@
     }
     
     .footer-content {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        text-align: center;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 30px 40px;
+        margin-bottom: 30px;
+        text-align: left;
+    }
+    
+    /* Top Left - Tim Petra Sinergi */
+    .footer-section:nth-child(1) {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    /* Top Right - Our Team (section ke-3 di HTML) */
+    .footer-section:nth-child(3) {
+        grid-column: 2;
+        grid-row: 1;
+    }
+    
+    /* Bottom Left - Links (section ke-2 di HTML) */
+    .footer-section:nth-child(2) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+    
+    /* Bottom Right - Social Media */
+    .footer-section:nth-child(4) {
+        grid-column: 2;
+        grid-row: 2;
     }
     
     .footer-section .social-footer-links {
-        justify-content: center;
+        justify-content: flex-start;
         flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .footer-section .social-footer-links a {
+        flex-direction: row;
+        align-items: center;
+        padding: 8px 12px;
+        font-size: 12px;
+        min-width: auto;
+    }
+    
+    .footer-section .social-footer-links a.instagram i {
+        margin-right: 6px;
+        margin-bottom: 0;
+        font-size: 16px;
+    }
+    
+    .footer-section .social-footer-links a.line .line-icon {
+        margin-right: 6px;
+        margin-bottom: 0;
+        width: 16px;
+        height: 16px;
     }
 }
 
 @media (max-width: 480px) {
+    .footer-content {
+        gap: 25px 30px;
+    }
+    
     .footer-section h3 {
         font-size: 16px;
+        margin-bottom: 15px;
     }
     
     .footer-section p,
     .footer-section a {
         font-size: 13px;
+        margin-bottom: 6px;
     }
     
     .footer-section .social-footer-links {
-        justify-content: center;
-        gap: 10px;
+        gap: 8px;
     }
     
     .footer-section .social-footer-links a {
-        padding: 8px 14px;
-        font-size: 13px;
-    }
-    
-    .footer-section .social-footer-links a.line {
-        padding: 6px 12px;
-    }
-    
-    .footer-bottom {
-        text-align: center;
+        padding: 6px 10px;
+        font-size: 11px;
     }
 }
 </style>
 
 <div class="footer-container">
     <div class="footer-content">
+        <!-- Section 1: Tim Petra Sinergi -->
         <div class="footer-section">
             <h3>Tim Petra Sinergi</h3>
             <p>Gedung S.103-104<br>
@@ -203,15 +250,7 @@
             <p><strong>Email:</strong> tps@petra.ac.id</p>
         </div>
         
-        <div class="footer-section">
-            <h3>Links</h3>
-            <a href="#home">Home</a>
-            <a href="#recruitment">Open Recruitment</a>
-            <a href="#kegiatan">Kegiatan</a>
-            <a href="#faq">F.A.Q</a>
-            <a href="#login">Login to TPS</a>
-        </div>
-        
+        <!-- Section 2: Our team -->
         <div class="footer-section">
             <h3>Our team</h3>
             <a href="ourteam.php">Community Maintain</a>
@@ -222,6 +261,17 @@
             <a href="ourteam.php">Event Office</a>
         </div>
         
+        <!-- Section 3: Links -->
+        <div class="footer-section">
+            <h3>Links</h3>
+            <a href="#home">Home</a>
+            <a href="#recruitment">Open Recruitment</a>
+            <a href="#kegiatan">Kegiatan</a>
+            <a href="#faq">F.A.Q</a>
+            <a href="#login">Login to TPS</a>
+        </div>
+        
+        <!-- Section 4: Social Media -->
         <div class="footer-section">
             <h3>Our social media networks</h3>
             <p>Tetap update dengan kami lewat media sosial TPS</p>

@@ -53,7 +53,6 @@
 </section>
 
 <style>
-/* Wrapper untuk isolasi CSS */
 .popup-our-story-wrapper {
     position: relative;
     width: 100%;
@@ -64,12 +63,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-.popup-our-story-wrapper body {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    overflow: hidden;
-    background: #000;
 }
 
 .popup-our-story-wrapper .popup-overlay {
@@ -106,25 +99,19 @@
     gap: 0;
 }
 
-/* Left Side - Building Image */
 .popup-our-story-wrapper .left-image {
     background: #2C2C2C;
-    width: 100%;
     display: flex;
     align-items: stretch;
     justify-content: center;
-    padding: 0;
-    position: relative;
 }
 
 .popup-our-story-wrapper .main-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 0;
 }
 
-/* Center - Our Story Content */
 .popup-our-story-wrapper .center-content {
     background: white;
     padding: 80px 50px;
@@ -181,8 +168,6 @@
     box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
     align-self: flex-start;
     margin-top: 30px;
-    z-index: 10;
-    position: relative;
 }
 
 .popup-our-story-wrapper .back-btn:hover {
@@ -191,20 +176,16 @@
     box-shadow: 0 6px 20px rgba(255, 139, 0, 0.4);
 }
 
-/* Right Side - 3 Stacked Images Vertically */
 .popup-our-story-wrapper .right-images {
     background: #2C2C2C;
     display: flex;
     flex-direction: column;
-    padding: 0;
     gap: 0;
 }
 
 .popup-our-story-wrapper .stacked-img {
     flex: 1;
-    position: relative;
     overflow: hidden;
-    border-radius: 0;
 }
 
 .popup-our-story-wrapper .stacked-img img {
@@ -213,14 +194,10 @@
     object-fit: cover;
 }
 
-/* Animation styles */
+/* Animations */
 @keyframes fadeIn {
-    from { 
-        opacity: 0; 
-    }
-    to { 
-        opacity: 1; 
-    }
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 @keyframes slideUp {
@@ -235,12 +212,8 @@
 }
 
 @keyframes fadeOut {
-    from { 
-        opacity: 1; 
-    }
-    to { 
-        opacity: 0; 
-    }
+    from { opacity: 1; }
+    to { opacity: 0; }
 }
 
 @keyframes slideDown {
@@ -254,162 +227,8 @@
     }
 }
 
-/* Custom Scrollbar */
-.popup-our-story-wrapper .center-content::-webkit-scrollbar {
-    width: 6px;
-}
-
-.popup-our-story-wrapper .center-content::-webkit-scrollbar-track {
-    background: #f1f1f1;
-    border-radius: 3px;
-}
-
-.popup-our-story-wrapper .center-content::-webkit-scrollbar-thumb {
-    background: #FF8B00;
-    border-radius: 3px;
-}
-
-.popup-our-story-wrapper .center-content::-webkit-scrollbar-thumb:hover {
-    background: #e67a00;
-}
-
-/* RESPONSIVE DESIGN */
-
-/* Desktop screens */
-@media (min-width: 1025px) {
-    .popup-our-story-wrapper .back-btn {
-        display: block;
-    }
-}
-
-/* Large tablets */
-@media (max-width: 1024px) and (min-width: 769px) {
-    .popup-our-story-wrapper .popup-container {
-        width: 85%;
-        height: 75%;
-    }
-    
-    .popup-our-story-wrapper .popup-content {
-        grid-template-columns: 1fr 1.8fr 0.8fr;
-    }
-    
-    .popup-our-story-wrapper .center-content {
-        padding: 40px 30px;
-    }
-    
-    .popup-our-story-wrapper .story-title {
-        font-size: 36px;
-        margin-bottom: 8px;
-    }
-    
-    .popup-our-story-wrapper .story-subtitle {
-        font-size: 18px;
-        margin-bottom: 25px;
-    }
-    
-    .popup-our-story-wrapper .story-text p {
-        font-size: 14px;
-        line-height: 1.6;
-        margin-bottom: 15px;
-    }
-    
-    .popup-our-story-wrapper .back-btn {
-        padding: 12px 30px;
-        font-size: 16px;
-        margin-top: 20px;
-        display: block;
-    }
-}
-
-/* Mobile screens - Building + 3 stacked photos layout */
+/* MOBILE - VERY SMALL PHOTOS */
 @media (max-width: 768px) {
-    .popup-our-story-wrapper .popup-container {
-        width: 90%;
-        height: 85%;
-    }
-    
-    .popup-our-story-wrapper .popup-content {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 1fr auto;
-        gap: 0;
-    }
-    
-    /* Building photo on the left - full height */
-    .popup-our-story-wrapper .left-image {
-        display: flex;
-        background: #2C2C2C;
-        grid-row: 1;
-        grid-column: 1;
-    }
-    
-    .popup-our-story-wrapper .main-img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-    
-    /* 3 photos stacked VERTICALLY on the right */
-    .popup-our-story-wrapper .right-images {
-        grid-row: 1;
-        grid-column: 2;
-        display: flex;
-        flex-direction: column;
-        gap: 0;
-        padding: 0;
-        background: #2C2C2C;
-    }
-    
-    .popup-our-story-wrapper .stacked-img {
-        flex: 1;
-        height: 100%;
-        border-radius: 0;
-        overflow: hidden;
-    }
-    
-    .popup-our-story-wrapper .stacked-img img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-    
-    /* Text content below both photo sections */
-    .popup-our-story-wrapper .center-content {
-        grid-row: 2;
-        grid-column: 1 / -1;
-        padding: 25px 20px;
-        overflow-y: auto;
-        background: white;
-    }
-    
-    .popup-our-story-wrapper .story-title {
-        font-size: 32px;
-        margin-bottom: 8px;
-    }
-    
-    .popup-our-story-wrapper .story-subtitle {
-        font-size: 18px;
-        margin-bottom: 20px;
-    }
-    
-    .popup-our-story-wrapper .story-text {
-        margin-bottom: 15px;
-    }
-    
-    .popup-our-story-wrapper .story-text p {
-        font-size: 14px;
-        line-height: 1.5;
-        margin-bottom: 12px;
-        text-align: justify;
-    }
-    
-    .popup-our-story-wrapper .back-btn {
-        display: none;
-    }
-}
-
-/* Small phones */
-@media (max-width: 480px) {
     .popup-our-story-wrapper .popup-container {
         width: 95%;
         height: 90%;
@@ -417,40 +236,67 @@
     
     .popup-our-story-wrapper .popup-content {
         grid-template-columns: 1fr 1fr;
-        grid-template-rows: 1fr auto;
+        grid-template-rows: 0.2fr 1fr;
+    }
+    
+    .popup-our-story-wrapper .left-image {
+        grid-row: 1;
+        grid-column: 1;
+    }
+    
+    .popup-our-story-wrapper .right-images {
+        grid-row: 1;
+        grid-column: 2;
+        flex-direction: column;
     }
     
     .popup-our-story-wrapper .center-content {
-        padding: 20px 15px;
+        grid-row: 2;
+        grid-column: 1 / -1;
+        padding: 15px;
+        overflow: visible;
+        height: auto;
     }
     
     .popup-our-story-wrapper .story-title {
-        font-size: 28px;
-        margin-bottom: 6px;
+        font-size: 20px;
+        margin-bottom: 5px;
     }
     
     .popup-our-story-wrapper .story-subtitle {
-        font-size: 16px;
-        margin-bottom: 15px;
+        font-size: 12px;
+        margin-bottom: 8px;
     }
     
     .popup-our-story-wrapper .story-text p {
-        font-size: 13px;
-        line-height: 1.4;
-        margin-bottom: 10px;
+        font-size: 9px;
+        line-height: 1.2;
+        margin-bottom: 5px;
+    }
+    
+    .popup-our-story-wrapper .back-btn {
+        font-size: 10px;
+        padding: 6px 15px;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .popup-our-story-wrapper .popup-content {
+        grid-template-rows: 0.15fr 1fr;
+    }
+    
+    .popup-our-story-wrapper .story-text p {
+        font-size: 8px;
+        margin-bottom: 3px;
     }
 }
 </style>
 
 <script>
 function openOurStoryPopup() {
-    const popup = document.getElementById('ourStoryPopup');
-    popup.style.display = 'block';
+    document.getElementById('ourStoryPopup').style.display = 'block';
     document.body.style.overflow = 'hidden';
-    
-    // Force reflow for animation
-    popup.offsetHeight;
-    popup.classList.add('showing');
 }
 
 function closePopup() {
@@ -458,33 +304,26 @@ function closePopup() {
     const overlay = popup.querySelector('.popup-overlay');
     const container = popup.querySelector('.popup-container');
     
-    // Add closing animations
     overlay.style.animation = 'fadeOut 0.3s ease-out';
     container.style.animation = 'slideDown 0.3s ease-out';
     
     setTimeout(() => {
         popup.style.display = 'none';
         document.body.style.overflow = 'auto';
-        
-        // Reset animations
         overlay.style.animation = '';
         container.style.animation = '';
     }, 300);
 }
 
-// Close popup when clicking overlay (outside the container)
 document.addEventListener('DOMContentLoaded', function() {
     const overlay = document.getElementById('popupOverlay');
     if (overlay) {
         overlay.addEventListener('click', function(e) {
-            if (e.target === this) {
-                closePopup();
-            }
+            if (e.target === this) closePopup();
         });
     }
 });
 
-// Close popup with Escape key
 document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
         const popup = document.getElementById('ourStoryPopup');
