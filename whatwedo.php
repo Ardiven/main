@@ -208,7 +208,7 @@
             </a>
         </div>
         <div class="whatwedo-right">
-            <img src="img/foto_tps.JPG" alt="Tim Petra Sinergi Team" class="whatwedo-image">
+            <img src="img/TPS25/what we do.jpg" alt="Tim Petra Sinergi Team" class="whatwedo-image">
         </div>
     </div>
 </div>
