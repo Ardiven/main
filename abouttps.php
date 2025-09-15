@@ -37,7 +37,7 @@
         <div class="flex flex-col lg:flex-row ">
             <div class="lg:w-1/2 w-full lg:flex lg:flex-col px-[20px] lg:items-stretch order-2 lg:order-1 ">
                 <h1 class="sm:text-[36px] text-[24px] font-medium leading-tight text-[#FF8B00] font-special mb-4"><span class="md:text-[128px] text-[65px] font-bold">Hello!<br></span>We Are <span class="font-bold">Tim Petra Sinergi</span></h1>
-                <h2 class="text-[#6E5A30] mb-12 font-medium text-[13px] sm:text-[24px]">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirk an hidup yang berhasil dan bermakna</h2>
+                <h2 class="text-[#6E5A30] mb-12 font-medium text-[13px] sm:text-[24px] max-w-[200px] sm:max-w-[600px]">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirk an hidup yang berhasil dan bermakna</h2>
                 <div class="flex flex-row items-center">
                     <a href="https://instagram.com/timpetrasinergi" class="text-white bg-[#FF8B00] md:px-6 px-[22px] md:py-[9px] py-[6px] text-[12px] rounded-lg items-center max-w-fit"
                     style="box-shadow: 0px 0 10px -2px rgba(0,0,0,0.3), 
