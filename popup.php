@@ -25,9 +25,8 @@
                     <div class="story-text">
                         <p>Tim Petra Sinergi adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.</p>
                         
-                        <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.</p>
-                        
-                        <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen.</p>
+                        <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.
+                            <br>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen.</p>
                         
                         <p>Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berghasil dan bermakna.</p>
                     </div>
@@ -82,9 +81,9 @@
 
 .popup-our-story-wrapper .popup-container {
     position: relative;
-    width: 80%;
-    max-width: 1200px;
-    height: 70%;
+    width: 100%;
+    max-width: 1400px;
+    height: 90%;
     background: white;
     border-radius: 15px;
     overflow: hidden;
@@ -114,7 +113,7 @@
 
 .popup-our-story-wrapper .center-content {
     background: white;
-    padding: 80px 50px;
+    padding: 30px;
     overflow-y: auto;
     display: flex;
     flex-direction: column;
@@ -140,7 +139,7 @@
 }
 
 .popup-our-story-wrapper .story-text {
-    margin-bottom: 30px;
+    /* margin-bottom: 30px; */
     flex-grow: 1;
 }
 
@@ -167,7 +166,7 @@
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
     align-self: flex-start;
-    margin-top: 30px;
+    /* margin-top: 30px; */
 }
 
 .popup-our-story-wrapper .back-btn:hover {
@@ -231,7 +230,7 @@
 @media (max-width: 768px) {
     .popup-our-story-wrapper .popup-container {
         width: 95%;
-        height: 90%;
+        max-height: 90%;
     }
     
     .popup-our-story-wrapper .popup-content {
@@ -240,6 +239,7 @@
     }
     
     .popup-our-story-wrapper .left-image {
+        max-height: 250px !important;
         grid-row: 1;
         grid-column: 1;
     }
@@ -248,12 +248,13 @@
         grid-row: 1;
         grid-column: 2;
         flex-direction: column;
+        max-height: 250px !important;
     }
     
     .popup-our-story-wrapper .center-content {
         grid-row: 2;
         grid-column: 1 / -1;
-        padding: 15px;
+        padding: 20px 40px;
         overflow: visible;
         height: auto;
     }
@@ -264,31 +265,47 @@
     }
     
     .popup-our-story-wrapper .story-subtitle {
-        font-size: 12px;
+        font-size: 16px;
         margin-bottom: 8px;
     }
     
     .popup-our-story-wrapper .story-text p {
-        font-size: 9px;
+        font-size: 12px;
         line-height: 1.2;
-        margin-bottom: 5px;
+        margin-bottom: 12px;
     }
     
     .popup-our-story-wrapper .back-btn {
         font-size: 10px;
         padding: 6px 15px;
-        margin-top: 8px;
+        margin-top: 0px;
     }
 }
 
 @media (max-width: 480px) {
+    .popup-our-story-wrapper .popup-container {
+        width: 95%;
+        max-height: 85%;
+    }
     .popup-our-story-wrapper .popup-content {
         grid-template-rows: 0.15fr 1fr;
     }
     
     .popup-our-story-wrapper .story-text p {
-        font-size: 8px;
-        margin-bottom: 3px;
+        font-size: 10px;
+        margin-bottom: 12px;
+    }
+     .popup-our-story-wrapper .left-image {
+        max-height: 250px !important;
+        grid-row: 1;
+        grid-column: 1;
+    }
+    
+    .popup-our-story-wrapper .right-images {
+        grid-row: 1;
+        grid-column: 2;
+        flex-direction: column;
+        max-height: 250px !important;
     }
 }
 </style>

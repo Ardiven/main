@@ -831,7 +831,7 @@
  include 'astor.php'; 
  include 'whatwedo.php'; 
  include 'footer.php'; 
- include 'popup2.php'; 
+ include 'popup.php'; 
  ?>
 
 
