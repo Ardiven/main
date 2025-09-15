@@ -128,6 +128,18 @@
     text-align: left;
     color: #6E5A30;
 }
+.timpetrasinergi {
+        order: 1;
+    }
+    .ourteam {
+        order: 3;
+    }
+    .links{
+        order: 2;
+    }
+    .social{
+        order: 4;
+    }
 
 .footer-copyright .brand {
     font-weight: 700;
@@ -139,6 +151,19 @@
         grid-template-columns: 1fr 1fr;
         gap: 40px;
     }
+    .timpetrasinergi {
+        order: 1;
+    }
+    .ourteam {
+        order: 2;
+    }
+    .links{
+        order: 3;
+    }
+    .social{
+        order: 4;
+    }
+    
 }
 
 /* Mobile Layout - 2x2 Grid */
@@ -161,28 +186,7 @@
     }
     
     /* Top Left - Tim Petra Sinergi */
-    .footer-section:nth-child(1) {
-        grid-column: 1;
-        grid-row: 1;
-    }
     
-    /* Top Right - Our Team (section ke-3 di HTML) */
-    .footer-section:nth-child(3) {
-        grid-column: 2;
-        grid-row: 1;
-    }
-    
-    /* Bottom Left - Links (section ke-2 di HTML) */
-    .footer-section:nth-child(2) {
-        grid-column: 1;
-        grid-row: 2;
-    }
-    
-    /* Bottom Right - Social Media */
-    .footer-section:nth-child(4) {
-        grid-column: 2;
-        grid-row: 2;
-    }
     
     .footer-section .social-footer-links {
         justify-content: flex-start;
@@ -213,6 +217,7 @@
 }
 
 @media (max-width: 480px) {
+    
     .footer-content {
         gap: 25px 30px;
     }
@@ -242,7 +247,7 @@
 <div class="footer-container">
     <div class="footer-content">
         <!-- Section 1: Tim Petra Sinergi -->
-        <div class="footer-section">
+        <div class="footer-section timpetrasinergi">
             <h3>Tim Petra Sinergi</h3>
             <p>Gedung S.103-104<br>
             Universitas Kristen Petra<br>
@@ -251,7 +256,19 @@
         </div>
         
         <!-- Section 2: Our team -->
-        <div class="footer-section">
+        
+        
+        <!-- Section 3: Links -->
+        <div class="footer-section links">
+            <h3>Links</h3>
+            <a href="#home">Home</a>
+            <a href="#recruitment">Open Recruitment</a>
+            <a href="#kegiatan">Kegiatan</a>
+            <a href="#faq">F.A.Q</a>
+            <a href="#login">Login to TPS</a>
+        </div>
+
+        <div class="footer-section ourteam">
             <h3>Our team</h3>
             <a href="ourteam.php">Community Maintain</a>
             <a href="ourteam.php">Event</a>
@@ -261,18 +278,8 @@
             <a href="ourteam.php">Event Office</a>
         </div>
         
-        <!-- Section 3: Links -->
-        <div class="footer-section">
-            <h3>Links</h3>
-            <a href="#home">Home</a>
-            <a href="#recruitment">Open Recruitment</a>
-            <a href="#kegiatan">Kegiatan</a>
-            <a href="#faq">F.A.Q</a>
-            <a href="#login">Login to TPS</a>
-        </div>
-        
         <!-- Section 4: Social Media -->
-        <div class="footer-section">
+        <div class="footer-section social">
             <h3>Our social media networks</h3>
             <p>Tetap update dengan kami lewat media sosial TPS</p>
             <div class="social-footer-links">
