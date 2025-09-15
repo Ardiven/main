@@ -25,15 +25,9 @@
                     <div class="story-text">
                         <p>Tim Petra Sinergi adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.</p>
                         
-                        <p></p>
-                        
                         <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.</p>
                         
-                        <p></p>
-                        
                         <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen.</p>
-                        
-                        <p></p>
                         
                         <p>Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berghasil dan bermakna.</p>
                     </div>
@@ -41,7 +35,7 @@
                     <button class="back-btn" onclick="closePopup()">Back</button>
                 </div>
                 
-                <!-- Right Side - 3 Stacked Horizontal Images -->
+                <!-- Right Side - 3 Stacked Images -->
                 <div class="right-images">
                     <div class="stacked-img">
                         <img src="img/tps_01.JPG" alt="TPS Activity 1">
@@ -49,7 +43,7 @@
                     <div class="stacked-img">
                         <img src="img/foto_tpsweb.JPG" alt="TPS Activity 2">
                     </div>
-                    <div class="stacked-img last-img">
+                    <div class="stacked-img">
                         <img src="img/tps_whatmatters.jpg" alt="TPS Activity 3">
                     </div>
                 </div>
@@ -95,9 +89,9 @@
 
 .popup-our-story-wrapper .popup-container {
     position: relative;
-    width: 90%;
-    max-width: 1400px;
-    height: 75%;
+    width: 80%;
+    max-width: 1200px;
+    height: 70%;
     background: white;
     border-radius: 15px;
     overflow: hidden;
@@ -107,12 +101,12 @@
 
 .popup-our-story-wrapper .popup-content {
     display: grid;
-    grid-template-columns: 1fr 1.5fr 1fr;
+    grid-template-columns: 1fr 2fr 1fr;
     height: 100%;
     gap: 0;
 }
 
-/* Left Side - Single Image */
+/* Left Side - Building Image */
 .popup-our-story-wrapper .left-image {
     background: #2C2C2C;
     width: 100%;
@@ -134,7 +128,7 @@
 .popup-our-story-wrapper .center-content {
     background: white;
     padding: 80px 50px;
-    overflow: hidden;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -159,7 +153,7 @@
 }
 
 .popup-our-story-wrapper .story-text {
-    margin-bottom: 1em;
+    margin-bottom: 30px;
     flex-grow: 1;
 }
 
@@ -169,7 +163,7 @@
     font-size: 16px;
     line-height: 1.7;
     color: #6E5A30;
-    margin-bottom: 0;
+    margin-bottom: 20px;
     text-align: justify;
 }
 
@@ -186,7 +180,7 @@
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
     align-self: flex-start;
-    margin-top: auto;
+    margin-top: 30px;
     z-index: 10;
     position: relative;
 }
@@ -197,7 +191,7 @@
     box-shadow: 0 6px 20px rgba(255, 139, 0, 0.4);
 }
 
-/* Right Side - 3 Stacked Images */
+/* Right Side - 3 Stacked Images Vertically */
 .popup-our-story-wrapper .right-images {
     background: #2C2C2C;
     display: flex;
@@ -211,11 +205,6 @@
     position: relative;
     overflow: hidden;
     border-radius: 0;
-}
-
-.popup-our-story-wrapper .stacked-img.last-img {
-    width: 100%;
-    position: relative;
 }
 
 .popup-our-story-wrapper .stacked-img img {
@@ -265,132 +254,190 @@
     }
 }
 
+/* Custom Scrollbar */
+.popup-our-story-wrapper .center-content::-webkit-scrollbar {
+    width: 6px;
+}
 
-/* Responsive Design */
-@media (max-width: 1200px) {
-    .popup-our-story-wrapper .popup-container {
-        width: calc(100% - 60px);
-        margin: 30px;
-    }
-    
-    .popup-our-story-wrapper .center-content {
-        padding: 60px 40px;
-    }
-    
-    .popup-our-story-wrapper .story-title {
-        font-size: 48px;
+.popup-our-story-wrapper .center-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.popup-our-story-wrapper .center-content::-webkit-scrollbar-thumb {
+    background: #FF8B00;
+    border-radius: 3px;
+}
+
+.popup-our-story-wrapper .center-content::-webkit-scrollbar-thumb:hover {
+    background: #e67a00;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Desktop screens */
+@media (min-width: 1025px) {
+    .popup-our-story-wrapper .back-btn {
+        display: block;
     }
 }
 
-@media (max-width: 992px) {
+/* Large tablets */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .popup-our-story-wrapper .popup-container {
+        width: 85%;
+        height: 75%;
+    }
+    
     .popup-our-story-wrapper .popup-content {
-        grid-template-columns: 1fr;
-        grid-template-rows: 0.4fr 1fr 0.6fr;
-    }
-    
-    .popup-our-story-wrapper .left-image {
-        padding: 20px;
-        align-items: center;
-    }
-    
-    .popup-our-story-wrapper .main-img {
-        height: 80%;
-        width: 60%;
-        max-width: 400px;
+        grid-template-columns: 1fr 1.8fr 0.8fr;
     }
     
     .popup-our-story-wrapper .center-content {
         padding: 40px 30px;
     }
     
-    .popup-our-story-wrapper .right-images {
-        flex-direction: row;
-        gap: 0;
-        padding: 20px;
-    }
-    
-    .popup-our-story-wrapper .stacked-img {
-        margin-right: 10px;
-    }
-    
-    .popup-our-story-wrapper .stacked-img:last-child {
-        margin-right: 0;
-    }
-    
     .popup-our-story-wrapper .story-title {
-        font-size: 40px;
+        font-size: 36px;
+        margin-bottom: 8px;
     }
     
     .popup-our-story-wrapper .story-subtitle {
-        font-size: 22px;
-    }
-}
-
-@media (max-width: 768px) {
-    .popup-our-story-wrapper .popup-container {
-        width: calc(100% - 40px);
-        height: calc(100% - 40px);
-        margin: 20px;
-    }
-    
-    .popup-our-story-wrapper .center-content {
-        padding: 30px 25px;
-    }
-    
-    .popup-our-story-wrapper .story-title {
-        font-size: 32px;
-    }
-    
-    .popup-our-story-wrapper .story-subtitle {
-        font-size: 20px;
+        font-size: 18px;
+        margin-bottom: 25px;
     }
     
     .popup-our-story-wrapper .story-text p {
-        font-size: 15px;
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 15px;
     }
     
     .popup-our-story-wrapper .back-btn {
         padding: 12px 30px;
         font-size: 16px;
+        margin-top: 20px;
+        display: block;
     }
 }
 
-@media (max-width: 480px) {
+/* Mobile screens - Building + 3 stacked photos layout */
+@media (max-width: 768px) {
     .popup-our-story-wrapper .popup-container {
-        width: calc(100% - 20px);
-        height: calc(100% - 20px);
-        margin: 10px;
+        width: 90%;
+        height: 85%;
     }
     
     .popup-our-story-wrapper .popup-content {
-        grid-template-rows: 0.3fr 1.2fr 0.5fr;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr auto;
+        gap: 0;
     }
     
+    /* Building photo on the left - full height */
+    .popup-our-story-wrapper .left-image {
+        display: flex;
+        background: #2C2C2C;
+        grid-row: 1;
+        grid-column: 1;
+    }
+    
+    .popup-our-story-wrapper .main-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    /* 3 photos stacked VERTICALLY on the right */
+    .popup-our-story-wrapper .right-images {
+        grid-row: 1;
+        grid-column: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        background: #2C2C2C;
+    }
+    
+    .popup-our-story-wrapper .stacked-img {
+        flex: 1;
+        height: 100%;
+        border-radius: 0;
+        overflow: hidden;
+    }
+    
+    .popup-our-story-wrapper .stacked-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    /* Text content below both photo sections */
     .popup-our-story-wrapper .center-content {
+        grid-row: 2;
+        grid-column: 1 / -1;
         padding: 25px 20px;
+        overflow-y: auto;
+        background: white;
     }
     
     .popup-our-story-wrapper .story-title {
-        font-size: 28px;
+        font-size: 32px;
+        margin-bottom: 8px;
     }
     
     .popup-our-story-wrapper .story-subtitle {
         font-size: 18px;
+        margin-bottom: 20px;
     }
     
-    .popup-our-story-wrapper .right-images {
-        flex-direction: column;
-        gap: 0;
-        padding: 10px;
+    .popup-our-story-wrapper .story-text {
+        margin-bottom: 15px;
     }
     
-    .popup-our-story-wrapper .stacked-img {
-        margin-right: 0;
-        margin-bottom: 5px;
+    .popup-our-story-wrapper .story-text p {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+        text-align: justify;
     }
     
-    .popup-our-story-wrapper .stacked-img:last-child {
-        margin-bottom: 0;
+    .popup-our-story-wrapper .back-btn {
+        display: none;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    .popup-our-story-wrapper .popup-container {
+        width: 95%;
+        height: 90%;
+    }
+    
+    .popup-our-story-wrapper .popup-content {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr auto;
+    }
+    
+    .popup-our-story-wrapper .center-content {
+        padding: 20px 15px;
+    }
+    
+    .popup-our-story-wrapper .story-title {
+        font-size: 28px;
+        margin-bottom: 6px;
+    }
+    
+    .popup-our-story-wrapper .story-subtitle {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+    
+    .popup-our-story-wrapper .story-text p {
+        font-size: 13px;
+        line-height: 1.4;
+        margin-bottom: 10px;
     }
 }
 </style>
