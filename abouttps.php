@@ -32,10 +32,10 @@
         transform: skewY(150deg);
     }
 </style>
-<section id="hero_old" class="w-full max-h-[960px] relative overflow-hidden pb-6 hero-skew max-w[1129px]">
-    <div class="container mx-auto">
-        <div class="flex flex-wrap justify-center sm:justify-between lg:justify-center">
-            <div class="lg:w-1/2 w-full lg:flex lg:flex-col px-[20px] lg:px-16 order-2 lg:order-1 max-w[1129px]">
+<section id="hero_old" class="w-full max-h-[960px] relative overflow-hidden py-12 hero-skew">
+    <div class="container mx-auto max-w-[1129px]">
+        <div class="flex flex-col lg:flex-row ">
+            <div class="lg:w-1/2 w-full lg:flex lg:flex-col px-[20px] lg:items-stretch order-2 lg:order-1 ">
                 <h1 class="sm:text-[36px] text-[24px] font-medium leading-tight text-[#FF8B00] font-special mb-4"><span class="md:text-[128px] text-[65px] font-bold">Hello!<br></span>We Are <span class="font-bold">Tim Petra Sinergi</span></h1>
                 <h2 class="text-[#6E5A30] mb-12 font-medium text-[13px] sm:text-[24px]">Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirk an hidup yang berhasil dan bermakna</h2>
                 <div class="flex flex-row items-center">
@@ -62,13 +62,13 @@
                     </a>
                 </div>
             </div>
-            <div class="lg:w-5/14 w-full order-1 lg:order-2 flex justify-end relative pb-10">
+            <div class="lg:w-[500px] lg:h-[500px] w-full lg:flex lg:flex-col lg:items-stretch order-1 lg:order-2 flex justify-end relative pb-10">
     <img src="assets/img/tps.png" 
          class="
             w-[120px] h-[120px]
             sm:w-[170px] sm:h-[170px]
             md:w-[200px] md:h-[200px]
-            lg:w-full lg:h-auto 
+            lg:w-[500px] lg:h-[500px] 
             sm:absolute sm:top-0 sm:right-0
             absolute ld:static 
             right-0 top-0 ld:right-auto ld:top-auto
