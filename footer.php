@@ -53,13 +53,12 @@
     margin-top: 20px;
     display: flex;
     gap: 15px;
-    
 }
 
 .footer-section .social-footer-links a {
     display: inline-flex;
     align-items: center;
-    padding: 8px 16px;
+    padding: 10px 18px;
     border-radius: 25px;
     font-weight: 600;
     text-decoration: none;
@@ -67,6 +66,7 @@
     transition: all 0.3s ease;
     white-space: nowrap;
     width: fit-content;
+    box-sizing: border-box;
 }
 
 /* instagram */
@@ -87,7 +87,12 @@
     background: white;
     color: #FF8B00;
     border: 2px solid #FF8B00;
+    padding: 8px 16px;
+    min-width: 100px;   /* biar panjangnya lebih proporsional */
+    text-align: center;
+    justify-content: center;
 }
+
 
 .footer-section .social-footer-links a.line:hover {
     background: #FF8B00;
@@ -110,6 +115,7 @@
     object-fit: contain;
     filter: brightness(50%) saturate(100%) invert(45%) sepia(77%) saturate(1945%) hue-rotate(21deg) brightness(101%) contrast(102%);
     transition: filter 0.3s ease;
+    flex-shrink: 0;
 }
 
 .footer-section .social-footer-links a.line:hover .line-icon {
@@ -127,7 +133,6 @@
 .footer-copyright .brand {
     font-weight: 700;
 }
-
 
 /* Responsive Footer Design */
 @media (max-width: 992px) {
@@ -170,10 +175,16 @@
     
     .footer-section .social-footer-links {
         justify-content: center;
+        gap: 10px;
     }
     
     .footer-section .social-footer-links a {
-        width: fit-content;
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+    
+    .footer-section .social-footer-links a.line {
+        padding: 6px 12px;
     }
     
     .footer-bottom {
@@ -182,56 +193,55 @@
 }
 </style>
 
-    <div class="footer-container">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Tim Petra Sinergi</h3>
-                <p>Gedung S.103-104<br>
-                Universitas Kristen Petra<br>
-                Surabaya, Indonesia</p>
-                <p><strong>Email:</strong> tps@petra.ac.id</p>
-            </div>
-            
-            <div class="footer-section">
-                <h3>Links</h3>
-                <a href="#home">Home</a>
-                <a href="#recruitment">Open Recruitment</a>
-                <a href="#kegiatan">Kegiatan</a>
-                <a href="#faq">F.A.Q</a>
-                <a href="#login">Login to TPS</a>
-            </div>
-            
-            <div class="footer-section">
-                <h3>Our team</h3>
-                <a href="ourteam.php">Community Maintain</a>
-                <a href="ourteam.php">Event</a>
-                <a href="ourteam.php">Secretariat</a>
-                <a href="ourteam.php">Production House</a>
-                <a href="ourteam.php">Branding</a>
-                <a href="ourteam.php">Event Office</a>
-            </div>
-            
-            <div class="footer-section">
-                <h3>Our social media networks</h3>
-                <p>Tetap update dengan kami lewat media sosial TPS</p>
-                <div class="social-footer-links flex flex-row">
-                    <a href="https://instagram.com/timpetrasinergi" class="instagram" target="_blank">
-                        <i class='bx bxl-instagram'></i>
-                        @timpetrasinergi
-                    </a>
-                    <a href="https://line.me/ti/p/@40a54826" class="line" target="_blank">
-                        <img src="img/line1.png" alt="LINE" class="line-icon">
-                        @40a54826
-                    </a>
-                </div>
-            </div>
+<div class="footer-container">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Tim Petra Sinergi</h3>
+            <p>Gedung S.103-104<br>
+            Universitas Kristen Petra<br>
+            Surabaya, Indonesia</p>
+            <p><strong>Email:</strong> tps@petra.ac.id</p>
         </div>
         
-        <div class="footer-bottom">
-            <p class="footer-copyright">
-                © 2025 <span class="brand">Tim Petra Sinergi</span>
-
-                </p>
+        <div class="footer-section">
+            <h3>Links</h3>
+            <a href="#home">Home</a>
+            <a href="#recruitment">Open Recruitment</a>
+            <a href="#kegiatan">Kegiatan</a>
+            <a href="#faq">F.A.Q</a>
+            <a href="#login">Login to TPS</a>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Our team</h3>
+            <a href="ourteam.php">Community Maintain</a>
+            <a href="ourteam.php">Event</a>
+            <a href="ourteam.php">Secretariat</a>
+            <a href="ourteam.php">Production House</a>
+            <a href="ourteam.php">Branding</a>
+            <a href="ourteam.php">Event Office</a>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Our social media networks</h3>
+            <p>Tetap update dengan kami lewat media sosial TPS</p>
+            <div class="social-footer-links">
+                <a href="https://instagram.com/timpetrasinergi" class="instagram" target="_blank">
+                    <i class='bx bxl-instagram'></i>
+                    @timpetrasinergi
+                </a>
+                <a href="https://line.me/ti/p/@40a54826" class="line" target="_blank">
+                    <img src="img/line1.png" alt="LINE" class="line-icon">
+                    @40a54826
+                </a>
+            </div>
         </div>
     </div>
+    
+    <div class="footer-bottom">
+        <p class="footer-copyright">
+            © 2025 <span class="brand">Tim Petra Sinergi</span>
+        </p>
+    </div>
+</div>
 </footer>
