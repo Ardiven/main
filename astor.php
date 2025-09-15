@@ -47,7 +47,7 @@
 
             <!-- Image -->
             <div class="flex justify-center">
-                <img src="assets/img/asto111.jpg" 
+                <img src="img/TPS25/komunitas.png" 
                      alt="Happy students celebrating" 
                      class="rounded-lg shadow-lg w-full max-w-[586px] h-[176px] sm:h-[250px] object-cover">
             </div>
@@ -61,7 +61,7 @@
         <div class="grid  grid-cols-2 gap-3 lg:gap-24 md:gap-12 sm:gap-6 items-center">
             <!-- Image -->
             <div class="flex justify-center">
-                <img src="assets/img/asto111.jpg" 
+                <img src="img/TPS25/syarat.png" 
                      alt="Learning session in classroom" 
                      class="rounded-lg shadow-lg w-full max-w-[586px] h-[173px] sm:h-[250px] object-cover">
             </div>
