@@ -23,9 +23,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Admin" class="w-full h-full object-contain">
+                                    <img src="img/TPS25/icon/commain.png" alt="Admin" class="w-full h-full object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Community Maintaince</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -36,9 +36,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 bg-white min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Design" class="w-16 h-16 object-contain">
+                                    <img src="img/TPS25/icon/event.png" alt="Design" class="w-16 h-16 object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Event</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -49,9 +49,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-9 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Video" class="w-16 h-16 object-contain">
+                                    <img src="img/TPS25/icon/ph.png" alt="Video" class="w-16 h-16 object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Production House</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -62,9 +62,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Event" class="w-16 h-16 object-contain">
+                                    <img src="img/TPS25/icon/office.png" alt="Event" class="w-16 h-16 object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Office</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -75,9 +75,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Social Media" class="w-16 h-16 object-contain">
+                                    <img src="img/TPS25/icon/sekret.png" alt="Social Media" class="w-16 h-16 object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Sekretariat</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -88,9 +88,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-1 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Content Writing" class="w-16 h-16 object-contain">
+                                    <img src="img/TPS25/icon/branding.png" alt="Content Writing" class="w-16 h-16 object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Branding</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -101,9 +101,9 @@
                         <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
                             <div class="flex flex-col items-center ">
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/icon/Office.png" alt="Community" class="w-16 h-16 object-contain">
+                                    <img src="img/TPS25/icon/eval.png" alt="Community" class="w-16 h-16 object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Keminatan Administrasi</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Evaluator</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
                                 </p>
@@ -112,7 +112,7 @@
                             <!-- Right Column - Image -->
 
                         <div class="relative my-auto row-span-1 md:col-span-4 md:row-span-6 md:col-start-9 md:row-start-4">
-                            <img src="img/icon/Office.png" alt="Team Photo" class="max-w-full h-auto">
+                            <img src="img/TPS25/icon/icon.png" alt="Team Photo" class="max-w-full h-auto">
                             <div class="absolute inset-0 bg-petra-blue/10 rounded-2xl"></div>
                         </div>
                     </div>

@@ -47,7 +47,7 @@
     font-size: 64px;
     line-height: 1.1;
     color: #FF8B00;
-    margin-top: 40px;
+    margin-left: 20px;
     margin-bottom: 40px;
     letter-spacing: 0%;
 }
@@ -68,7 +68,7 @@
     border: none;
     cursor: pointer;
     transition: all 0.3s ease;
-    margin-bottom: 40;
+    margin-left: 20px;
 }
 
 .whatwedo-btn-text {
@@ -97,6 +97,7 @@
     display: flex;
     justify-content: flex-end;
     align-items: stretch; 
+    padding-left: 60px;
 }
 
 .whatwedo-image {
@@ -110,9 +111,18 @@
 
 /* Responsive Design */
 @media (max-width: 1200px) {
+    .whatwedo-right {
+        padding-left: 10px;
+    }
+    .whatwedo-content {
+        height: 400px;
+    }
     .whatwedo-image {
         width: 500px;
-        height: 280px;
+        height: 300px;
+    }
+    .whatwedo-title, .whatwedo-btn{
+        margin: 20px 20px;
     }
     
     .whatwedo-background-block {
@@ -122,75 +132,89 @@
 
 @media (max-width: 992px) {
     .whatwedo-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 40px;
+        height: 320px;
     }
-    
     .whatwedo-left {
-        padding-right: 0;
-        max-width: 100%;
+        padding-right: 0px;
     }
-    
-    .whatwedo-image {
-        width: 100%;
-        max-width: 600px;
-        height: 300px;
-    }
-    
-    .whatwedo-title {
+    .subtitle {
         font-size: 48px;
     }
+    .whatwedo-title{
+        font-size: 32px;
+
+        margin: 10px 40px;
+    }
+    .whatwedo-btn-text {
+        font-size: 16px;
+        
+    }
+    .whatwedo-btn {
+        width: 200px;
+        height: 35px;
+        border-radius: 6px;
+        margin: 0px 40px;
+    }
+    .whatwedo-right, .whatwedo-image {
+        height: 280px;
+        width: 380px;
+    }
+    
 }
 
 @media (max-width: 768px) {
-    .whatwedo-section-wrapper {
-        padding: 40px 0;
+    .whatwedo-left {
+        padding-right: 0px;
     }
-    
-    .whatwedo-title {
-        font-size: 36px;
+    .subtitle {
+        font-size: 32px;
     }
-    
-    .whatwedo-btn {
-        width: 250px;
-        height: 40px;
-    }
-    
-    .whatwedo-btn-text {
-        font-size: 18px;
-    }
-    
-    .social-networks-title {
-        font-size: 36px;
-    }
-    
-    .social-networks-subtitle {
+    .whatwedo-title{
         font-size: 24px;
+        padding: 0px 20px;
+        margin: 10px 0px;
     }
-    
-    .social-links {
-        flex-direction: column;
-        align-items: center;
+    .whatwedo-btn-text {
+        font-size: 14px;
+        
+    }
+    .whatwedo-btn {
+        width: 180px;
+        height: 30px;
+        border-radius: 6px;
+        margin: 0px 20px;
+    }
+    .whatwedo-right, .whatwedo-image {
+        height: 200px;
+        width: 275px;
     }
 }
 
 @media (max-width: 480px) {
-    .whatwedo-container {
-        padding: 0 20px;
+    .whatwedo-left {
+        padding-right: 0px;
     }
-    
-    .whatwedo-title {
-        font-size: 28px;
+    .subtitle {
+        font-size: 24px;
     }
-    
-    .whatwedo-btn {
-        width: 200px;
-        height: 36px;
-    }
-    
-    .whatwedo-btn-text {
+    .whatwedo-title{
         font-size: 16px;
+        padding: 0px 20px;
+        margin: 10px 0px;
+    }
+    .whatwedo-btn-text {
+        font-size: 10px;
+        
+    }
+    .whatwedo-btn {
+        width: 124px;
+        height: 22px;
+        border-radius: 6px;
+        margin: 0px 20px;
+    }
+    .whatwedo-right, .whatwedo-image {
+        height: 144px;
+        width: 202px;
     }
 }
 </style>

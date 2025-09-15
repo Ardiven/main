@@ -116,7 +116,7 @@
                         <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
                     0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
                             <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500&h=300&fit=crop&crop=center" alt="Kegiatan SL" class="w-full h-full object-cover">
+                                <img src="img/TPS25/PERAN.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
                             </div>
                             <div class="p-6 flex-1">
                                 <h3 class="font-semibold text-gray-900 text-lg mb-3">Divisi (Persiapan) PERAN WGG</h3>
