@@ -272,8 +272,8 @@
             <h3>Our team</h3>
             <a href="ourteam.php">Community Maintain</a>
             <a href="ourteam.php">Event</a>
-            <a href="ourteam.php">Secretariat</a>
             <a href="ourteam.php">Production House</a>
+            <a href="ourteam.php">Secretariat</a>
             <a href="ourteam.php">Branding</a>
             <a href="ourteam.php">Event Office</a>
         </div>

@@ -158,7 +158,7 @@
                     <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
                 </div>
                 <div class="value-text">
-                    Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, guru kita, supaya kita jadi serupa dengan Kristus.
+                    Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus.
                 </div>
             </div>
             
@@ -169,7 +169,7 @@
                     <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
                 </div>
                 <div class="value-text">
-                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditembus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling menajamkan dan menyadari bagian apa dalam diri yang perlu untuk terus dibentuk.
+                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditebus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling membangun, menajamkan, dan menyadari bagian apa dalam diri yang bisa dibangun dalam hidup.
                 </div>
             </div>
             
@@ -191,7 +191,7 @@
                     <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
                 </div>
                 <div class="value-text">
-                    Refleksi iman … karena kita tau bahwa kita adalah orang jahat, orang berdosa, dan tidak punya harapan, tapi Tuhan Yesus berinisiatif datang, menyelamatkan, dan memberikan harapan untuk kita.
+                    belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpauan yang Tuhan beri pada kita.
                 </div>
             </div>
         </div>
@@ -220,7 +220,7 @@
                         <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
                     </div>
                     <div class="value-text">
-                        Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, guru kita, supaya kita jadi serupa dengan Kristus.
+                        Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus.
                     </div>
             </div>
             </div>
@@ -233,7 +233,7 @@
                     <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
                 </div>
                 <div class="value-text">
-                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditembus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling menajamkan dan menyadari bagian apa dalam diri yang perlu untuk terus dibentuk.
+                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditebus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling membangun, menajamkan, dan menyadari bagian apa dalam diri yang bisa dibangun dalam hidup.
                 </div>
             </div>
             </div>
@@ -257,7 +257,7 @@
                         <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
                     </div>
                     <div class="value-text">
-                        Refleksi iman … karena kita tau bahwa kita adalah orang jahat, orang berdosa, dan tidak punya harapan, tapi Tuhan Yesus berinisiatif datang, menyelamatkan, dan memberikan harapan untuk kita.
+                        belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpauan yang Tuhan beri pada kita.
                     </div>
                 </div>
             </div>

@@ -6,8 +6,8 @@
         <section class="px-4 ">
             <div class="container  px-4 ">
                 <h2 class="text-[40px] font-bold text-[#FF8B00] mb-6">Meet Our Team</h2>
-                <p class="text-[14px] max-w-[344px] text-[#6E5A30] max-w-4xl  ">
-                    Tim Petra Sinergi terdiri dari 7 bagian tim besar yang membantu pengelolaan pembinaan Mahasiswa Baru dan Astor.
+                <p class="text-[14px] max-w-[360px] text-[#6E5A30] max-w-4xl  ">
+                    Tim Petra Sinergi terdiri dari 7 bidang yang membantu penyelenggaraan pembinaan Mahasiswa Baru dan Astor.
                 </p>
             </div>
         </section>
@@ -27,7 +27,8 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Community Maintaince</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang Commain merupakan bidang yang memperhatikan dan menyuarakan kebutuhan komunitas, serta menjadi Quality Assurance untuk memastikan Astor mendapat support melalui semua resources TPS. <br>
+                                    Bidang Community Maintain terdiri dari 2 tim, Tim Commain Astor dan Tim Commain Mentor.
                                 </p>
                             </div>
                         </div>
@@ -40,7 +41,8 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Event</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang Event merupakan bidang yang berfokus pada penyelenggaraan acara-acara untuk Astor dan Maba. Tim Event belajar menyusun secara menyeluruh mulai dari realita, pemetaan kebutuhan-kebutuhan peserta, serta menjawabnya melalui penyelenggaraan event. <br>
+                                    Bidang Event terdiri dari 2 tim, Tim Kelas Besar dan Tim Festival.
                                 </p>
                             </div>
                         </div>
@@ -53,7 +55,8 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Production House</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang PH adalah bidang yang memproduksi karya seni untuk penyampaian materi dan informasi, utuk mendukung pembinaan. PH menyusun mulai dari design, konten yang bersifat audiovisual, content writing, dan website. <br>
+                                    Bidang Production House terdiri dari Tim Design, Content Writing, Content Creator, dan Website.
                                 </p>
                             </div>
                         </div>
@@ -66,7 +69,8 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Office</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang Office adalah bidang yang berlatih untuk menyediakan dan memfasilitasi keperluan rumah tangga, perlengkapan, dan keperluan data untuk mendukung kegiatan pembinaan. Bidang Office juga yang dipercaya mengelola rumah TPS / House of Petra Sinergi. <br>
+                                    Bidang Office terdiri dari Front Office, Data, Logistik.
                                 </p>
                             </div>
                         </div>
@@ -79,7 +83,7 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Sekretariat</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang Sekretariat adalah bidang yang mendukung kegiatan pembinaan melalui administrasi surat menyurat dan keperluan proposal, serta laporan pertanggungjawaban. Buat kamu yang menekuni bidang ini, this may be a challenging place to grow.
                                 </p>
                             </div>
                         </div>
@@ -92,7 +96,7 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Branding</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang Branding adalah bidang yang membangun strategi untuk memperkenalkan Tim Petra Sinergi, supaya culture, values, dan messages pembinaan bisa tersampaikan kepada target audience.
                                 </p>
                             </div>
                         </div>
@@ -105,7 +109,8 @@
                                 </div>
                                 <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Evaluator</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
-                                    TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.
+                                    Bidang yang membuat, mengumpulkan, membaca, dan menyusun laporan analisa pada fenomena-fenomena di Maba agar kita benar-benar memiliki tolak ukur dalam merancang pembinaan untuk mendukung proses maba. <br>
+                                    Bidang Evaluator terdiri dari Tim Polbangmawa dan Tim LEG.
                                 </p>
                             </div>
                         </div>
