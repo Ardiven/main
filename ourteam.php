@@ -25,7 +25,7 @@
                                 <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
                                     <img src="img/TPS25/icon/commain.png" alt="Admin" class="w-full h-full object-contain">
                                 </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Community Maintaince</h3>
+                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Community Maintain</h3>
                                 <p class="text-[#6E5A30] text-[14px]">
                                     Bidang Commain merupakan bidang yang memperhatikan dan menyuarakan kebutuhan komunitas, serta menjadi Quality Assurance untuk memastikan Astor mendapat support melalui semua resources TPS. <br>
                                     Bidang Community Maintain terdiri dari 2 tim, Tim Commain Astor dan Tim Commain Mentor.

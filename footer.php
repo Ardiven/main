@@ -287,7 +287,7 @@
                     <i class='bx bxl-instagram'></i>
                     @timpetrasinergi
                 </a>
-                <a href="https://line.me/ti/p/@40a54826" class="line" target="_blank">
+                <a href="https://line.me/R/ti/p/@szg5752d" class="line" target="_blank">
                     <img src="img/line1.png" alt="LINE" class="line-icon">
                     @40a54826
                 </a>

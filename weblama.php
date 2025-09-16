@@ -9,7 +9,7 @@
                 <p class="text-[18px] sm:text-2xl lg:text-[36px] text-[#ff8b00] font-semibold">Let’s  grow together to be the REAL YOU!</p>
             </div>
             <div class="max-w-[1219px] mx-auto px-[20px]">
-                <img class="hidden md:flex" src="assets/img/newkaldk.png" alt="">
+                <img class="hidden md:flex" src="img/TPS25/kalender.jpg" alt="">
                 <img class="md:hidden" src="assets/img/newkalmb.png" alt="">
             </div>
         </div>
@@ -821,45 +821,46 @@
             </div>
         </div>
     </div>
+
 </section>
 
 
-<style>
-.masthead {
-    height: 100vh;
-    min-height: 500px;
-    background-image: url('img/TPS2425/icamp2024.jpg');
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.masthead:hover {
-    cursor: pointer;
-}
-
-@media(max-width: 768px) {
-    .masthead {
-        background-image: url('img/TPS2425/icamp2024.jpg');
-        background-size: cover;
-    }
-}
-
-.hero-skew::before {
-    content: '';
-    position: absolute;
-    right: -110%;
-    top: 60%;
-    width: 300%;
-    height: 200%;
-    z-index: -1;
-    background-color: #FEE180;
-    opacity: 0.3;
-    transform: skewY(150deg);
-}
-</style>
 
 <section id="hero_old" class="w-full max-h-[960px] relative overflow-hidden py-12 hero-skew">
+    <style>
+    .masthead {
+        height: 100vh;
+        min-height: 500px;
+        background-image: url('img/TPS2425/icamp2024.jpg');
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .masthead:hover {
+        cursor: pointer;
+    }
+
+    @media(max-width: 768px) {
+        .masthead {
+            background-image: url('img/TPS2425/icamp2024.jpg');
+            background-size: cover;
+        }
+    }
+
+    .hero-skew::before {
+        content: '';
+        position: absolute;
+        right: -110%;
+        top: 60%;
+        width: 300%;
+        height: 200%;
+        z-index: -1;
+        background-color: #FEE180;
+        opacity: 0.3;
+        transform: skewY(150deg);
+    }
+    </style>
     <div class="container mx-auto max-w-[1129px]">
         <div class="flex flex-col lg:flex-row">
             <div class="lg:w-1/2 w-full lg:flex lg:flex-col px-[20px] lg:items-stretch order-2 lg:order-1">
@@ -900,7 +901,6 @@
         </div>
     </div>
 </section>
-
 
 
 <!-- Values Section -->
@@ -1062,7 +1062,7 @@
                     <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
                 </div>
                 <div class="value-text">
-                    Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, guru kita, supaya kita jadi serupa dengan Kristus.
+                    Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus.
                 </div>
             </div>
             
@@ -1073,7 +1073,7 @@
                     <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
                 </div>
                 <div class="value-text">
-                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditembus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling menajamkan dan menyadari bagian apa dalam diri yang perlu untuk terus dibentuk.
+                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditebus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling membangun, menajamkan, dan menyadari bagian apa dalam diri yang bisa dibangun dalam hidup.
                 </div>
             </div>
             
@@ -1095,7 +1095,7 @@
                     <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
                 </div>
                 <div class="value-text">
-                    Refleksi iman … karena kita tau bahwa kita adalah orang jahat, orang berdosa, dan tidak punya harapan, tapi Tuhan Yesus berinisiatif datang, menyelamatkan, dan memberikan harapan untuk kita.
+                    belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpahan yang Tuhan beri pada kita.
                 </div>
             </div>
         </div>
@@ -1124,7 +1124,7 @@
                         <img src="img/Visual Values/Visual Values-02.png" alt="Dimuridkan">
                     </div>
                     <div class="value-text">
-                        Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, guru kita, supaya kita jadi serupa dengan Kristus.
+                        Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus.
                     </div>
             </div>
             </div>
@@ -1137,7 +1137,7 @@
                     <img src="img/Visual Values/Visual Values-03.png" alt="Dipersatukan dalam Tuhan">
                 </div>
                 <div class="value-text">
-                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditembus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling menajamkan dan menyadari bagian apa dalam diri yang perlu untuk terus dibentuk.
+                    Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditebus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling membangun, menajamkan, dan menyadari bagian apa dalam diri yang bisa dibangun dalam hidup.
                 </div>
             </div>
             </div>
@@ -1161,7 +1161,7 @@
                         <img src="img/Visual Values/Visual Values-05.png" alt="Membawa Kabar Baik">
                     </div>
                     <div class="value-text">
-                        Refleksi iman … karena kita tau bahwa kita adalah orang jahat, orang berdosa, dan tidak punya harapan, tapi Tuhan Yesus berinisiatif datang, menyelamatkan, dan memberikan harapan untuk kita.
+                        belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpahan yang Tuhan beri pada kita.
                     </div>
                 </div>
             </div>
@@ -1171,36 +1171,36 @@
         <div class="swiper-pagination mt-8"></div>
     </div>
     </div>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    if (typeof Swiper !== 'undefined') {
-        var swiper = new Swiper(".mySwiper2", {
-            loop: true,
-            grabCursor: true,
-            spaceBetween: 30,
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-            autoplay: {
-                delay: 5000,
-                disableOnInteraction: false,
-            },
-            breakpoints: {
-                0: {
-                    slidesPerView: 1
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof Swiper !== 'undefined') {
+            var swiper = new Swiper(".mySwiper2", {
+                loop: true,
+                grabCursor: true,
+                spaceBetween: 30,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
                 },
-                640: {
-                    slidesPerView: 2
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
                 },
-                960: {
-                    slidesPerView: 3
+                breakpoints: {
+                    0: {
+                        slidesPerView: 1
+                    },
+                    640: {
+                        slidesPerView: 2
+                    },
+                    960: {
+                        slidesPerView: 3
+                    }
                 }
-            }
-        });
-    }
-});
-</script>
+            });
+        }
+    });
+    </script>
     
 </section>
 
@@ -1341,704 +1341,708 @@ document.addEventListener('DOMContentLoaded', function() {
         </div>
     </section>
 
-    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
-<style>
-    .bg-classroom {
-        background-image: url('assets/img/astor25.jpg');
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-    }
-    
-    /* Fallback with gradient overlay */
-    .bg-fallback {
-        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-    }
-</style>
+
 
 <!-- Main Section with Background -->
-<section class="relative">
-    <div class="bg-classroom w-full lg:h-[400px] md:h-[250px] sm:h-[200px] h-[129px] flex items-end">
-        <!-- Content overlay -->
-        <div class="relative z-10 text-white flex flex-col px-4 sm:px-6 md:px-12 lg:px-48 pb-8">
-            <h1 class="lg:text-[155px] md:text-[80px] sm:text-[60px] text-[48px] font-bold leading-none">
-                ASTOR
-            </h1>
-            <p class="lg:text-[45px] md:text-[24px] sm:text-[20px] text-[18px] opacity-90 -mt-1 md:-mt-2 sm:-mt-1.5 xs:-mt-1">
-                Asisten Tutorial
-            </p>
-        </div>
-    </div>
-</section>
-
-<!-- Community Section -->
-<section class="bg-white pt-12">
-    <div class="container mx-auto px-6 max-w-[1219px]">
-        <div class="grid grid-cols-2 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
-            <!-- Text Content -->
-            <div class="space-y-6">
-                <h2 class="text-[13px] lg:text-2xl md:text-xl sm:text-lg text-[#6E5A30] leading-tight">
-                    <span class="font-bold">Komunitas</span> orang yang <span class="font-bold">menerima</span>
-                    <span class="font-bold">Kasih Tuhan</span> yang ditunjukkan lewat
-                    <span class="font-bold">pengorbanan-Nya di kayu salib</span> dan
-                    mau <span class="font-bold">belajar mengasihi</span> serta mau
-                    <span class="font-bold">bertumbuh</span> hingga menjadi <span class="font-bold">lulusan
-                    yang taat dan setia sampai akhir
-                    hidupnya</span>
-                </h2>
-            </div>
-
-            <!-- Image -->
-            <div class="flex justify-center">
-                <img src="img/TPS25/komunitas.png" 
-                     alt="Happy students celebrating" 
-                     class="rounded-lg shadow-lg w-full max-w-[586px] h-[176px] sm:h-[250px] object-cover">
+<section id="astor">
+    <style>
+        .bg-classroom {
+            background-image: url('assets/img/astor25.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        /* Fallback with gradient overlay */
+        .bg-fallback {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+    </style>
+    <section class="relative">
+        <div class="bg-classroom w-full lg:h-[400px] md:h-[250px] sm:h-[200px] h-[129px] flex items-end">
+            <!-- Content overlay -->
+            <div class="relative z-10 text-white flex flex-col px-4 sm:px-6 md:px-12 lg:px-48 pb-8">
+                <h1 class="lg:text-[155px] md:text-[80px] sm:text-[60px] text-[48px] font-bold leading-none">
+                    ASTOR
+                </h1>
+                <p class="lg:text-[45px] md:text-[24px] sm:text-[20px] text-[18px] opacity-90 -mt-1 md:-mt-2 sm:-mt-1.5 xs:-mt-1">
+                    Asisten Tutorial
+                </p>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Requirements Section -->
-<section class="py-12 sm:py-18">
-    <div class="container mx-auto px-6 max-w-[1219px]">
-        <div class="grid  grid-cols-2 gap-3 lg:gap-24 md:gap-12 sm:gap-6 items-center">
-            <!-- Image -->
-            <div class="flex justify-center">
-                <img src="img/TPS25/syarat.png" 
-                     alt="Learning session in classroom" 
-                     class="rounded-lg shadow-lg w-full max-w-[586px] h-[173px] sm:h-[250px] object-cover">
-            </div>
-
-            <!-- Requirements Content -->
-            <div class="space-y-0">
-                <div>
-                    <h3 class="text-xs md:text-base sm:text-sm text-[#6E5A30] ">
-                        Apa syarat menjadi <span class="font-bold">Astor</span>?
-                    </h3>
+    <!-- Community Section -->
+    <section class="bg-white pt-12">
+        <div class="container mx-auto px-6 max-w-[1219px]">
+            <div class="grid grid-cols-2 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
+                <!-- Text Content -->
+                <div class="space-y-6">
+                    <h2 class="text-[13px] lg:text-2xl md:text-xl sm:text-lg text-[#6E5A30] leading-tight">
+                        <span class="font-bold">Komunitas</span> orang yang <span class="font-bold">menerima</span>
+                        <span class="font-bold">Kasih Tuhan</span> yang ditunjukkan lewat
+                        <span class="font-bold">pengorbanan-Nya di kayu salib</span> dan
+                        mau <span class="font-bold">belajar mengasihi</span> serta mau
+                        <span class="font-bold">bertumbuh</span> hingga menjadi <span class="font-bold">lulusan
+                        yang taat dan setia sampai akhir
+                        hidupnya</span>
+                    </h2>
                 </div>
 
+                <!-- Image -->
+                <div class="flex justify-center">
+                    <img src="img/TPS25/komunitas.png" 
+                        alt="Happy students celebrating" 
+                        class="rounded-lg shadow-lg w-full max-w-[586px] h-[176px] sm:h-[250px] object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements Section -->
+    <section class="py-12 sm:py-18">
+        <div class="container mx-auto px-6 max-w-[1219px]">
+            <div class="grid  grid-cols-2 gap-3 lg:gap-24 md:gap-12 sm:gap-6 items-center">
+                <!-- Image -->
+                <div class="flex justify-center">
+                    <img src="img/TPS25/syarat.png" 
+                        alt="Learning session in classroom" 
+                        class="rounded-lg shadow-lg w-full max-w-[586px] h-[173px] sm:h-[250px] object-cover">
+                </div>
+
+                <!-- Requirements Content -->
                 <div class="space-y-0">
-                    <div class="flex items-start space-x-1">
-                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                            IPK yang diiselsaikan (hingga semester genap) ≥ 2.50
-                        </p>
+                    <div>
+                        <h3 class="text-xs md:text-base sm:text-sm text-[#6E5A30] ">
+                            Apa syarat menjadi <span class="font-bold">Astor</span>?
+                        </h3>
                     </div>
 
-                    <div class="flex items-start space-x-1">
-                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                            Beriman Kristiani
-                        </p>
-                    </div>
-
-                    <div class="flex items-start space-x-1">
-                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                            Terkorkati di LEG dan ingin melanjutkan proses belajar
-                        </p>
-                    </div>
-
-                    <div class="flex items-start space-x-1">
-                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                            Mau belajar membangun hidup melalui pelayanan Astor
-                        </p>
-                    </div>
-
-                    <div class="flex items-start space-x-1">
-                        <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
-                        <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                            Bersedia mengikuti rangkaian pembinaan Astor
-                        </p>
-                    </div>
-
-                    <div class="ml-5 sm:ml-4 space-y-0">
+                    <div class="space-y-0">
                         <div class="flex items-start space-x-1">
                             <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
                             <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                                Semester Genap: KTB, Pastor, SL*, DM, Peralatan WGO, I-Camp
+                                IPK yang diiselsaikan (hingga semester genap) ≥ 2.50
                             </p>
                         </div>
+
                         <div class="flex items-start space-x-1">
                             <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
                             <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
-                                Semester Gasal: KTB, Pastor, Briefing LEG
+                                Beriman Kristiani
                             </p>
+                        </div>
+
+                        <div class="flex items-start space-x-1">
+                            <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                            <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
+                                Terkorkati di LEG dan ingin melanjutkan proses belajar
+                            </p>
+                        </div>
+
+                        <div class="flex items-start space-x-1">
+                            <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                            <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
+                                Mau belajar membangun hidup melalui pelayanan Astor
+                            </p>
+                        </div>
+
+                        <div class="flex items-start space-x-1">
+                            <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                            <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
+                                Bersedia mengikuti rangkaian pembinaan Astor
+                            </p>
+                        </div>
+
+                        <div class="ml-5 sm:ml-4 space-y-0">
+                            <div class="flex items-start space-x-1">
+                                <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                                <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
+                                    Semester Genap: KTB, Pastor, SL*, DM, Peralatan WGO, I-Camp
+                                </p>
+                            </div>
+                            <div class="flex items-start space-x-1">
+                                <div class="w-1 h-1 sm:w-[5px] sm:h-[5px] bg-[#6E5A30] rounded-full mt-2 sm:mt-1.5 flex-shrink-0"></div>
+                                <p class="text-[#6E5A30] text-[10px] md:text-[13px] sm:text-xs leading-tight sm:leading-normal">
+                                    Semester Gasal: KTB, Pastor, Briefing LEG
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
+        <script>
+            // Check if background image loads successfully
+            function checkImageLoad() {
+                const testImg = new Image();
+                testImg.onload = function() {
+                    console.log('Background image loaded successfully');
+                };
+                testImg.onerror = function() {
+                    console.warn('Background image failed to load, using fallback');
+                    // Switch to fallback background
+                    const bgElement = document.querySelector('.bg-classroom');
+                    if (bgElement) {
+                        bgElement.classList.remove('bg-classroom');
+                        bgElement.classList.add('bg-fallback');
+                    }
+                };
+                testImg.src = 'assets/img/astor25.jpg';
+            }
+
+            // Run check when page loads
+            document.addEventListener('DOMContentLoaded', checkImageLoad);
+        </script>
+    </section>
 </section>
 
-<script>
-    // Check if background image loads successfully
-    function checkImageLoad() {
-        const testImg = new Image();
-        testImg.onload = function() {
-            console.log('Background image loaded successfully');
-        };
-        testImg.onerror = function() {
-            console.warn('Background image failed to load, using fallback');
-            // Switch to fallback background
-            const bgElement = document.querySelector('.bg-classroom');
-            if (bgElement) {
-                bgElement.classList.remove('bg-classroom');
-                bgElement.classList.add('bg-fallback');
-            }
-        };
-        testImg.src = 'assets/img/astor25.jpg';
-    }
 
-    // Run check when page loads
-    document.addEventListener('DOMContentLoaded', checkImageLoad);
-</script>
 
 <!-- What We Do Section -->
 <section id="whatwedo" class="whatwedo-section-wrapper">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
-<style>
-.whatwedo-section-wrapper {
-    position: relative;
-    width: 100%;
-    min-height: 200px;
-    background: #FCF9EF;
-    overflow: hidden;
-}
-
-.whatwedo-container {
-    position: relative;
-    max-width: 1220px;
-    margin: 0 auto;
-}
-
-.whatwedo-background-block {
-    position: absolute;
-    width: 60%;
-    height: 70%;
-    left: -45px;
-    top: 0;
-    background: #FCF9EF;
-    z-index: 1;
-}
-
-.whatwedo-content {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 200px;
-    z-index: 2;
-}
-
-.whatwedo-left {
-    flex: 0 0 50%;
-    max-width: 600px;
-    padding-right: 40px;
-}
-
-.whatwedo-title {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 500;
-    font-size: 64px;
-    line-height: 1.1;
-    color: #FF8B00;
-    margin-left: 20px;
-    margin-bottom: 40px;
-    letter-spacing: 0%;
-}
-
-.whatwedo-title .subtitle {
-    font-weight: 700;
-    color: #FF8B00;
-    display: block;
-}
-
-.whatwedo-btn {
-    display: inline-block;
-    width: 300px;
-    height: 45px;
-    background: #FF8B00;
-    border-radius: 8px;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    margin-left: 20px;
-}
-
-.whatwedo-btn-text {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
-    font-size: 20px;
-    line-height: 100%;
-    text-align: center;
-    color: white;
-    letter-spacing: 0%;
-}
-
-.whatwedo-btn:hover {
-    background: #e67a00;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
-}
-
-.whatwedo-right {
-    flex: 1;
-    display: flex;
-    justify-content: flex-end;
-    align-items: stretch; 
-    padding-left: 60px;
-}
-
-.whatwedo-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: right center;
-}
-
-
-
-/* Responsive Design */
-@media (max-width: 1200px) {
-    .whatwedo-right {
-        padding-left: 10px;
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+    .whatwedo-section-wrapper {
+        position: relative;
+        width: 100%;
+        min-height: 200px;
+        background: #FCF9EF;
+        overflow: hidden;
     }
-    .whatwedo-content {
-        height: 400px;
+
+    .whatwedo-container {
+        position: relative;
+        max-width: 1220px;
+        margin: 0 auto;
     }
-    .whatwedo-image {
-        width: 500px;
-        height: 300px;
-    }
-    .whatwedo-title, .whatwedo-btn{
-        margin: 20px 20px;
-    }
-    
+
     .whatwedo-background-block {
-        width: 700px;
+        position: absolute;
+        width: 60%;
+        height: 70%;
+        left: -45px;
+        top: 0;
+        background: #FCF9EF;
+        z-index: 1;
     }
-}
 
-@media (max-width: 992px) {
     .whatwedo-content {
-        height: 320px;
-    }
-    .whatwedo-left {
-        padding-right: 0px;
-    }
-    .subtitle {
-        font-size: 48px;
-    }
-    .whatwedo-title{
-        font-size: 32px;
-
-        margin: 10px 40px;
-    }
-    .whatwedo-btn-text {
-        font-size: 16px;
-        
-    }
-    .whatwedo-btn {
-        width: 200px;
-        height: 35px;
-        border-radius: 6px;
-        margin: 0px 40px;
-    }
-    .whatwedo-right, .whatwedo-image {
-        height: 280px;
-        width: 380px;
-    }
-    
-}
-
-@media (max-width: 768px) {
-    .whatwedo-left {
-        padding-right: 0px;
-    }
-    .subtitle {
-        font-size: 32px;
-    }
-    .whatwedo-title{
-        font-size: 24px;
-        padding: 0px 20px;
-        margin: 10px 0px;
-    }
-    .whatwedo-btn-text {
-        font-size: 14px;
-        
-    }
-    .whatwedo-btn {
-        width: 180px;
-        height: 30px;
-        border-radius: 6px;
-        margin: 0px 20px;
-    }
-    .whatwedo-right, .whatwedo-image {
-        height: 200px;
-        width: 275px;
-    }
-}
-
-@media (max-width: 480px) {
-    .whatwedo-left {
-        padding-right: 0px;
-    }
-    .subtitle {
-        font-size: 24px;
-    }
-    .whatwedo-title{
-        font-size: 16px;
-        padding: 0px 20px;
-        margin: 10px 0px;
-    }
-    .whatwedo-btn-text {
-        font-size: 10px;
-        
-    }
-    .whatwedo-btn {
-        width: 124px;
-        height: 22px;
-        border-radius: 6px;
-        margin: 0px 20px;
-    }
-    .whatwedo-right, .whatwedo-image {
-        height: 144px;
-        width: 202px;
-    }
-}
-</style>
-
-<div class="whatwedo-container">
-    <div class="whatwedo-background-block"></div>
-    <div class="whatwedo-content">
-        <div class="whatwedo-left">
-            <h1 class="whatwedo-title">
-                This is<br>
-                <span class="subtitle">What We Do</span>
-            </h1>
-            <a href="ourteam.php" class="whatwedo-btn">
-                <span class="whatwedo-btn-text">More About Our Team</span>
-            </a>
-        </div>
-        <div class="whatwedo-right">
-            <img src="img/TPS25/what we do.jpg" alt="Tim Petra Sinergi Team" class="whatwedo-image">
-        </div>
-    </div>
-</div>
-</section>
-
-<footer class="footer">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
-<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-
-<style>
-.footer {
-    width: 100%;
-    background: white;
-    color: #6E5A30;
-    padding: 60px 0 40px;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-}
-
-.footer-container {
-    max-width: 1440px;
-    margin: 0 auto;
-    padding: 0 45px;
-}
-
-.footer-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 60px;
-    margin-bottom: 40px;
-}
-
-.footer-section h3 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
-    font-size: 18px;
-    color: #6E5A30;
-    margin-bottom: 20px;
-}
-
-.footer-section p,
-.footer-section a {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 1.6;
-    color: #6E5A30;
-    text-decoration: none;
-    display: block;
-    margin-bottom: 8px;
-}
-
-.footer-section a:hover {
-    color: #FF8B00;
-    transition: color 0.3s ease;
-}
-
-.footer-section .social-footer-links {
-    margin-top: 20px;
-    display: flex;
-    gap: 15px;
-}
-
-.footer-section .social-footer-links a {
-    display: inline-flex;
-    align-items: center;
-    padding: 10px 18px;
-    border-radius: 25px;
-    font-weight: 600;
-    text-decoration: none;
-    font-size: 14px;
-    transition: all 0.3s ease;
-    white-space: nowrap;
-    width: fit-content;
-    box-sizing: border-box;
-}
-
-/* instagram */
-.footer-section .social-footer-links a.instagram {
-    background: #FF8B00;
-    color: white;
-    border: none;
-}
-
-.footer-section .social-footer-links a.instagram:hover {
-    background: #e67a00;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
-}
-
-/* line */
-.footer-section .social-footer-links a.line {
-    background: white;
-    color: #FF8B00;
-    border: 2px solid #FF8B00;
-    padding: 8px 16px;
-    min-width: 100px;
-    text-align: center;
-    justify-content: center;
-}
-
-.footer-section .social-footer-links a.line:hover {
-    background: #FF8B00;
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
-}
-
-.footer-section .social-footer-links a.instagram i {
-    font-size: 18px;
-    margin-right: 8px;
-    display: flex;
-    align-items: center;
-}
-
-.footer-section .social-footer-links a.line .line-icon {
-    width: 18px;
-    height: 18px;
-    margin-right: 8px;
-    object-fit: contain;
-    filter: brightness(50%) saturate(100%) invert(45%) sepia(77%) saturate(1945%) hue-rotate(21deg) brightness(101%) contrast(102%);
-    transition: filter 0.3s ease;
-    flex-shrink: 0;
-}
-
-.footer-section .social-footer-links a.line:hover .line-icon {
-    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
-}
-
-.footer-copyright {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 400;
-    font-size: 14px;
-    text-align: left;
-    color: #6E5A30;
-}
-.timpetrasinergi {
-        order: 1;
-    }
-    .ourteam {
-        order: 3;
-    }
-    .links{
-        order: 2;
-    }
-    .social{
-        order: 4;
-    }
-
-.footer-copyright .brand {
-    font-weight: 700;
-}
-
-/* Responsive Footer Design */
-@media (max-width: 992px) {
-    .footer-content {
-        grid-template-columns: 1fr 1fr;
-        gap: 40px;
-    }
-    .timpetrasinergi {
-        order: 1;
-    }
-    .ourteam {
-        order: 2;
-    }
-    .links{
-        order: 3;
-    }
-    .social{
-        order: 4;
-    }
-    
-}
-
-/* Mobile Layout - 2x2 Grid */
-@media (max-width: 768px) {
-    .footer {
-        padding: 40px 0 30px;
-    }
-    
-    .footer-container {
-        padding: 0 20px;
-    }
-    
-    .footer-content {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: auto auto;
-        gap: 30px 40px;
-        margin-bottom: 30px;
-        text-align: left;
-    }
-    
-    /* Top Left - Tim Petra Sinergi */
-    
-    
-    .footer-section .social-footer-links {
-        justify-content: flex-start;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-    
-    .footer-section .social-footer-links a {
-        flex-direction: row;
+        position: relative;
+        display: flex;
         align-items: center;
-        padding: 8px 12px;
-        font-size: 12px;
-        min-width: auto;
+        justify-content: space-between;
+        min-height: 200px;
+        z-index: 2;
     }
-    
-    .footer-section .social-footer-links a.instagram i {
-        margin-right: 6px;
-        margin-bottom: 0;
-        font-size: 16px;
-    }
-    
-    .footer-section .social-footer-links a.line .line-icon {
-        margin-right: 6px;
-        margin-bottom: 0;
-        width: 16px;
-        height: 16px;
-    }
-}
 
-@media (max-width: 480px) {
-    
-    .footer-content {
-        gap: 25px 30px;
+    .whatwedo-left {
+        flex: 0 0 50%;
+        max-width: 600px;
+        padding-right: 40px;
     }
-    
-    .footer-section h3 {
-        font-size: 16px;
-        margin-bottom: 15px;
-    }
-    
-    .footer-section p,
-    .footer-section a {
-        font-size: 13px;
-        margin-bottom: 6px;
-    }
-    
-    .footer-section .social-footer-links {
-        gap: 8px;
-    }
-    
-    .footer-section .social-footer-links a {
-        padding: 6px 10px;
-        font-size: 11px;
-    }
-}
-</style>
 
-<div class="footer-container">
-    <div class="footer-content">
-        <!-- Section 1: Tim Petra Sinergi -->
-        <div class="footer-section timpetrasinergi">
-            <h3>Tim Petra Sinergi</h3>
-            <p>Gedung S.103-104<br>
-            Universitas Kristen Petra<br>
-            Surabaya, Indonesia</p>
-            <p><strong>Email:</strong> tps@petra.ac.id</p>
-        </div>
-        
-        <!-- Section 2: Our team -->
-        
-        
-        <!-- Section 3: Links -->
-        <div class="footer-section links">
-            <h3>Links</h3>
-            <a href="#home">Home</a>
-            <a href="#recruitment">Open Recruitment</a>
-            <a href="#kegiatan">Kegiatan</a>
-            <a href="#faq">F.A.Q</a>
-            <a href="#login">Login to TPS</a>
-        </div>
+    .whatwedo-title {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 500;
+        font-size: 64px;
+        line-height: 1.1;
+        color: #FF8B00;
+        margin-left: 20px;
+        margin-bottom: 40px;
+        letter-spacing: 0%;
+    }
 
-        <div class="footer-section ourteam">
-            <h3>Our team</h3>
-            <a href="ourteam.php">Community Maintain</a>
-            <a href="ourteam.php">Event</a>
-            <a href="ourteam.php">Secretariat</a>
-            <a href="ourteam.php">Production House</a>
-            <a href="ourteam.php">Branding</a>
-            <a href="ourteam.php">Event Office</a>
-        </div>
+    .whatwedo-title .subtitle {
+        font-weight: 700;
+        color: #FF8B00;
+        display: block;
+    }
+
+    .whatwedo-btn {
+        display: inline-block;
+        width: 300px;
+        height: 45px;
+        background: #FF8B00;
+        border-radius: 8px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-left: 20px;
+    }
+
+    .whatwedo-btn-text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 100%;
+        text-align: center;
+        color: white;
+        letter-spacing: 0%;
+    }
+
+    .whatwedo-btn:hover {
+        background: #e67a00;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
+    }
+
+    .whatwedo-right {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+        align-items: stretch; 
+        padding-left: 60px;
+    }
+
+    .whatwedo-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: right center;
+    }
+
+
+
+    /* Responsive Design */
+    @media (max-width: 1200px) {
+        .whatwedo-right {
+            padding-left: 10px;
+        }
+        .whatwedo-content {
+            height: 400px;
+        }
+        .whatwedo-image {
+            width: 500px;
+            height: 300px;
+        }
+        .whatwedo-title, .whatwedo-btn{
+            margin: 20px 20px;
+        }
         
-        <!-- Section 4: Social Media -->
-        <div class="footer-section social">
-            <h3>Our social media networks</h3>
-            <p>Tetap update dengan kami lewat media sosial TPS</p>
-            <div class="social-footer-links">
-                <a href="https://instagram.com/timpetrasinergi" class="instagram" target="_blank">
-                    <i class='bx bxl-instagram'></i>
-                    @timpetrasinergi
+        .whatwedo-background-block {
+            width: 700px;
+        }
+    }
+
+    @media (max-width: 992px) {
+        .whatwedo-content {
+            height: 320px;
+        }
+        .whatwedo-left {
+            padding-right: 0px;
+        }
+        .subtitle {
+            font-size: 48px;
+        }
+        .whatwedo-title{
+            font-size: 32px;
+
+            margin: 10px 40px;
+        }
+        .whatwedo-btn-text {
+            font-size: 16px;
+            
+        }
+        .whatwedo-btn {
+            width: 200px;
+            height: 35px;
+            border-radius: 6px;
+            margin: 0px 40px;
+        }
+        .whatwedo-right, .whatwedo-image {
+            height: 280px;
+            width: 380px;
+        }
+        
+    }
+
+    @media (max-width: 768px) {
+        .whatwedo-left {
+            padding-right: 0px;
+        }
+        .subtitle {
+            font-size: 32px;
+        }
+        .whatwedo-title{
+            font-size: 24px;
+            padding: 0px 20px;
+            margin: 10px 0px;
+        }
+        .whatwedo-btn-text {
+            font-size: 14px;
+            
+        }
+        .whatwedo-btn {
+            width: 180px;
+            height: 30px;
+            border-radius: 6px;
+            margin: 0px 20px;
+        }
+        .whatwedo-right, .whatwedo-image {
+            height: 200px;
+            width: 275px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .whatwedo-left {
+            padding-right: 0px;
+        }
+        .subtitle {
+            font-size: 24px;
+        }
+        .whatwedo-title{
+            font-size: 16px;
+            padding: 0px 20px;
+            margin: 10px 0px;
+        }
+        .whatwedo-btn-text {
+            font-size: 10px;
+            
+        }
+        .whatwedo-btn {
+            width: 124px;
+            height: 22px;
+            border-radius: 6px;
+            margin: 0px 20px;
+        }
+        .whatwedo-right, .whatwedo-image {
+            height: 144px;
+            width: 202px;
+        }
+    }
+    </style>
+
+    <div class="whatwedo-container">
+        <div class="whatwedo-background-block"></div>
+        <div class="whatwedo-content">
+            <div class="whatwedo-left">
+                <h1 class="whatwedo-title">
+                    This is<br>
+                    <span class="subtitle">What We Do</span>
+                </h1>
+                <a href="ourteam.php" class="whatwedo-btn">
+                    <span class="whatwedo-btn-text">More About Our Team</span>
                 </a>
-                <a href="https://line.me/ti/p/@40a54826" class="line" target="_blank">
-                    <img src="img/line1.png" alt="LINE" class="line-icon">
-                    @40a54826
-                </a>
+            </div>
+            <div class="whatwedo-right">
+                <img src="img/TPS25/what we do.jpg" alt="Tim Petra Sinergi Team" class="whatwedo-image">
             </div>
         </div>
     </div>
-    
-    <div class="footer-bottom">
-        <p class="footer-copyright">
-            © 2025 <span class="brand">Tim Petra Sinergi</span>
-        </p>
+</section>
+
+
+<footer class="footer">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+    .footer {
+        width: 100%;
+        background: white;
+        color: #6E5A30;
+        padding: 60px 0 40px;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .footer-container {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 45px;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 60px;
+        margin-bottom: 40px;
+    }
+
+    .footer-section h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        color: #6E5A30;
+        margin-bottom: 20px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #6E5A30;
+        text-decoration: none;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .footer-section a:hover {
+        color: #FF8B00;
+        transition: color 0.3s ease;
+    }
+
+    .footer-section .social-footer-links {
+        margin-top: 20px;
+        display: flex;
+        gap: 15px;
+    }
+
+    .footer-section .social-footer-links a {
+        display: inline-flex;
+        align-items: center;
+        padding: 10px 18px;
+        border-radius: 25px;
+        font-weight: 600;
+        text-decoration: none;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        white-space: nowrap;
+        width: fit-content;
+        box-sizing: border-box;
+    }
+
+    /* instagram */
+    .footer-section .social-footer-links a.instagram {
+        background: #FF8B00;
+        color: white;
+        border: none;
+    }
+
+    .footer-section .social-footer-links a.instagram:hover {
+        background: #e67a00;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
+    }
+
+    /* line */
+    .footer-section .social-footer-links a.line {
+        background: white;
+        color: #FF8B00;
+        border: 2px solid #FF8B00;
+        padding: 8px 16px;
+        min-width: 100px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .footer-section .social-footer-links a.line:hover {
+        background: #FF8B00;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
+    }
+
+    .footer-section .social-footer-links a.instagram i {
+        font-size: 18px;
+        margin-right: 8px;
+        display: flex;
+        align-items: center;
+    }
+
+    .footer-section .social-footer-links a.line .line-icon {
+        width: 18px;
+        height: 18px;
+        margin-right: 8px;
+        object-fit: contain;
+        filter: brightness(50%) saturate(100%) invert(45%) sepia(77%) saturate(1945%) hue-rotate(21deg) brightness(101%) contrast(102%);
+        transition: filter 0.3s ease;
+        flex-shrink: 0;
+    }
+
+    .footer-section .social-footer-links a.line:hover .line-icon {
+        filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
+    }
+
+    .footer-copyright {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        text-align: left;
+        color: #6E5A30;
+    }
+    .timpetrasinergi {
+            order: 1;
+        }
+        .ourteam {
+            order: 3;
+        }
+        .links{
+            order: 2;
+        }
+        .social{
+            order: 4;
+        }
+
+    .footer-copyright .brand {
+        font-weight: 700;
+    }
+
+    /* Responsive Footer Design */
+    @media (max-width: 992px) {
+        .footer-content {
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .timpetrasinergi {
+            order: 1;
+        }
+        .ourteam {
+            order: 2;
+        }
+        .links{
+            order: 3;
+        }
+        .social{
+            order: 4;
+        }
+        
+    }
+
+    /* Mobile Layout - 2x2 Grid */
+    @media (max-width: 768px) {
+        .footer {
+            padding: 40px 0 30px;
+        }
+        
+        .footer-container {
+            padding: 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 30px 40px;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        
+        /* Top Left - Tim Petra Sinergi */
+        
+        
+        .footer-section .social-footer-links {
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .footer-section .social-footer-links a {
+            flex-direction: row;
+            align-items: center;
+            padding: 8px 12px;
+            font-size: 12px;
+            min-width: auto;
+        }
+        
+        .footer-section .social-footer-links a.instagram i {
+            margin-right: 6px;
+            margin-bottom: 0;
+            font-size: 16px;
+        }
+        
+        .footer-section .social-footer-links a.line .line-icon {
+            margin-right: 6px;
+            margin-bottom: 0;
+            width: 16px;
+            height: 16px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        
+        .footer-content {
+            gap: 25px 30px;
+        }
+        
+        .footer-section h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        
+        .footer-section p,
+        .footer-section a {
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+        
+        .footer-section .social-footer-links {
+            gap: 8px;
+        }
+        
+        .footer-section .social-footer-links a {
+            padding: 6px 10px;
+            font-size: 11px;
+        }
+    }
+    </style>
+
+    <div class="footer-container">
+        <div class="footer-content">
+            <!-- Section 1: Tim Petra Sinergi -->
+            <div class="footer-section timpetrasinergi">
+                <h3>Tim Petra Sinergi</h3>
+                <p>Gedung S.103-104<br>
+                Universitas Kristen Petra<br>
+                Surabaya, Indonesia</p>
+                <p><strong>Email:</strong> tps@petra.ac.id</p>
+            </div>
+            
+            <!-- Section 2: Our team -->
+            
+            
+            <!-- Section 3: Links -->
+            <div class="footer-section links">
+                <h3>Links</h3>
+                <a href="#home">Home</a>
+                <a href="#recruitment">Open Recruitment</a>
+                <a href="#kegiatan">Kegiatan</a>
+                <a href="#faq">F.A.Q</a>
+                <a href="#login">Login to TPS</a>
+            </div>
+
+            <div class="footer-section ourteam">
+                <h3>Our team</h3>
+                <a href="ourteam.php">Community Maintain</a>
+                <a href="ourteam.php">Event</a>
+                <a href="ourteam.php">Production House</a>
+                <a href="ourteam.php">Secretariat</a>
+                <a href="ourteam.php">Branding</a>
+                <a href="ourteam.php">Event Office</a>
+            </div>
+            
+            <!-- Section 4: Social Media -->
+            <div class="footer-section social">
+                <h3>Our social media networks</h3>
+                <p>Tetap update dengan kami lewat media sosial TPS</p>
+                <div class="social-footer-links">
+                    <a href="https://instagram.com/timpetrasinergi" class="instagram" target="_blank">
+                        <i class='bx bxl-instagram'></i>
+                        @timpetrasinergi
+                    </a>
+                    <a href="https://line.me/R/ti/p/@szg5752d" class="line" target="_blank">
+                        <img src="img/line1.png" alt="LINE" class="line-icon">
+                        @40a54826
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                © 2025 <span class="brand">Tim Petra Sinergi</span>
+            </p>
+        </div>
     </div>
-</div>
 </footer>
 
 
@@ -2059,10 +2063,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="story-text">
                         <p>Tim Petra Sinergi adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.</p>
                         
-                        <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.
-                            <br>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen.</p>
+                        <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.</p>
                         
-                        <p>Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berghasil dan bermakna.</p>
+                        <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen. Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berhasil dan bermakna.</p>
                     </div>
                     
                     <button class="back-btn" onclick="closePopup()">Back</button>
@@ -2083,307 +2086,308 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
         </div>
     </div>
-</section>
-
-<style>
-.popup-our-story-wrapper {
-    position: relative;
-    width: 100%;
-    height: 100%;
-}
-
-.popup-our-story-wrapper * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-.popup-our-story-wrapper .popup-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.85);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 9999;
-    backdrop-filter: blur(5px);
-    animation: fadeIn 0.3s ease-out;
-}
-
-.popup-our-story-wrapper .popup-container {
-    position: relative;
-    width: 100%;
-    max-width: 1400px;
-    height: 90%;
-    background: white;
-    border-radius: 15px;
-    overflow: hidden;
-    animation: slideUp 0.4s ease-out;
-    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
-}
-
-.popup-our-story-wrapper .popup-content {
-    display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    height: 100%;
-    gap: 0;
-}
-
-.popup-our-story-wrapper .left-image {
-    background: #2C2C2C;
-    display: flex;
-    align-items: stretch;
-    justify-content: center;
-}
-
-.popup-our-story-wrapper .main-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.popup-our-story-wrapper .center-content {
-    background: white;
-    padding: 30px;
-    overflow-y: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-}
-
-.popup-our-story-wrapper .story-title {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
-    font-size: 56px;
-    color: #FF8B00;
-    margin-bottom: 10px;
-    line-height: 1.1;
-}
-
-.popup-our-story-wrapper .story-subtitle {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 600;
-    font-size: 24px;
-    color: #FF8B00;
-    margin-bottom: 40px;
-    line-height: 1.2;
-}
-
-.popup-our-story-wrapper .story-text {
-    /* margin-bottom: 30px; */
-    flex-grow: 1;
-}
-
-.popup-our-story-wrapper .story-text p {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 1.7;
-    color: #6E5A30;
-    margin-bottom: 20px;
-    text-align: justify;
-}
-
-.popup-our-story-wrapper .back-btn {
-    background: #FF8B00;
-    border: none;
-    padding: 15px 40px;
-    border-radius: 8px;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
-    font-size: 18px;
-    color: white;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
-    align-self: flex-start;
-    /* margin-top: 30px; */
-}
-
-.popup-our-story-wrapper .back-btn:hover {
-    background: #e67a00;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(255, 139, 0, 0.4);
-}
-
-.popup-our-story-wrapper .right-images {
-    background: #2C2C2C;
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-}
-
-.popup-our-story-wrapper .stacked-img {
-    flex: 1;
-    overflow: hidden;
-}
-
-.popup-our-story-wrapper .stacked-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-/* Animations */
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
-
-@keyframes slideUp {
-    from { 
-        opacity: 0;
-        transform: translateY(30px) scale(0.95);
+    
+    <style>
+    .popup-our-story-wrapper {
+        position: relative;
+        width: 100%;
+        height: 100%;
     }
-    to { 
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
 
-@keyframes fadeOut {
-    from { opacity: 1; }
-    to { opacity: 0; }
-}
-
-@keyframes slideDown {
-    from { 
-        opacity: 1;
-        transform: translateY(0) scale(1);
+    .popup-our-story-wrapper * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
     }
-    to { 
-        opacity: 0;
-        transform: translateY(30px) scale(0.95);
-    }
-}
 
-/* MOBILE - VERY SMALL PHOTOS */
-@media (max-width: 768px) {
+    .popup-our-story-wrapper .popup-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        backdrop-filter: blur(5px);
+        animation: fadeIn 0.3s ease-out;
+    }
+
     .popup-our-story-wrapper .popup-container {
-        width: 95%;
-        max-height: 90%;
+        position: relative;
+        width: 100%;
+        max-width: 1400px;
+        height: 90%;
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        animation: slideUp 0.4s ease-out;
+        box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
     }
-    
+
     .popup-our-story-wrapper .popup-content {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 0.2fr 1fr;
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        height: 100%;
+        gap: 0;
     }
-    
+
     .popup-our-story-wrapper .left-image {
-        max-height: 250px !important;
-        grid-row: 1;
-        grid-column: 1;
+        background: #2C2C2C;
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
     }
-    
-    .popup-our-story-wrapper .right-images {
-        grid-row: 1;
-        grid-column: 2;
-        flex-direction: column;
-        max-height: 250px !important;
+
+    .popup-our-story-wrapper .main-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
     }
-    
+
     .popup-our-story-wrapper .center-content {
-        grid-row: 2;
-        grid-column: 1 / -1;
-        padding: 20px 40px;
-        overflow: visible;
-        height: auto;
-    }
-    
-    .popup-our-story-wrapper .story-title {
-        font-size: 20px;
-        margin-bottom: 5px;
-    }
-    
-    .popup-our-story-wrapper .story-subtitle {
-        font-size: 16px;
-        margin-bottom: 8px;
-    }
-    
-    .popup-our-story-wrapper .story-text p {
-        font-size: 12px;
-        line-height: 1.2;
-        margin-bottom: 12px;
-    }
-    
-    .popup-our-story-wrapper .back-btn {
-        font-size: 10px;
-        padding: 6px 15px;
-        margin-top: 0px;
-    }
-}
-
-@media (max-width: 480px) {
-    .popup-our-story-wrapper .popup-container {
-        width: 95%;
-        max-height: 85%;
-    }
-    .popup-our-story-wrapper .popup-content {
-        grid-template-rows: 0.15fr 1fr;
-    }
-    
-    .popup-our-story-wrapper .story-text p {
-        font-size: 10px;
-        margin-bottom: 12px;
-    }
-     .popup-our-story-wrapper .left-image {
-        max-height: 250px !important;
-        grid-row: 1;
-        grid-column: 1;
-    }
-    
-    .popup-our-story-wrapper .right-images {
-        grid-row: 1;
-        grid-column: 2;
+        background: white;
+        padding: 30px;
+        overflow-y: auto;
+        display: flex;
         flex-direction: column;
-        max-height: 250px !important;
+        justify-content: flex-start;
     }
-}
-</style>
 
-<script>
-function openOurStoryPopup() {
-    document.getElementById('ourStoryPopup').style.display = 'block';
-    document.body.style.overflow = 'hidden';
-}
-
-function closePopup() {
-    const popup = document.getElementById('ourStoryPopup');
-    const overlay = popup.querySelector('.popup-overlay');
-    const container = popup.querySelector('.popup-container');
-    
-    overlay.style.animation = 'fadeOut 0.3s ease-out';
-    container.style.animation = 'slideDown 0.3s ease-out';
-    
-    setTimeout(() => {
-        popup.style.display = 'none';
-        document.body.style.overflow = 'auto';
-        overlay.style.animation = '';
-        container.style.animation = '';
-    }, 300);
-}
-
-document.addEventListener('DOMContentLoaded', function() {
-    const overlay = document.getElementById('popupOverlay');
-    if (overlay) {
-        overlay.addEventListener('click', function(e) {
-            if (e.target === this) closePopup();
-        });
+    .popup-our-story-wrapper .story-title {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 700;
+        font-size: 56px;
+        color: #FF8B00;
+        margin-bottom: 10px;
+        line-height: 1.1;
     }
-});
 
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-        const popup = document.getElementById('ourStoryPopup');
-        if (popup && popup.style.display === 'block') {
-            closePopup();
+    .popup-our-story-wrapper .story-subtitle {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        color: #FF8B00;
+        margin-bottom: 40px;
+        line-height: 1.2;
+    }
+
+    .popup-our-story-wrapper .story-text {
+        /* margin-bottom: 30px; */
+        flex-grow: 1;
+    }
+
+    .popup-our-story-wrapper .story-text p {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 1.7;
+        color: #6E5A30;
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    .popup-our-story-wrapper .back-btn {
+        background: #FF8B00;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 8px;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        color: white;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
+        align-self: flex-start;
+        /* margin-top: 30px; */
+    }
+
+    .popup-our-story-wrapper .back-btn:hover {
+        background: #e67a00;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(255, 139, 0, 0.4);
+    }
+
+    .popup-our-story-wrapper .right-images {
+        background: #2C2C2C;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .popup-our-story-wrapper .stacked-img {
+        flex: 1;
+        overflow: hidden;
+    }
+
+    .popup-our-story-wrapper .stacked-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { 
+            opacity: 0;
+            transform: translateY(30px) scale(0.95);
+        }
+        to { 
+            opacity: 1;
+            transform: translateY(0) scale(1);
         }
     }
-});
-</script>
+
+    @keyframes fadeOut {
+        from { opacity: 1; }
+        to { opacity: 0; }
+    }
+
+    @keyframes slideDown {
+        from { 
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        to { 
+            opacity: 0;
+            transform: translateY(30px) scale(0.95);
+        }
+    }
+
+    /* MOBILE - VERY SMALL PHOTOS */
+    @media (max-width: 768px) {
+        .popup-our-story-wrapper .popup-container {
+            width: 95%;
+            max-height: 90%;
+        }
+        
+        .popup-our-story-wrapper .popup-content {
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 0.2fr 1fr;
+        }
+        
+        .popup-our-story-wrapper .left-image {
+            max-height: 250px !important;
+            grid-row: 1;
+            grid-column: 1;
+        }
+        
+        .popup-our-story-wrapper .right-images {
+            grid-row: 1;
+            grid-column: 2;
+            flex-direction: column;
+            max-height: 250px !important;
+        }
+        
+        .popup-our-story-wrapper .center-content {
+            grid-row: 2;
+            grid-column: 1 / -1;
+            padding: 20px 40px;
+            overflow: visible;
+            height: auto;
+        }
+        
+        .popup-our-story-wrapper .story-title {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+        
+        .popup-our-story-wrapper .story-subtitle {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        
+        .popup-our-story-wrapper .story-text p {
+            font-size: 12px;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+        
+        .popup-our-story-wrapper .back-btn {
+            font-size: 10px;
+            padding: 6px 15px;
+            margin-top: 0px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .popup-our-story-wrapper .popup-container {
+            width: 95%;
+            max-height: 85%;
+        }
+        .popup-our-story-wrapper .popup-content {
+            grid-template-rows: 0.15fr 1fr;
+        }
+        
+        .popup-our-story-wrapper .story-text p {
+            font-size: 10px;
+            margin-bottom: 12px;
+        }
+        .popup-our-story-wrapper .left-image {
+            max-height: 250px !important;
+            grid-row: 1;
+            grid-column: 1;
+        }
+        
+        .popup-our-story-wrapper .right-images {
+            grid-row: 1;
+            grid-column: 2;
+            flex-direction: column;
+            max-height: 250px !important;
+        }
+    }
+    </style>
+
+    <script>
+    function openOurStoryPopup() {
+        document.getElementById('ourStoryPopup').style.display = 'block';
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closePopup() {
+        const popup = document.getElementById('ourStoryPopup');
+        const overlay = popup.querySelector('.popup-overlay');
+        const container = popup.querySelector('.popup-container');
+        
+        overlay.style.animation = 'fadeOut 0.3s ease-out';
+        container.style.animation = 'slideDown 0.3s ease-out';
+        
+        setTimeout(() => {
+            popup.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            overlay.style.animation = '';
+            container.style.animation = '';
+        }, 300);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const overlay = document.getElementById('popupOverlay');
+        if (overlay) {
+            overlay.addEventListener('click', function(e) {
+                if (e.target === this) closePopup();
+            });
+        }
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            const popup = document.getElementById('ourStoryPopup');
+            if (popup && popup.style.display === 'block') {
+                closePopup();
+            }
+        }
+    });
+    </script>
+</section>
+
 
 
   <!-- Vendor JS Files -->
