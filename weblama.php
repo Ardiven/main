@@ -3,10 +3,10 @@
 <!--  Hero Section  -->
 <section id="hero">
     <div>
-        <div class=" mt-2">
-            <div class="max-w-[1219px] mx-auto px-[20px]">
+        <div class="mt-2">
+            <div class="max-w-[1219px] mx-auto px-[20px] pb-4">
                 <h1 class="text-[36px] sm:text-2xl lg:text-[96px] text-[#ff8b00] font-bold">Welcome</h1>
-                <p class="text-[18px] sm:text-2xl lg:text-[36px] text-[#ff8b00] font-semibold">Let’s  grow together to be the REAL YOU!</p>
+                <p class="text-[18px] sm:text-2xl lg:text-[32px] text-[#ff8b00] lg:-mt-5 font-semibold">Let’s  grow together to be the REAL YOU!</p>
             </div>
             <div class="max-w-[1219px] mx-auto px-[20px]">
                 <img class="hidden md:flex" src="img/TPS25/kalender.jpg" alt="">
@@ -158,10 +158,19 @@
         
         .modal-header {
             padding: 40px;
-            border-bottom: 1px solid #f0f0f0;
+            /* border-bottom: 1px solid #f0f0f0; */
             display: flex;
             align-items: center;
             position: relative;
+        }
+        .modal-header::after{
+            content: "";
+            position: absolute;
+            left: 40px;
+            bottom: 10px;
+            width: calc(100% - 100px);
+            height: 3px;
+            background-color: #f0f0f0;
         }
         
         .big-letter {
@@ -347,6 +356,15 @@
                 max-height: 95vh;
                 border-radius: 15px;
             }
+            .modal-header::after{
+            content: "";
+            position: absolute;
+            left: 20px;
+            bottom: 10px;
+            width: calc(100% - 60px);
+            height: 3px;
+            background-color: #f0f0f0;
+        }
             
             .modal-header, .modal-body {
                 padding: 25px 20px;
@@ -872,7 +890,7 @@
                     Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna
                 </h2>
                 <div class="flex flex-row items-center">
-                    <a href="#" onclick="openOurStoryPopup(); return false;" class="hover:scale-110 transition duration-300 text-white bg-[#FF8B00] md:px-6 px-[22px] md:py-[9px] py-[6px] text-[12px] rounded-lg items-center max-w-fit"
+                    <a href="#" onclick="openOurStoryPopup(); return false;" class="hover:scale-110 transition duration-300 text-white bg-[#FF8B00] md:px-6 px-[22px] md:py-[9px] py-[6px] text-[20px] rounded-lg items-center max-w-fit"
                        style="box-shadow: 0px 0 10px -2px rgba(0,0,0,0.3), 0 4px 6px -2px rgba(0,0,0,0.3);">
                         More About Us
                     </a>
@@ -1204,7 +1222,7 @@
     
 </section>
 
-<section id="kegiatan" class="bg-[#F7AD1A] py-16">
+<section id="kegiatan" class="bg-[#F7AD1A] pb-12 pt-8">
         <div class="container mx-auto px-4 sm:px-16 max-w-7xl">
             <div class="text-center mb-12">
                 <h2 class="text-3xl font-bold text-white mb-2">Kegiatan Pembinaan Wajib Astor</h2>
@@ -1549,7 +1567,7 @@
         line-height: 1.1;
         color: #FF8B00;
         margin-left: 20px;
-        margin-bottom: 40px;
+        margin-bottom: 20px;
         letter-spacing: 0%;
     }
 
@@ -1561,7 +1579,7 @@
 
     .whatwedo-btn {
         display: inline-block;
-        width: 300px;
+        width: 220px;
         height: 45px;
         background: #FF8B00;
         border-radius: 8px;
@@ -1580,7 +1598,7 @@
         height: 100%;
         font-family: 'Plus Jakarta Sans', sans-serif;
         font-weight: 700;
-        font-size: 20px;
+        font-size: 16px;
         line-height: 100%;
         text-align: center;
         color: white;
@@ -1676,11 +1694,11 @@
             margin: 10px 0px;
         }
         .whatwedo-btn-text {
-            font-size: 14px;
+            font-size: 12px;
             
         }
         .whatwedo-btn {
-            width: 180px;
+            width: 160px;
             height: 30px;
             border-radius: 6px;
             margin: 0px 20px;
@@ -1854,7 +1872,6 @@
         height: 18px;
         margin-right: 8px;
         object-fit: contain;
-        filter: brightness(50%) saturate(100%) invert(45%) sepia(77%) saturate(1945%) hue-rotate(21deg) brightness(101%) contrast(102%);
         transition: filter 0.3s ease;
         flex-shrink: 0;
     }
@@ -2403,74 +2420,74 @@
   <script src="assets/js/main.js"></script>
 
 <script>
-window.openModal = function(modalId) {
-    var modal = document.getElementById(modalId);
-    if (modal) {
-        modal.classList.add('show');
-        document.body.style.overflow = 'hidden';
-    }
-};
+    window.openModal = function(modalId) {
+        var modal = document.getElementById(modalId);
+        if (modal) {
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+    };
 
-window.closeModal = function(modalId) {
-    var modal = document.getElementById(modalId);
-    if (modal) {
-        modal.classList.remove('show');
-        document.body.style.overflow = 'auto';
-    }
-};
-
-document.addEventListener('DOMContentLoaded', function() {
-    // tutup dengan ESC
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') {
-            var openModals = document.querySelectorAll('.modal-overlay.show');
-            for (var i = 0; i < openModals.length; i++) {
-                openModals[i].classList.remove('show');
-            }
+    window.closeModal = function(modalId) {
+        var modal = document.getElementById(modalId);
+        if (modal) {
+            modal.classList.remove('show');
             document.body.style.overflow = 'auto';
         }
-    });
-    
-    // click diluar modal
-    var overlays = document.querySelectorAll('.modal-overlay');
-    for (var i = 0; i < overlays.length; i++) {
-        overlays[i].addEventListener('click', function(e) {
-            if (e.target === this) {
-                this.classList.remove('show');
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+        // tutup dengan ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                var openModals = document.querySelectorAll('.modal-overlay.show');
+                for (var i = 0; i < openModals.length; i++) {
+                    openModals[i].classList.remove('show');
+                }
                 document.body.style.overflow = 'auto';
             }
         });
-    }
-});
+        
+        // click diluar modal
+        var overlays = document.querySelectorAll('.modal-overlay');
+        for (var i = 0; i < overlays.length; i++) {
+            overlays[i].addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('show');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        }
+    });
 </script>
 
 <!-- swiper-->
 <script>
-document.addEventListener('DOMContentLoaded', function() {
-    if (typeof Swiper !== 'undefined') {
-        var swiper = new Swiper(".mySwiper", {
-            loop: true,
-            grabCursor: true,
-            spaceBetween: 30,
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-            autoplay: {
-                delay: 5000,
-                disableOnInteraction: false,
-            },
-            breakpoints: {
-                0: {
-                    slidesPerView: 1
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof Swiper !== 'undefined') {
+            var swiper = new Swiper(".mySwiper", {
+                loop: true,
+                grabCursor: true,
+                spaceBetween: 30,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
                 },
-                768: {
-                    slidesPerView: 2
+                autoplay: {
+                    delay: 5000,
+                    disableOnInteraction: false,
+                },
+                breakpoints: {
+                    0: {
+                        slidesPerView: 1
+                    },
+                    768: {
+                        slidesPerView: 2
+                    }
                 }
-            }
-        });
-    }
-});
+            });
+        }
+    });
 </script>
 
 </body>
