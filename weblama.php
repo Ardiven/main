@@ -27,7 +27,7 @@
         </div>
     </div>
 </section><!-- End Hero -->
-
+<!-- foto astor -->
 <section id="about">
     <!-- gambar astor dan ayat -->
     <div class="flex flex-col justify-end py-4 sm:py-12 text-center w-auto mx-auto 
@@ -843,7 +843,7 @@
 </section>
 
 
-
+<!-- about TPS Section -->
 <section id="hero_old" class="w-full max-h-[960px] relative overflow-hidden py-12 hero-skew">
     <style>
     .masthead {
@@ -1222,6 +1222,7 @@
     
 </section>
 
+<!-- kegiatan Section -->
 <section id="kegiatan" class="bg-[#F7AD1A] pb-12 pt-8">
         <div class="container mx-auto px-4 sm:px-16 max-w-7xl">
             <div class="text-center mb-12">
@@ -1361,7 +1362,7 @@
 
 
 
-<!-- Main Section with Background -->
+<!-- astor -->
 <section id="astor">
     <style>
         .bg-classroom {
@@ -1757,7 +1758,7 @@
     </div>
 </section>
 
-
+<!-- footer -->
 <footer class="footer">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
@@ -2062,7 +2063,7 @@
     </div>
 </footer>
 
-
+<!-- pop up -->
 <section class="popup-our-story-wrapper" id="ourStoryPopup" style="display: none;">
     <div class="popup-overlay" id="popupOverlay">
         <div class="popup-container">
@@ -2419,6 +2420,7 @@
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
 
+<!-- modal -->
 <script>
     window.openModal = function(modalId) {
         var modal = document.getElementById(modalId);
@@ -2460,7 +2462,6 @@
         }
     });
 </script>
-
 <!-- swiper-->
 <script>
     document.addEventListener('DOMContentLoaded', function() {
@@ -2489,6 +2490,5 @@
         }
     });
 </script>
-
 </body>
 </html>
