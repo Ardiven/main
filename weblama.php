@@ -219,12 +219,13 @@
             position: absolute;
             left: 0;
             top: 0;
+            transform: translateX(30%);
             font-family: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
             font-weight: 700;
             font-size: 24px;
             color: #6E5A30; 
             width: 40px;
-        }
+        } 
         
         .sop-list li:not(:last-child)::after {
             content: "";
@@ -339,6 +340,9 @@
 
         /* mobile */
         @media (max-width: 768px) {
+            .sop-list li::before {
+                transform: translateX(30%);
+            }
             .sop-title {
                 font-size: 28px;
             }
