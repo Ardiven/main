@@ -12,7 +12,7 @@ if (isset($_POST['page'])) {
 
 
     if ($page == 'presensi') {
-        $query = "SELECT k.nama FROM `absen_eeg` ab RIGHT JOIN kelompok k on k.id = ab.id_kelompok and materi= $leg_presensi WHERE ab.id_kelompok is null GROUP by k.nama;";
+        $query = "SELECT k.nama FROM `absen_leg25` ab RIGHT JOIN kelompok k on k.id = ab.id_kelompok and materi= $leg_presensi WHERE ab.id_kelompok is null GROUP by k.nama;";
         $result = mysqli_query($con, $query);
         $resp = mysqli_fetch_all($result, MYSQLI_ASSOC);
         $incomplete_groups = [];

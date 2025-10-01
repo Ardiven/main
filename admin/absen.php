@@ -4,7 +4,7 @@ include "../connect.php";
 // Function untuk get data absensi
 function getAbsensi(){
     global $con;
-    $sql = "SELECT * FROM absen_eeg";
+    $sql = "SELECT * FROM absen_leg25";
     $result = mysqli_query($con, $sql);
     return $result;
 }
