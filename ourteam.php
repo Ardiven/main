@@ -1,4 +1,4 @@
-<?php include 'header.php'; ?>
+
 
     <!-- Main Content -->
     <div class="max-w-[1129px] mx-auto pt-12">
@@ -128,11 +128,11 @@
        
 
     <!-- Back to Top Button -->
-    <button id="backToTop" class="fixed bottom-8 right-8 bg-[#FF8B00] text-white p-3 rounded-full shadow-lg hover:scale-110 transform transition-all duration-300 opacity-0 pointer-events-none">
+    <!-- <button id="backToTop" class="fixed bottom-8 right-8 bg-[#FF8B00] text-white p-3 rounded-full shadow-lg hover:scale-110 transform transition-all duration-300 opacity-0 pointer-events-none">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
         </svg>
-    </button>
+    </button> -->
 
     <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-[#FF8B00] text-white transition-all duration-500 hover:scale-110 transform  z-50" id="back-to-top">
         <svg  xmlns="http://www.w3.org/2000/svg" width="full" height="full"  
@@ -144,40 +144,7 @@
 </div>
 
     <script>
-        // Back to top functionality
-        const backToTopButton = document.getElementById('backToTop');
-        
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > 300) {
-                backToTopButton.classList.remove('opacity-0', 'pointer-events-none');
-                backToTopButton.classList.add('opacity-100');
-            } else {
-                backToTopButton.classList.add('opacity-0', 'pointer-events-none');
-                backToTopButton.classList.remove('opacity-100');
-            }
-        });
-        
-        backToTopButton.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
+       
         // Add loading animation to cards
         const cards = document.querySelectorAll('.group');
         const observer = new IntersectionObserver((entries) => {
