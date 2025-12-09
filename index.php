@@ -42,40 +42,43 @@
         </div>
     </div> -->
 
-   <div class="-mt-10">
-        <div class="content flex flex-col md:flex-row items-center justify-between px-0 md:px-12 mx-auto gap-6 md:gap-0">
+    <div class="lg:min-h-[700px] relative">
+        <div class="content pt-0 lg:pt-5 flex flex-col lg:flex-row lg:items-center px-0 lg:px-12 mx-auto gap-6 lg:gap-0 h-full">
 
             <!-- Text -->
-            <div class="text text-center md:text-left">
-                <p class="text-[28px] md:text-[78px] font-yumelo text-[#028fb4] leading-tight">
-                    Welcome
+            <div class="text pt-5 lg:pt-10 text-left lg:max-w-[45%]">
+                <p class="text-[54px] lg:text-[80px]  font-yumelo text-[#028fb4] leading-none mb-0">
+                    Welcome!
                 </p>
 
-                <p class="text-[16px] md:text-[29px] font-yumelo text-[#5d7d16] max-w-[350px] mx-auto md:mx-0">
-                    Let’s grow together to be the real you!
+                <p class="text-[24px] lg:text-[28px]  font-yumelo text-[#5d7d16] max-w-[300px] lg:max-w-[350px] leading-none mt-0">
+                    Let's grow together to be the real you!
                 </p>
 
                 <a href="https://forms.gle/JP5rgEUtdi4QeK9M8"
-                    class="inline-block text-[12px] md:text-[14px] font-poppins font-semibold text-white bg-[#fba32b] px-4 py-2 rounded-2xl mt-3 hover:scale-105 transition-transform duration-300">
+                    class="inline-block text-[11px] xl:text-[14px]  font-poppins font-semibold text-white bg-[#fba32b] px-4 py-2 rounded-2xl mt-3 hover:scale-105 transition-transform duration-300">
                     Join our community as Astor!
                 </a>
             </div>
 
             <!-- Image -->
-            <div class="image w-[100%] md:w-auto mx-auto md:mx-0">
-                <img src="img/TPS25/infooprec.png" class="w-full md:w-auto" alt="">
+            <div class="image w-[100%] lg:w-[55%] lg:absolute lg:right-0 lg:top-0 mx-auto lg:mx-0 flex justify-center lg:justify-end">
+                <img src="img/TPS25/infooprec.png" class="w-[95%] lg:w-full " alt="">
             </div>
         </div>
 
         <!-- Bagian bawah -->
-        <div class="bawah mt-20">
+        <div class="bawah -mt-5 lg:absolute lg:bottom-0 lg:w-full ">
             <div class="relative w-full">
-                <img src="img/TPS25/tanah2.png" class="w-full md:flex hidden">
-                <img src="img/TPS25/mb.png" class="w-full flex md:hidden">
+                <img src="img/TPS25/tanah.png" class="w-full hidden lg:flex">
+                <img src="img/TPS25/mb.png" class="w-full flex lg:hidden">
 
-                <div class="absolute bottom-4 md:bottom-8 left-1/2 -translate-x-1/2 text-center px-4">
-                    <p class="text-[10px] sm:text-sm md:text-lg text-white">
-                        Karena itu kami tidak tawar hati
+                <div class="absolute bottom-4 lg:bottom-4 left-1/2 -translate-x-1/2 text-center \ px-4 w-full">
+                    <p class="text-[10px] font-yumelo text-[#fffabd] sm:text-sm lg:text-xl">
+                        for you are fearfully and wonderfully made
+                    </p>
+                    <p class="text-[10px] text-[#fffabd] font-yumelo sm:text-sm lg:text-xl">
+                        (PSALM 139:14)
                     </p>
                 </div>
             </div>

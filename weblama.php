@@ -2,7 +2,22 @@
 
 <!--  Hero Section  -->
 <section id="hero">
-    <div>
+    <style>
+        @font-face {
+            font-family: 'Yumelo';
+            src: url('assets/font/Yumelo.ttf') format('truetype');
+        }
+
+        /* bikin class font */
+        .font-yumelo {
+            font-family: 'Yumelo', sans-serif;
+        }
+         .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+
+    <!-- <div>
         <div class="mt-2">
             <div class="max-w-[1219px] mx-auto px-[20px] pb-4">
                 <h1 class="text-[36px] sm:text-2xl lg:text-[96px] text-[#ff8b00] font-bold">Welcome</h1>
@@ -25,7 +40,57 @@
         <div class="flex justify-center">
             <img class="w-full h-full py-6" src="assets/img/UE.png" alt="">
         </div>
+    </div> -->
+
+    <div class="lg:min-h-[450px]">
+        <div class="contet w-full pt-10 lg:pt-20 px-12  lg:px-12 mx-auto gap-0 flex flex-col lg:pt-0 lg:flex-row lg:items-center lg:gap-20">
+            <!-- Text -->
+            <div class="text relative z-10 pt-5 lg:pt-0 lg:-mt-15 text-left px-0 items-center lg:px-2 ">
+                <p class="text-[54px] md:text-[64px] lg:text-[80px] font-yumelo text-[#028fb4] leading-none mb-0">
+                    Welcome!
+                </p>
+
+                <p class="text-[24px] md:text-[26px] font-yumelo text-[#5d7d16] max-w-[300px] leading-none mt-0 lg:text-[32px] lg:max-w-[500px] md:max-w-[350px] ">
+                    Let’s grow together to be the real you!
+                </p>
+
+                <p class="text-[16px] md:text-[17px] font-yumelo text-[#95b286] max-w-[300px] leading-none mt-4 lg:text-[18px] lg:max-w-[500px] md:max-w-[350px] ">
+                    for you are fearfully and wonderfully made<br><span class="text-[14px] mt-4">(PSALM 139:14)</span>
+                </p>
+
+                
+            </div>
+
+            <!-- Image -->
+            <div class="w-full sm:-mt-20 pl-10 sm:pl-20 md:pl-20 lg:px-0 flex justify-center lg:items-center lg:justify-end">
+                <div class="image sm:w-[530px] md:w-[760px] lg:w-auto mt-5 ">
+                    <img src="img/TPS25/op.png" class="w-full md:max-w-[700px] lg:max-w-[630px]" alt="">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bagian bawah -->
+        <div class="bawah -mt-8 sm:-mt-20 lg:-mt-15 lg:w-full">
+            <div class="relative w-full">
+                <img src="img/TPS25/tanah.png" class="w-full hidden lg:flex">
+                <img src="img/TPS25/mb.png" class="w-auto flex lg:hidden">
+
+                <div class="absolute bottom-6 sm:bottom-12 lg:bottom-6 text-center lg:px-12 2xl:px-20 px-4 w-full">
+                    <!-- <p class="text-[14px] sm:text-[20px] md:text-[24px] font-yumelo text-[#fffabd] sm:text-sm lg:text-xl">
+                        
+                    </p> -->
+                    <a href="https://forms.gle/JP5rgEUtdi4QeK9M8"
+                        class="inline-block text-[13px] sm:text-[14px] font-poppins font-semibold text-white bg-[#fba32b] px-4 py-2 rounded-2xl mt-3 hover:scale-105 transition-transform duration-300">
+                        Join our community as Astor!
+                    </a>
+                    <!-- <p class="text-[10px] md:text-[24px] text-[#fffabd] font-yumelo sm:text-sm lg:text-xl">
+                    </p> -->
+                </div>
+            </div>
+        </div>
     </div>
+
 </section><!-- End Hero -->
 
 <section id="about">
@@ -40,16 +105,16 @@
         </div>
     </div>
 
-    <div class="px-3 bg-[#ff8b00] text-white h-[179px] sm:h-[200px] md:h-[290px] py-6">
+    <div class="px-3 bg-[#ff8b00] text-white h-[265px] sm:h-[200px] md:h-[400px] py-6">
         <div class="max-w-[1219px] mx-auto">
             <div class="flex justify-center px-[20px] gap-6">
                 <div class="max-w-1/2 pr-2">
                     <h1 class="text-white text-[16px] md:text-[36px] font-semibold mb-4">Visi Besar</h1>
-                    <p class=" text-[10px] sm:text-[12px] md:text-[20px] lg:text-[24px]">Mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</p>
+                    <p class=" text-[13px] md:text-[20px] lg:text-[24px]">Mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna</p>
                 </div>
                 <div class="max-w-1/2 pl-2">
                     <h1 class="text-white text-[16px] md:text-[36px] font-semibold mb-4">Visi Tahunan</h1>
-                    <p class=" text-[10px] sm:text-[12px] md:text-[20px] lg:text-[24px]">ASTOR belajar hidup berpusat pada Kristus melalui pemahaman yang benarkan Tuhan dan diri, sehingga dapat membagikan injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup</p>
+                    <p class=" text-[13px] md:text-[20px] lg:text-[24px]">ASTOR belajar hidup berpusat pada Kristus melalui pemahaman yang benar akan Tuhan dan diri, sehingga dapat membagikan injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup</p>
                 </div>
             </div>
         </div>
@@ -354,6 +419,142 @@
     });
     </script>
     
+</section>
+<section id="kegiatan" class="bg-[#F7AD1A] pb-12 pt-8">
+    <div class="container mx-auto px-4 sm:px-16 max-w-7xl">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-white mb-2">Kegiatan Pembinaan Wajib Astor</h2>
+            <p class="text-white">Pembinaan apa saja yang akan diikuti Astor:</p>
+        </div>
+
+        <!-- Swiper Container -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/pastor.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Persekutuan Astor (PASTOR)</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6 overflow-hidden">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                Tempat Astor berkumpul satu dengan yang lain, saling memahami problem / tantangan / kesulitan yang dihadapi, berbagi harapan, dan memaknai hidup yang dijalani dalam Tuhan untuk terus mencapai tujuan visi kita.                                    <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/SL.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Kegiatan SL</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                SL adalah mata kuliah umum bagi Calon Astor (Castor) untuk diperlengkapi dasar-dasar pemahaman iman dengan pembahasan yang terstruktur, kritis, berdasarkan bukti-bukti yang konkrit dalam topik-topik menarik (mengapa saya Kristen, siapa Allah sebenarnya, apa bukti Alkitab adalah Firman Allah, dsb)
+                                <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/LEG.png" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Life Enrichment Grace</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                Kami menyelenggarakan program buat jadi keluarga pertama maba untuk nemenin maba yang sedang masuk fase baru dalam kuliah, <span class="font-bold">untuk mulai memikirkan hidup yang berhasil dan bermakna bersama-sama kelompok yang difasilitasi / dilayani oleh Asisten Tutor (Astor).</span>
+                                <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/icamp.png" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Impartation Camp (I-Camp)</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                "Sejauh ini, ini camp paling jauh! buat nemuin diri kita sebenarnya di dalam Tuhan!" kata Grace, Felita, dan Ferdy, kakak Astor yang mengikuti camp ini tahun 2025. Camp ini adalah pembinaan final bagi Calon Astor sebelum bertemu Mahasiswa Baru, dimana <span class="font-bold">visi Tim Petra Sinergi di-impartasikan secara menyeluruh</span> ke rekan-rekan Castor. Castor akan <span class="font-bold">dibina dengan intensif</span> untuk lebih mengenal pelayanan LEG.
+                                <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/ktb.png" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Kelompok Tumbuh Bersama (KTB)</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                Kelompok kecil eksklusif (tertutup) dimentori oleh Alumni PCU yang pernah melayani sebagai Astor dan sudah menjalani dunia kerja, untuk <span class="font-bold">bersama-sama belajar cara membangun hidup di dalam Tuhan.</span>
+                                <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/briefing.png" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Briefing Life Enrichment Grace (LEG)</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                Pembinaan untuk memberikan penjelasan materi, pedoman, dan instruksi untuk membantu persiapan Astor dalam program Life Enrichment Grace.
+                                <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide my-2 px-2 max-w-2xl">
+                    <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
+                0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
+                        <div class="h-60 overflow-hidden rounded-t-2xl">
+                            <img src="img/TPS25/PERAN.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="font-semibold text-gray-900 text-lg mb-3">Divisi (Persiapan) PERAN WGG</h3>
+                            <p class="text-gray-600 italic text-sm relative pl-6">
+                                <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
+                                Diselenggarakan di pembinaan / persiapan Divisi (Persiapan) PERAN WGG, sebagai wadah bagi Astor untuk melatih skill yang diperlukan  dalam pelayanan LEG, seperti skill penyampaian materi, dinamika kelompok, dan digging-planting.
+                                <span class="text-gray-300 text-xl">"</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="swiper-pagination mt-8"></div>
+        </div>
+    </div>
 </section>
 <!-- SOP Astor, Kode Etik & FAQ Section -->
 <section id="sop" class="py-16 bg-white">
@@ -789,11 +990,11 @@
     </style>
     
     <!-- SOP ASTOR -->
-    <div class="text-center mb-12">
+    <!-- <div class="text-center mb-12">
         <h2 class="sop-title">SOP ASTOR</h2>
-    </div>
+    </div> -->
     
-    <div class="sop-container">
+    <!-- <div class="sop-container">
         <div class="sop-item" onclick="openModal('modal-persiapan')">
             <h3>A. Persiapan</h3>
             <span class="sop-arrow">›</span>
@@ -818,14 +1019,14 @@
             <h3>E. Personal dan Relational</h3>
             <span class="sop-arrow">›</span>
         </div>
-    </div>
+    </div> -->
     
     <!-- KODE ETIK -->
-    <div class="text-center mt-16 mb-12">
+    <!-- <div class="text-center mt-16 mb-12">
         <h2 class="sop-title">Kode Etik ASTOR</h2>
-    </div>
+    </div> -->
     
-    <div class="sop-container">
+    <!-- <div class="sop-container">
         <div class="sop-item" onclick="openModal('modal-pelaksanaan')">
             <h3>A. Pelaksanaan LIFE ENRICHMENT GRACE</h3>
             <span class="sop-arrow">›</span>
@@ -840,7 +1041,7 @@
             <h3>C. Prosedur Teknis Pelaksanaan</h3>
             <span class="sop-arrow">›</span>
         </div>
-    </div>
+    </div> -->
 
     <!-- FAQ -->
     <div class="text-center mt-16 mb-12" id="faq">
@@ -859,16 +1060,16 @@
         </div>
         
         <div class="sop-item" onclick="openModal('modal-faq-c')">
-            <h3>C. Kalau kuliah saya dipaketkan atau ada keterbatasan SKS bagaimana bisa mengambil kelas Servant Leader (SL)</h3>
+            <h3>C. Kalau mata kuliah saya sudah dipaketkan atau ada keterbatasan SKS, bagaimana cara mengambil kelas Servant Leadership (SL)?</h3>
             <span class="sop-arrow">›</span>
         </div>
         
         <div class="sop-item" onclick="openModal('modal-faq-d')">
-            <h3>D. Kalau saya tidak menjadi Frontline bagaimana?</h3>
+            <h3>D. Bagaimana jika saya tidak menjadi Frontline / mendaftar divisi lain di WGG?</h3>
             <span class="sop-arrow">›</span>
         </div>
         
-        <div class="sop-item" onclick="openModal('modal-faq-e')">
+        <!-- <div class="sop-item" onclick="openModal('modal-faq-e')">
             <h3>E. Kalau saya mau ikut WGG tapi di divisi lain apa boleh?</h3>
             <span class="sop-arrow">›</span>
         </div>
@@ -876,13 +1077,13 @@
         <div class="sop-item" onclick="openModal('modal-faq-f')">
             <h3>F. Kalau saya sudah ada KTB Life apa tetap perlu ikut KTB untuk ASTOR?</h3>
             <span class="sop-arrow">›</span>
-        </div>
+        </div> -->
     </div>
 
     <!-- SOP -->
     
     <!-- A. Persiapan -->
-    <div id="modal-persiapan" class="modal-overlay">
+    <!-- <div id="modal-persiapan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">A.</div>
@@ -899,10 +1100,10 @@
                 </ol>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- B. Pembukaan -->
-    <div id="modal-pembukaan" class="modal-overlay">
+    <!-- <div id="modal-pembukaan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">B.</div>
@@ -919,10 +1120,10 @@
                 </ol>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- C. Penyampaian -->
-    <div id="modal-penyampaian" class="modal-overlay">
+    <!-- <div id="modal-penyampaian" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">C.</div>
@@ -939,10 +1140,10 @@
                 </ol>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- D. Penutupan -->
-    <div id="modal-penutupan" class="modal-overlay">
+    <!-- <div id="modal-penutupan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">D.</div>
@@ -955,10 +1156,10 @@
                 </ol>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- E. Personal dan Relational -->
-    <div id="modal-personal" class="modal-overlay">
+    <!-- <div id="modal-personal" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">E.</div>
@@ -982,12 +1183,12 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- KODE ETIK -->
     
     <!-- A. Pelaksanaan LIFE ENRICHMENT GRACE -->
-    <div id="modal-pelaksanaan" class="modal-overlay">
+    <!-- <div id="modal-pelaksanaan" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">A.</div>
@@ -1001,10 +1202,10 @@
                 </ol>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- B. Kewajiban ASTOR -->
-    <div id="modal-kewajiban" class="modal-overlay">
+    <!-- <div id="modal-kewajiban" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">B.</div>
@@ -1028,9 +1229,9 @@
                 </ol>
             </div>
         </div>
-    </div>
-<!-- . Prosedur Teknis Pelaksanaan -->
-<div id="modal-prosedur" class="modal-overlay">
+    </div> -->
+
+    <!-- <div id="modal-prosedur" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">C.</div>
@@ -1045,7 +1246,7 @@
                 </ol>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- FAQ POP UP -->
 
@@ -1058,7 +1259,7 @@
             </div>
             <div class="modal-body">
                 <div class="faq-answer">
-                    <p>Calon Astor adalah mahasiswa yang sudah mengisi tes tulis online, mengikuti wawancara, dan dinyatakan lanjut proses pembekalan calon Astor.</p>
+                    <p>Calon Astor (Castor) merupakan mahasiswa yang sudah mengikuti serangkaian proses pendaftaran sampai wawancara, dan dinyatakan dapat melanjutkan proses pembinaan Castor pada semester genap.</p>
                 </div>
             </div>
         </div>
@@ -1084,11 +1285,11 @@
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">C.</div>
-                <div class="section-title">Kalau kuliah saya dipaketkan atau ada keterbatasan SKS bagaimana bisa mengambil kelas Servant Leader (SL)</div>
+                <div class="section-title">Kalau mata kuliah saya sudah dipaketkan atau ada keterbatasan SKS, bagaimana cara mengambil kelas Servant Leadership (SL)?</div>
             </div>
             <div class="modal-body">
                 <div class="faq-answer">
-                    <p>Tersedia opsi untuk sit in, yaitu mahasiswa dapat mengikuti kelas SL tanpa perlu mendaftar melalui PRS. Nantinya, nilai yang diperoleh dapat diambil jika mahasiswa mendaftar kelas SL melalui PRS di semester genap berikutnya.</p>
+                    <p>Kelas SL memiliki opsi sit in, artinya mahasiswa dapat mengikuti kelas SL tanpa perlu mendaftar melalui PRS. Nantinya, nilai SL dapat diambil untuk menggantikan nilai Digital Leadership (DL) pada semester selanjutnya.</p>
                 </div>
             </div>
         </div>
@@ -1099,18 +1300,18 @@
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">D.</div>
-                <div class="section-title">Kalau saya tidak menjadi Frontline bagaimana?</div>
+                <div class="section-title">Bagaimana jika saya tidak menjadi Frontline / mendaftar divisi lain di WGG?</div>
             </div>
             <div class="modal-body">
                 <div class="faq-answer">
-                    <p>Astor dan WGG adalah sebuah kesatuan rangkaian pelayanan. Jadi, Astor dianjurkan menjadi bagian dari Divisi Persiapan (PERAN) WGG. Apabila benar-benar berhalangan, segera hubungi OA TPS.</p>
+                    <p>Astor dan WGG adalah kesatuan rangkaian pembinaan Mahasiswa Baru. Jadi, Astor diarahkan untuk menjadi bagian Divisi Persiapan (PERAN) WGG. Apabila terdapat kendala, dapat menghubungi OA TPS (@kasi id line OA)</p>
                 </div>
             </div>
         </div>
     </div>
 
     <!-- FAQ E -->
-    <div id="modal-faq-e" class="modal-overlay">
+    <!-- <div id="modal-faq-e" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">E.</div>
@@ -1122,10 +1323,10 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
 
     <!-- FAQ F -->
-    <div id="modal-faq-f" class="modal-overlay">
+    <!-- <div id="modal-faq-f" class="modal-overlay">
         <div class="modal-content">
             <div class="modal-header">
                 <div class="big-letter">F.</div>
@@ -1137,10 +1338,9 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
 
 </section>
-
 
 
 <section id="hero_old" class="w-full max-h-[960px] relative overflow-hidden py-12 hero-skew">
@@ -1182,11 +1382,11 @@
         <div class="flex flex-col lg:flex-row">
             <div class="lg:w-1/2 w-full lg:flex lg:flex-col px-[20px] lg:items-stretch order-2 lg:order-1">
                 <h1 class="sm:text-[36px] text-[24px] font-medium leading-tight text-[#FF8B00] font-special mb-4">
-                    <span class="md:text-[128px] text-[65px] font-bold">Hello!<br></span>
-                    We Are <span class="font-bold">Tim Petra Sinergi</span>
+                    <span class="md:text-[40px] text-[18px] font-bold">And this is<br></span>
+                    <span class="font-bold md:text-[65px]">Tim Petra Sinergi</span>
                 </h1>
                 <h2 class="text-[#6E5A30] mb-12 font-medium text-[13px] sm:text-[24px] max-w-[200px] sm:max-w-[600px]">
-                    Program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna
+                    Penyelenggara program pembinaan mahasiswa UK Petra dengan visi mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna.
                 </h2>
                 <div class="flex flex-row items-center">
                     <a href="#" onclick="openOurStoryPopup(); return false;" class="hover:scale-110 transition duration-300 text-white bg-[#FF8B00] md:px-6 px-[22px] md:py-[9px] py-[6px] text-[20px] rounded-lg items-center max-w-fit"
@@ -1220,150 +1420,8 @@
 </section>
 
 
-<!-- Values Section -->
-
-
-<section id="kegiatan" class="bg-[#F7AD1A] pb-12 pt-8">
-        <div class="container mx-auto px-4 sm:px-16 max-w-7xl">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-white mb-2">Kegiatan Pembinaan Wajib Astor</h2>
-                <p class="text-white">Pembinaan apa saja yang akan diikuti Astor:</p>
-            </div>
-
-            <!-- Swiper Container -->
-            <div class="swiper mySwiper">
-                <div class="swiper-wrapper">
-                    <!-- Slide 1 -->
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/pastor.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Persekutuan Astor (PASTOR)</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6 overflow-hidden">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    Tempat Astor berkumpul satu dengan yang lain, saling memahami problem / tantangan / kesulitan yang dihadapi, berbagi harapan, dan memaknai hidup yang dijalani dalam Tuhan untuk terus mencapai tujuan visi kita.                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Slide 2 -->
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/SL.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Kegiatan SL</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    SL adalah mata kuliah umum bagi Calon Astor (Castor) untuk diperlengkapi dasar-dasar pemahaman iman dengan pembahasan yang terstruktur, kritis, berdasarkan bukti-bukti yang konkrit dalam topik-topik menarik (mengapa saya Kristen, siapa Allah sebenarnya, apa bukti Alkitab adalah Firman Allah, dsb)
-                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Slide 3 -->
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/LEG.png" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Life Enrichment Grace</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    Kami menyelenggarakan program buat jadi keluarga pertama maba untuk nemenin maba yang sedang masuk fase baru dalam kuliah, <span class="font-bold">untuk mulai memikirkan hidup yang berhasil dan bermakna bersama-sama kelompok yang difasilitasi / dilayani oleh Asisten Tutor (Astor).</span>
-                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/icamp.png" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Impartation Camp (I-Camp)</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    "Sejauh ini, ini camp paling jauh! buat nemuin diri kita sebenarnya di dalam Tuhan!" kata Grace, Felita, dan Ferdy, kakak Astor yang mengikuti camp ini tahun 2025. Camp ini adalah pembinaan final bagi Calon Astor sebelum bertemu Mahasiswa Baru, dimana <span class="font-bold">visi Tim Petra Sinergi di-impartasikan secara menyeluruh</span> ke rekan-rekan Castor. Castor akan <span class="font-bold">dibina dengan intensif</span> untuk lebih mengenal pelayanan LEG.
-                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/ktb.png" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Kelompok Tumbuh Bersama (KTB)</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    Kelompok kecil eksklusif (tertutup) dimentori oleh Alumni PCU yang pernah melayani sebagai Astor dan sudah menjalani dunia kerja, untuk <span class="font-bold">bersama-sama belajar cara membangun hidup di dalam Tuhan.</span>
-                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/briefing.png" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Briefing Life Enrichment Grace (LEG)</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    Pembinaan untuk memberikan penjelasan materi, pedoman, dan instruksi untuk membantu persiapan Astor dalam program Life Enrichment Grace.
-                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide my-2 px-2 max-w-2xl">
-                        <div class="bg-white rounded-4xl h-full min-h-[400px] max-h-[500px] flex flex-col justify-between overflow-hidden "style="box-shadow: 4px 0 6px -2px rgba(0,0,0,0.3), 
-                    0 4px 6px -2px rgba(0,0,0,0.3); min-height: 500px;">
-                            <div class="h-60 overflow-hidden rounded-t-2xl">
-                                <img src="img/TPS25/PERAN.jpg" alt="Kegiatan SL" class="w-full h-full object-cover">
-                            </div>
-                            <div class="p-6 flex-1">
-                                <h3 class="font-semibold text-gray-900 text-lg mb-3">Divisi (Persiapan) PERAN WGG</h3>
-                                <p class="text-gray-600 italic text-sm relative pl-6">
-                                    <span class="absolute left-0 -top-1 text-gray-300 text-xl">"</span>
-                                    Diselenggarakan di pembinaan / persiapan Divisi (Persiapan) PERAN WGG, sebagai wadah bagi Astor untuk melatih skill yang diperlukan  dalam pelayanan LEG, seperti skill penyampaian materi, dinamika kelompok, dan digging-planting.
-                                    <span class="text-gray-300 text-xl">"</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                </div>
-                <div class="swiper-pagination mt-8"></div>
-            </div>
-        </div>
-    </section>
-
-
-
 <!-- Main Section with Background -->
-<section id="astor">
+<!-- <section id="astor">
     <style>
         .bg-classroom {
             background-image: url('assets/img/astor25.jpg');
@@ -1379,7 +1437,7 @@
     </style>
     <section class="relative">
         <div class="bg-classroom w-full lg:h-[400px] md:h-[250px] sm:h-[200px] h-[129px] flex items-end">
-            <!-- Content overlay -->
+          
             <div class="relative z-10 text-white flex flex-col px-4 sm:px-6 md:px-12 lg:px-48 pb-8">
                 <h1 class="lg:text-[155px] md:text-[80px] sm:text-[60px] text-[48px] font-bold leading-none">
                     ASTOR
@@ -1391,11 +1449,11 @@
         </div>
     </section>
 
-    <!-- Community Section -->
+
     <section class="bg-white pt-12">
         <div class="container mx-auto px-6 max-w-[1219px]">
             <div class="grid grid-cols-2 gap-6 lg:gap-24 md:gap-12 sm:gap-6 items-center">
-                <!-- Text Content -->
+           
                 <div class="space-y-6">
                     <h2 class="text-[13px] lg:text-2xl md:text-xl sm:text-lg text-[#6E5A30] leading-tight">
                         <span class="font-bold">Komunitas</span> orang yang <span class="font-bold">menerima</span>
@@ -1408,7 +1466,7 @@
                     </h2>
                 </div>
 
-                <!-- Image -->
+       
                 <div class="flex justify-center">
                     <img src="img/TPS25/komunitas.png" 
                         alt="Happy students celebrating" 
@@ -1418,18 +1476,18 @@
         </div>
     </section>
 
-    <!-- Requirements Section -->
+
     <section class="py-12 sm:py-18">
         <div class="container mx-auto px-6 max-w-[1219px]">
             <div class="grid  grid-cols-2 gap-3 lg:gap-24 md:gap-12 sm:gap-6 items-center">
-                <!-- Image -->
+           
                 <div class="flex justify-center">
                     <img src="img/TPS25/syarat.png" 
                         alt="Learning session in classroom" 
                         class="rounded-lg shadow-lg w-full max-w-[586px] h-[173px] sm:h-[250px] object-cover">
                 </div>
 
-                <!-- Requirements Content -->
+             
                 <div class="space-y-0">
                     <div>
                         <h3 class="text-xs md:text-base sm:text-sm text-[#6E5A30] ">
@@ -1514,12 +1572,10 @@
             document.addEventListener('DOMContentLoaded', checkImageLoad);
         </script>
     </section>
-</section>
-
-
+</section> -->
 
 <!-- What We Do Section -->
-<section id="whatwedo" class="whatwedo-section-wrapper">
+<!-- <section id="whatwedo" class="whatwedo-section-wrapper">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
     <style>
     .whatwedo-section-wrapper {
@@ -1756,7 +1812,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 
 
 <footer class="footer">
@@ -2074,18 +2130,20 @@
                 </div>
                 
                 <!-- Center - Our Story Content -->
-                <div class="center-content overflow">
-                    <h1 class="story-title">Our Story</h1>
-                    <h2 class="story-subtitle">Journey to be the REAL YOU</h2>
-                    
-                    <div class="story-text">
-                        <p>Tim Petra Sinergi adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.</p>
+                <div class="center-content">
+                    <div class="scrollable-content">
+                        <h1 class="story-title">Our Story</h1>
+                        <h2 class="story-subtitle">Journey to be the REAL YOU</h2>
                         
-                        <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.</p>
-                        
-                        <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen. Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berhasil dan bermakna.</p>
+                        <div class="story-text">
+                            <p>Tim Petra Sinergi adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.</p>
+                            
+                            <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.</p>
+                            
+                            <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen. Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berhasil dan bermakna.</p>
+                        </div>
+                        <?php include('team.php');?>
                     </div>
-                    
                     <button class="back-btn" onclick="closePopup()">Back</button>
                 </div>
                 
@@ -2167,11 +2225,34 @@
 
     .popup-our-story-wrapper .center-content {
         background: white;
-        padding: 30px;
-        overflow-y: auto;
+        padding: 30px; /* Padding tetap di container utama */
+        
+        /* Gunakan Flexbox */
         display: flex;
         flex-direction: column;
-        justify-content: flex-start;
+        justify-content: space-between; /* Teks di atas, tombol di bawah */
+        
+        /* PENTING: Matikan scroll di parent utama ini */
+        overflow: hidden;
+    }
+    .popup-our-story-wrapper .scrollable-content {
+        /* Ambil sisa ruang yang ada */
+        flex: 1;
+        
+        /* Aktifkan Scroll HANYA di area ini */
+        overflow-y: auto;
+        
+        /* Beri jarak sedikit agar scrollbar tidak nempel teks */
+        padding-right: 15px; 
+        
+        /* Opsional: scrollbar cantik */
+        scrollbar-width: thin;
+        scrollbar-color: #FF8B00 #f0f0f0;
+    }
+    .popup-our-story-wrapper .back-btn {
+        margin-top: 20px; /* Jarak antara teks dan tombol */
+        flex-shrink: 0;   /* Mencegah tombol gepeng */
+        align-self: flex-start; /* Posisi tombol di kiri */
     }
 
     .popup-our-story-wrapper .story-title {
@@ -2304,15 +2385,24 @@
             flex-direction: column;
             max-height: 250px !important;
         }
-        
+
         .popup-our-story-wrapper .center-content {
             grid-row: 2;
             grid-column: 1 / -1;
-            padding: 20px 40px;
-            overflow: visible;
-            height: auto;
+            /* padding: 20px 40px; */
+            height: 100%;     /* Paksa tinggi mengikuti sisa grid */
+            max-height: 100%;
         }
         
+        .popup-our-story-wrapper .scrollable-content {
+            overflow-y: auto; /* Aktifkan scroll */
+        }
+        .popup-our-story-wrapper .back-btn {
+            margin-top: 20px; /* Jarak antara teks dan tombol */
+            flex-shrink: 0;   /* Mencegah tombol gepeng */
+            align-self: flex-start; /* Posisi tombol di kiri */
+        }
+    
         .popup-our-story-wrapper .story-title {
             font-size: 20px;
             margin-bottom: 5px;
@@ -2324,13 +2414,13 @@
         }
         
         .popup-our-story-wrapper .story-text p {
-            font-size: 12px;
+            font-size: 13px;
             line-height: 1.2;
             margin-bottom: 12px;
         }
         
         .popup-our-story-wrapper .back-btn {
-            font-size: 10px;
+            font-size: 13px;
             padding: 6px 15px;
             margin-top: 0px;
         }
@@ -2346,7 +2436,7 @@
         }
         
         .popup-our-story-wrapper .story-text p {
-            font-size: 10px;
+            font-size: 13px;
             margin-bottom: 12px;
         }
         .popup-our-story-wrapper .left-image {
@@ -2360,6 +2450,11 @@
             grid-column: 2;
             flex-direction: column;
             max-height: 250px !important;
+        }
+        .popup-our-story-wrapper .back-btn {
+            margin-top: 20px; /* Jarak antara teks dan tombol */
+            flex-shrink: 0;   /* Mencegah tombol gepeng */
+            align-self: flex-start; /* Posisi tombol di kiri */
         }
     }
     </style>
