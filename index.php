@@ -5,7 +5,7 @@
     <style>
         @font-face {
             font-family: 'Yumelo';
-            src: url('assets/Yumelo.ttf') format('truetype');
+            src: url('assets/font/Yumelo.ttf') format('truetype');
         }
 
         /* bikin class font */
@@ -17,73 +17,88 @@
         }
     </style>
 
-    <!-- <div>
-        <div class="mt-2">
-            <div class="max-w-[1219px] mx-auto px-[20px] pb-4">
+    <div>
+        <div class="max-h-screen">
+            <!-- <div class="max-w-[1219px] mx-auto px-[20px] pb-4">
                 <h1 class="text-[36px] sm:text-2xl lg:text-[96px] text-[#ff8b00] font-bold">Welcome</h1>
                 <p class="text-[18px] sm:text-2xl lg:text-[32px] text-[#ff8b00] lg:-mt-5 font-semibold">Let’s  grow together to be the REAL YOU!</p>
-            </div>
-            <div class="max-w-[1219px] mx-auto px-[20px]">
+            </div> -->
+            <!-- <div class="max-w-[1219px] mx-auto px-[20px]">
                 <img class="hidden md:flex" src="img/TPS25/kalender.jpg" alt="">
                 <img class="md:hidden" src="assets/img/newkalmb.png" alt="">
+            </div> -->
+            <div class="relative">
+                <img class="hidden sm:flex" src="img/TPS25/DESKTOP4.jpg" alt="">
+                <img class="flex sm:hidden" src="img/TPS25/MOBILE.jpg" alt="">
+                <a href="https://forms.gle/JP5rgEUtdi4QeK9M8"><img class="w-[45%] sm:w-[30%] lg:w-[35%] absolute bottom-6 left-4 sm:bottom-4 sm:left-10 lg:bottom-6 lg:left-20 hover:cursor-pointer hover:scale-105 transition-transform duration-300" src="img/TPS25/bt.png" alt=""></a>
             </div>
+            
+
+            <!-- <div class="relative w-full h-screen">
+                <img class="absolute top-0 left-0 w-auto h-auto object-cover" src="img/TPS25/DESKTOP2.jpg" alt="">
+                <img class="absolute top-0 left-0 w-full object-contain z-10 " src="img/TPS25/BUTTON.png" alt="">
+            </div> -->
+
         </div>
     </div>
-    <div class="text-center pt-4 px-[20px]">
+    <!-- <div class="text-center pt-4 px-[20px]">
         <a href="https://calendar.google.com/calendar/u/2?cid=ZmZhYTkzM2Y2YzEzYTg4ZTg5OTEwZmEzNjBkMjY5OTg4M2RjMjlkZmEyYTk3ZTJiYmM4YmUyYWI4MmYxOTg5Y0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" class="bg-[#ff8b00] border border-gray-300 rounded-lg text-xs md:text-sm py-1 px-2 sm:px-3 sm:py-2 text-white inline-block hover:scale-105 transition-transform duration-300">
             Get the calendar here
         </a>
-    </div>
+    </div> -->
     
-    <div class="px-3 max-w-[1219px] pb-2 mx-auto">
+    <!-- <div class="px-3 max-w-[1219px] pb-2 mx-auto">
         <h1 class=" text-md sm:text-2xl lg:text-3xl text-[#ff8b00] font-bold mt-6 ">Upcoming Events</h1>
         <div class="flex justify-center">
             <img class="w-full h-full py-6" src="assets/img/UE.png" alt="">
         </div>
     </div> -->
 
-    <div class="lg:min-h-[700px] relative">
-        <div class="content pt-0 lg:pt-5 flex flex-col lg:flex-row lg:items-center px-0 lg:px-12 mx-auto gap-6 lg:gap-0 h-full">
-
-            <!-- Text -->
-            <div class="text pt-5 lg:pt-10 text-left lg:max-w-[45%]">
-                <p class="text-[54px] lg:text-[80px]  font-yumelo text-[#028fb4] leading-none mb-0">
+    <!-- <div class="lg:min-h-[450px]">
+        <div class="contet w-full pt-10 lg:pt-20 px-12  lg:px-12 mx-auto gap-0 flex flex-col lg:pt-0 lg:flex-row lg:items-center lg:gap-20">
+            
+            <div class="text relative z-10 pt-5 lg:pt-0 lg:-mt-15 text-left px-0 items-center lg:px-2 ">
+                <p class="text-[54px] md:text-[64px] lg:text-[80px] font-yumelo text-[#028fb4] leading-none mb-0">
                     Welcome!
                 </p>
 
-                <p class="text-[24px] lg:text-[28px]  font-yumelo text-[#5d7d16] max-w-[300px] lg:max-w-[350px] leading-none mt-0">
-                    Let's grow together to be the real you!
+                <p class="text-[24px] md:text-[26px] font-yumelo text-[#5d7d16] max-w-[300px] leading-none mt-0 lg:text-[32px] lg:max-w-[500px] md:max-w-[350px] ">
+                    Let’s grow together to be the real you!
                 </p>
 
-                <a href="https://forms.gle/JP5rgEUtdi4QeK9M8"
-                    class="inline-block text-[11px] xl:text-[14px]  font-poppins font-semibold text-white bg-[#fba32b] px-4 py-2 rounded-2xl mt-3 hover:scale-105 transition-transform duration-300">
-                    Join our community as Astor!
-                </a>
+                <p class="text-[16px] md:text-[17px] font-yumelo text-[#95b286] max-w-[300px] leading-none mt-4 lg:text-[18px] lg:max-w-[500px] md:max-w-[350px] ">
+                    for you are fearfully and wonderfully made<br><span class="text-[14px] mt-4">(PSALM 139:14)</span>
+                </p>
+
+                
             </div>
 
-            <!-- Image -->
-            <div class="image w-[100%] lg:w-[55%] lg:absolute lg:right-0 lg:top-0 mx-auto lg:mx-0 flex justify-center lg:justify-end">
-                <img src="img/TPS25/infooprec.png" class="w-[95%] lg:w-full " alt="">
+        
+            <div class="w-full sm:-mt-20 pl-10 sm:pl-20 md:pl-20 lg:px-0 flex justify-center lg:items-center lg:justify-end">
+                <div class="image sm:w-[530px] md:w-[760px] lg:w-auto mt-5 ">
+                    <img src="img/TPS25/op.png" class="w-full md:max-w-[700px] lg:max-w-[630px]" alt="">
+                </div>
             </div>
+
         </div>
 
-        <!-- Bagian bawah -->
-        <div class="bawah -mt-5 lg:absolute lg:bottom-0 lg:w-full ">
+      
+        <div class="bawah -mt-8 sm:-mt-20 lg:-mt-15 lg:w-full">
             <div class="relative w-full">
                 <img src="img/TPS25/tanah.png" class="w-full hidden lg:flex">
-                <img src="img/TPS25/mb.png" class="w-full flex lg:hidden">
+                <img src="img/TPS25/mb.png" class="w-auto flex lg:hidden">
 
-                <div class="absolute bottom-4 lg:bottom-4 left-1/2 -translate-x-1/2 text-center \ px-4 w-full">
-                    <p class="text-[10px] font-yumelo text-[#fffabd] sm:text-sm lg:text-xl">
-                        for you are fearfully and wonderfully made
-                    </p>
-                    <p class="text-[10px] text-[#fffabd] font-yumelo sm:text-sm lg:text-xl">
-                        (PSALM 139:14)
-                    </p>
+                <div class="absolute bottom-6 sm:bottom-12 lg:bottom-6 text-center lg:px-12 2xl:px-20 px-4 w-full">
+                 
+                    <a href="https://forms.gle/JP5rgEUtdi4QeK9M8"
+                        class="inline-block text-[13px] sm:text-[14px] font-poppins font-semibold text-white bg-[#fba32b] px-4 py-2 rounded-2xl mt-3 hover:scale-105 transition-transform duration-300">
+                        Join our community as Astor!
+                    </a>
+              
                 </div>
             </div>
         </div>
-    </div>
+    </div> -->
 
 </section><!-- End Hero -->
 
@@ -99,7 +114,7 @@
         </div>
     </div>
 
-    <div class="px-3 bg-[#ff8b00] text-white h-[265px] sm:h-[200px] md:h-[400px] py-6">
+    <div class="px-3 bg-[#ff8b00] text-white h-[265px] sm:h-[180px] md:h-[300px] py-6">
         <div class="max-w-[1219px] mx-auto">
             <div class="flex justify-center px-[20px] gap-6">
                 <div class="max-w-1/2 pr-2">
@@ -108,7 +123,7 @@
                 </div>
                 <div class="max-w-1/2 pl-2">
                     <h1 class="text-white text-[16px] md:text-[36px] font-semibold mb-4">Visi Tahunan</h1>
-                    <p class=" text-[13px] md:text-[20px] lg:text-[24px]">ASTOR belajar hidup berpusat pada Kristus melalui pemahaman yang benarkan Tuhan dan diri, sehingga dapat membagikan injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup</p>
+                    <p class=" text-[13px] md:text-[20px] lg:text-[24px]">ASTOR belajar hidup berpusat pada Kristus melalui pemahaman yang benar akan Tuhan dan diri, sehingga dapat membagikan injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup</p>
                 </div>
             </div>
         </div>
@@ -2136,7 +2151,7 @@
                             
                             <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen. Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berhasil dan bermakna.</p>
                         </div>
-                        <?php include('ourteam.php');?>
+                        <?php include('team.php');?>
                     </div>
                     <button class="back-btn" onclick="closePopup()">Back</button>
                 </div>

@@ -7,6 +7,7 @@ include_once '../../connect.php';
 // ============================================================================
 // Untuk development - hapus/comment saat production
 $username = 'c14230072';
+$username = strtoupper($username);
 
 // Untuk production - uncomment baris di bawah
 // if (!isset($_SESSION['id_kelompok'])) {
@@ -22,6 +23,15 @@ $username = 'c14230072';
 function encodeNRP($nrp) {
     $secret_key = "your_secret_key";
     return base64_encode($nrp . $secret_key);
+}
+
+function nrpAstor($data, $username){
+    foreach ($data as $key) {
+        $key['nrp'] = strtoupper($key['nrp']);
+        if($key['nrp'] == $username){
+            return $key['kelompok'];
+        }
+    }
 }
 
 // ============================================================================
@@ -59,12 +69,13 @@ if (isset($_GET['nrp'])) {
 // ============================================================================
 $sql_daftar_astor = "SELECT id, nama, nrp,
         ROW_NUMBER() OVER (ORDER BY id) AS kelompok
-    FROM astor where nrp = '" . $username . "' and id_kelompok > 0 and id_kelompok <200";
+    FROM astor where id_kelompok > 0 and id_kelompok <200";
 $stmt_daftar_astor = $con->prepare($sql_daftar_astor);
 // $stmt_daftar_maba->bind_param("i", $id_kelompok);
 $stmt_daftar_astor->execute();
-$result_daftar_astor = $stmt_daftar_astor->get_result()->fetch_assoc();
+$result_daftar_astor = $stmt_daftar_astor->get_result();
 
+$astor = nrpAstor($result_daftar_astor, $username);
 // ============================================================================
 // AMBIL DAFTAR MAHASISWA BARU BERDASARKAN KELOMPOK
 // ============================================================================
@@ -75,7 +86,7 @@ FROM (
            ((ROW_NUMBER() OVER (ORDER BY nrp) - 1) MOD 123) + 1 AS kelompok
     FROM maba
 ) AS m
-WHERE m.kelompok = ".$result_daftar_astor['kelompok']."
+WHERE m.kelompok = ".$astor."
 ORDER BY m.nrp;
 ";
 $stmt_daftar_maba = $con->prepare($sql_daftar_maba);
