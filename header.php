@@ -67,11 +67,11 @@ if (isset($_SESSION['username'])) {
 
       <!-- Kanan: Link navigasi desktop -->
       <div class="hidden lg:flex mx-auto">
-        <div class="flex space-x-4">
+        <div class="flex space-x-4">    
           <a href="#" class="rounded-md mr-0 px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Home</a>
           <?php if (isset($_SESSION['username'])): ?>
             <a href="astor/absensi/absensi.php" class="rounded-md mr-1 px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">presensi LEG</a>
-            <a href="#" id="btnBiodata" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
+            <a href="astor/profile/"  class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
             <a href="#" id="btnKTB" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Daftar KTB</a>
             <a href="youtube.php" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Rekaman Briefing</a>
             <a href="http://tps.petra.ac.id/main/logout.php" class="rounded-md px-5 py-2 text-md font-medium bg-[#f68b1f] text-white hover:scale-105 transition-transform duration-300">Logout</a>
