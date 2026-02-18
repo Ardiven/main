@@ -1,3 +1,4 @@
+<?php include 'header.php'; ?>
 <style>
 .masthead {
     height: 100vh;
