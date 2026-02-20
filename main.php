@@ -21,6 +21,11 @@ if($login):
             clip-path: ellipse(100% 100% at 100% 50%);
             z-index: 10;
         }
+        @media (max-width: 768px) {
+            .header-wrapper{
+                clip-path: ellipse(100% 100% at 50% 50%);
+            }
+        }
     </style>
 
     <main class="grid grid-cols-1 md:grid-cols-12 min-h-screen">
@@ -28,22 +33,26 @@ if($login):
         <div class="lg:col-span-5 md:col-span-6  px-6 md:px-6 py-10 flex flex-col justify-center">
             
             <h1 class="text-4xl md:text-6xl font-extrabold text-[#FF8B00] mb-2">Welcome, Castor!</h1>
-            <p class="text-gray-600 text-lg mb-8 max-w-md">
+            <p class="text-gray-600 text-base md:text-lg  font-bold mb-8 max-w-md">
                 For you're fearfully and wonderfully made, let's explore what He has crafted inside of you
             </p>
 
-            <h3 class="font-bold text-gray-700 mb-4">Kalender pembinaan Astor, save the date!</h3>
+            <h3 class="font-bold text-gray-700 ">Kalender pembinaan Astor, save the date!</h3>
 
             <div class="grid grid-cols-3 gap-0">
                 
-                <img src="17707089510525817748206959972408 1.png" class="w-[90%]" alt="">
-                <img src="17707089510525817748206959972408 1.png" class="w-[90%]" alt="">
-                <img src="17707089510525817748206959972408 1.png" class="w-[90%]" alt="">
-                <img src="17707089510525817748206959972408 1.png" class="w-[90%]" alt="">
-                <img src="17707089510525817748206959972408 1.png" class="w-[90%]" alt="">
-                <img src="17707089510525817748206959972408 1.png" class="w-[90%]" alt="">
+                <img src="img/TPS25/kalender/feb.png" class="w-[90%]" alt="">
+                <img src="img/TPS25/kalender/mar.png" class="w-[90%]" alt="">
+                <img src="img/TPS25/kalender/apr.png" class="w-[90%]" alt="">
+                <img src="img/TPS25/kalender/mei.png" class="w-[90%]" alt="">
+                <img src="img/TPS25/kalender/jun.png" class="w-[90%]" alt="">
+                <img src="img/TPS25/kalender/jul.png" class="w-[90%]" alt="">
                
-
+            </div>
+            <div class="mt-4 flex justify-center">
+                <a href="#" class="bg-orange-500 hover:bg-orange-600 text-white text-xs font-semibold py-2 px-5 rounded-lg shadow-md transition-colors inline-block">
+                Get your calendar here!
+                </a>
             </div>
         </div>
 
@@ -62,7 +71,7 @@ if($login):
                         </div>
 
                     <?php 
-                    $cek = false;
+                    $cek = true;
                     if($cek):
                     ?>
                         <button class="bg-[#FF8B00] hover:bg-orange-600 text-white font-bold py-2 px-6 rounded-lg shadow-lg text-lg transition transform hover:-translate-y-1 w-fit ">

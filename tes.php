@@ -74,22 +74,22 @@
         <img src="img\TPS25\astor25-1.png" class="w-full h-full object-cover">
         
         <div class="absolute bottom-0 left-0 w-full p-8 text-center text-white overlay-gradient">
-            <p class="font-bold text-lg mb-2">2 Korintus 4:1</p>
-            <p class="text-sm md:text-base max-w-2xl mx-auto opacity-90">
+            <p class="font-bold text-lg mb-2 bg-black/40 rounded-2xl w-fit mx-auto px-4">2 Korintus 4:1</p>
+            <p class="text-md md:text-2xl max-w-xl mx-auto bg-black/40 rounded-2xl opacity-100">
                 Oleh kemurahan Allah kami telah menerima pelayanan ini. Karena itu kami tidak tawar hati.
             </p>
         </div>
     </section>
 
-    <section class="bg-yellow-100 py-16 px-6 relative z-10">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+    <section class="bg-yellow-100 py-16 px-4 relative z-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 gap-6">
             <div>
-                <h3 class="text-2xl font-bold text-tps-orange mb-4">Visi Besar</h3>
-                <p class="text-gray-700">Mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna.</p>
+                <h3 class="text-2xl md:text-4xl font-bold text-tps-orange mb-4">Visi Besar</h3>
+                <p class="text-gray-700 text-xs sm:text-base md:text-2xl">Mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna.</p>
             </div>
             <div>
-                <h3 class="text-2xl font-bold text-tps-orange mb-4">Fokus Tahunan</h3>
-                <p class="text-gray-700">Agar belajar hidup berpusat pada Kristus melalui pemahaman yang benar akan Tuhan dan diri.</p>
+                <h3 class="text-2xl md:text-4xl font-bold text-tps-orange mb-4">Fokus Tahunan</h3>
+                <p class="text-gray-700 text-xs sm:text-base md:text-2xl">Astor belajar hidup berpusat pada Kristus melalui pemahaman yang benar akan Tuhan dan diri, sehingga dapat membagikan Injil di kelompok LEG dan mengembangkan diri sesuai tujuan hidup.</p>
             </div>
         </div>
     </section>
@@ -129,33 +129,28 @@
             const slidesData = [
                 {
                     id: 1,
-                    img: "img/Visual Values/Visual Values-01.png", 
-                    desc: "Berpusat pada Kristus. Kami percaya bahwa setiap langkah dan pelayanan yang kami lakukan harus selalu berakar pada ajaran kasih Kristus."
+                    img: "img/TPS25/values/value-1.png", 
+                    desc: "Kristus yang telah mati bagi dosa kita, dan bangkit menjadi pembela kita, menjadi dasar hidup dari apa yang kita kejar, cintai, dan anggap paling penting."
                 },
                 {
                     id: 2,
-                    img: "img/Visual Values/Visual Values-02.png", 
-                    desc: "TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra."
+                    img: "img/TPS25/values/value-2.png", 
+                    desc: "Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus."
                 },
                 {
                     id: 3,
-                    img: "img/Visual Values/Visual Values-03.png", 
-                    desc: "Dipersatukan dalam Tuhan. Menjadi komunitas yang saling mendukung, menguatkan, dan bertumbuh bersama dalam iman."
+                    img: "img/TPS25/values/value-3.png", 
+                    desc: "Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditebus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling membangun, menajamkan, dan menyadari bagian apa dalam diri yang bisa dibangun dalam hidup."
                 },
                 {
                     id: 4,
-                    img: "img/Visual Values/Visual Values-01.png", 
-                    desc: "Berpusat pada Kristus. Kami percaya bahwa setiap langkah dan pelayanan yang kami lakukan harus selalu berakar pada ajaran kasih Kristus."
+                    img: "img/TPS25/values/value-4.png", 
+                    desc: "Mulai dari menyadari dan menerima diri apa adanya karena kita sudah diterima dan dikasihi oleh Tuhan. Setelah itu bertumbuh dalam keinginan, cara berpikir, dan perilaku yang bukan lagi menjadi produk masa lalu, tapi terbangun dengan memberikan kekecewaan, kemarahan, dan luka kepada Tuhan supaya diproses dan terus-terusan dibentuk di dalam Tuhan."
                 },
                 {
                     id: 5,
-                    img: "img/Visual Values/Visual Values-02.png", 
-                    desc: "TPS adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra."
-                },
-                {
-                    id: 6,
-                    img: "img/Visual Values/Visual Values-03.png", 
-                    desc: "Dipersatukan dalam Tuhan. Menjadi komunitas yang saling mendukung, menguatkan, dan bertumbuh bersama dalam iman."
+                    img: "img/TPS25/values/value-5.png", 
+                    desc: "belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpauan yang Tuhan beri pada kita."
                 }
             ];
 
@@ -311,27 +306,45 @@
                 const kegiatanData = [
                     {
                         id: 1,
-                        img: "img/TPS25/icamp.png", // Ganti dengan path gambarmu
+                        img: "img/TPS25/pastor.jpg", // Ganti dengan path gambarmu
                         title: "Persekutuan Astor (PASTOR)",
-                        desc: "Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adiWujud sinergi itu adalah dengan teman-teman LK..."
+                        desc: "Tempat Astor berkumpul satu dengan yang lain, saling memahami problem / tantangan / kesulitan yang dihadapi, berbagi harapan, dan memaknai hidup yang dijalani dalam Tuhan untuk terus mencapai tujuan visi kita."
                     },
                     {
                         id: 2,
-                        img: "img/TPS25/pastor.jpg", 
-                        title: "Training Astor (TRASTOR)",
-                        desc: "Pembekalan bagi para calon Astor untuk mempersiapkan hati, karakter, dan keterampilan sebelum melayani adik-adik mahasiswa baru di Universitas Kristen Petra."
+                        img: "img/TPS25/SL.jpg", 
+                        title: "Kegiatan SL",
+                        desc: "SL adalah mata kuliah umum bagi Calon Astor (Castor) untuk diperlengkapi dasar-dasar pemahaman iman dengan pembahasan yang terstruktur, kritis, berdasarkan bukti-bukti yang konkrit dalam topik-topik menarik (mengapa saya Kristen, siapa Allah sebenarnya, apa bukti Alkitab adalah Firman Allah, dsb)"
                     },
                     {
                         id: 3,
-                        img: "img/TPS25/ktb.png", 
-                        title: "Kelompok Tumbuh Bersama (KTB)",
-                        desc: "Wadah kelompok kecil untuk saling berbagi, mendalami firman, dan bertumbuh bersama dalam pengenalan akan Kristus selama masa perkuliahan."
+                        img: "img/TPS25/LEG.png", 
+                        title: "Life Enrichment Grace",
+                        desc: "Kami menyelenggarakan program buat jadi keluarga pertama maba untuk nemenin maba yang sedang masuk fase baru dalam kuliah, untuk mulai memikirkan hidup yang berhasil dan bermakna bersama-sama kelompok yang difasilitasi / dilayani oleh Asisten Tutor (Astor)."
                     },
                     {
                         id: 4,
-                        img: "img/TPS25/SL.jpg", 
-                        title: "Persekutuan Astor (PASTOR)",
-                        desc: "Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adiWujud sinergi itu adalah dengan teman-teman LK..."
+                        img: "img/TPS25/icamp.png", 
+                        title: "Impartation Camp (I-Camp)",
+                        desc: "Sejauh ini, ini camp paling jauh! buat nemuin diri kita sebenarnya di dalam Tuhan! kata Grace, Felita, dan Ferdy, kakak Astor yang mengikuti camp ini tahun 2025. Camp ini adalah pembinaan final bagi Calon Astor sebelum bertemu Mahasiswa Baru, dimana visi Tim Petra Sinergi di-impartasikan secara menyeluruh</span> ke rekan-rekan Castor. Castor akan dibina dengan intensif untuk lebih mengenal pelayanan LEG."
+                    },
+                    {
+                        id: 5,
+                        img: "img/TPS25/ktb.png", 
+                        title: "Kelompok Tumbuh Bersama (KTB)",
+                        desc: "Kelompok kecil eksklusif (tertutup) dimentori oleh Alumni PCU yang pernah melayani sebagai Astor dan sudah menjalani dunia kerja, untuk bersama-sama belajar cara membangun hidup di dalam Tuhan."
+                    },
+                    {
+                        id: 6,
+                        img: "img/TPS25/briefing.png", 
+                        title: "Briefing Life Enrichment Grace (LEG)",
+                        desc: "Pembinaan untuk memberikan penjelasan materi, pedoman, dan instruksi untuk membantu persiapan Astor dalam program Life Enrichment Grace."
+                    },
+                    {
+                        id: 7,
+                        img: "img/TPS25/PERAN.jpg", 
+                        title: "Divisi (Persiapan) PERAN WGG",
+                        desc: "Diselenggarakan di pembinaan / persiapan Divisi (Persiapan) PERAN WGG, sebagai wadah bagi Astor untuk melatih skill yang diperlukan  dalam pelayanan LEG, seperti skill penyampaian materi, dinamika kelompok, dan digging-planting."
                     }
                 ];
 
@@ -459,7 +472,7 @@
             </script>
     </section>
 
-
+    <?php if (!$login): ?>
     <section class="bg-white py-4 px-4 max-w-7xl mx-auto text-center">
         <h2 class="text-orange-500 text-2xl md:text-6xl font-bold pb-10">
             Kalender Pembinaan Castor
@@ -468,32 +481,32 @@
         <div class="grid grid-cols-3 gap-0 md:gap-8">
             
             <img 
-                src="img\TPS25\kalender\Frame 103.png" 
+                src="img\TPS25\kalender\feb.png" 
                 alt="Kalender Februari" 
                 class="w-full h-auto rounded-md"
             />
             <img 
-                src="img\TPS25\kalender\Frame 103.png" 
+                src="img\TPS25\kalender\mar.png" 
                 alt="Kalender Februari" 
                 class="w-full h-auto rounded-md"
             />
                 <img 
-                src="img\TPS25\kalender\Frame 103.png" 
+                src="img\TPS25\kalender\apr.png" 
                 alt="Kalender Februari" 
                 class="w-full h-auto rounded-md"
             />
                 <img 
-                src="img\TPS25\kalender\Frame 103.png" 
+                src="img\TPS25\kalender\mei.png" 
                 alt="Kalender Februari" 
                 class="w-full h-auto rounded-md"
             />
                 <img 
-                src="img\TPS25\kalender\Frame 103.png" 
+                src="img\TPS25\kalender\jun.png" 
                 alt="Kalender Februari" 
                 class="w-full h-auto rounded-md"
             />
                 <img 
-                src="img\TPS25\kalender\Frame 103.png" 
+                src="img\TPS25\kalender\jul.png" 
                 alt="Kalender Februari" 
                 class="w-full h-auto rounded-md"
             />
@@ -506,6 +519,7 @@
             </a>
         </div>
     </section>
+    <?php endif; ?>
     <section id="sop" class="py-4 bg-white">
         <style>
             .sop-title {
@@ -1290,7 +1304,7 @@
         </div> -->
 
     </section>
-    <footer class="footer">
+    <footer class="footer py-5">
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
         <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
