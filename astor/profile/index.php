@@ -11,15 +11,11 @@ $query_bio = mysqli_query($con, "select nama,isi_biodata,id,handphone,line,tangg
 
 $rows = mysqli_fetch_array($query_bio);
 $bio = $rows[1];
-
-if ($bio == 0) {
-	echo '<script>alert("Silakan mengisi biodata anda sesuai dengan kenyataan")</script>';
-}
-
 include "../../header.php";
 $uname = $_SESSION['username'];
 $row = mysqli_fetch_assoc(mysqli_query($con, "SELECT * FROM astor WHERE nrp='$uname'"));
 $query_jurusan = mysqli_query($con, "SELECT * FROM jurusan25");
+
 ?>
 
 
@@ -59,7 +55,7 @@ $query_jurusan = mysqli_query($con, "SELECT * FROM jurusan25");
 </head>
 <body>
 
-    <div class="container mx-auto px-4 py-10 max-w-10xl">
+    <div class="container mx-auto px-4 py-10 max-w-7xl">
         
         <h1 class="text-4xl font-bold text-primary-orange mb-10">Yuk lengkapi data dirimu!</h1>
 
@@ -74,20 +70,21 @@ $query_jurusan = mysqli_query($con, "SELECT * FROM jurusan25");
 
                     <div>
                         <label class="block text-gray-600 text-sm font-medium mb-2">Program Studi</label>
-                        <select id="jurusan" class="field-data w-full input-box rounded-lg px-4 py-3 text-gray-700 appearance-none" required disabled>
+                        <input type="text" id="idline" class="field-data w-full input-box rounded-lg px-4 py-3 text-gray-700" value="<?= $row['jurusan']; ?>" required disabled>
+                        <!-- <select id="jurusan" class="field-data w-full input-box rounded-lg px-4 py-3 text-gray-700 appearance-none" required disabled>
                             <?php 
-                            mysqli_data_seek($query_jurusan, 0);
-                            if (is_null($row['jurusan'])) {
-                                while ($row_jurusan = mysqli_fetch_assoc($query_jurusan)) {
-                                    echo '<option value="' . $row_jurusan['nama'] . '">' . $row_jurusan['nama'] . '</option>';
-                                }
-                            } else {
-                                while ($row_jurusan = mysqli_fetch_assoc($query_jurusan)) {
-                                    $selected = ($row_jurusan['nama'] == $row['jurusan']) ? 'selected' : '';
-                                    echo '<option ' . $selected . ' value="' . $row_jurusan['nama'] . '">' . $row_jurusan['nama'] . '</option>';
-                                }
-                            } ?>
-                        </select>
+                            // mysqli_data_seek($query_jurusan, 0);
+                            // if (is_null($row['jurusan'])) {
+                            //     while ($row_jurusan = mysqli_fetch_assoc($query_jurusan)) {
+                            //         echo '<option value="' . $row_jurusan['nama'] . '">' . $row_jurusan['nama'] . '</option>';
+                            //     }
+                            // } else {
+                            //     while ($row_jurusan = mysqli_fetch_assoc($query_jurusan)) {
+                            //         $selected = ($row_jurusan['nama'] == $row['jurusan']) ? 'selected' : '';
+                            //         echo '<option ' . $selected . ' value="' . $row_jurusan['nama'] . '">' . $row_jurusan['nama'] . '</option>';
+                            //     }
+                            // } ?>
+                        </select> -->
                     </div>
 
                     <div>
@@ -214,40 +211,61 @@ $query_jurusan = mysqli_query($con, "SELECT * FROM jurusan25");
             var form = document.getElementById('profileForm');
             if (form.checkValidity()) {
                 e.preventDefault();
-                var conf = confirm('Apakah kamu yakin? Pastikan jurusan dan lain-lain sudah benar.');
-                if (conf) {
-                    $.ajax({
-                        url: 'update.php',
-                        method: 'POST',
-                        data: {
-                            nama: $('#nama').val(),
-                            handphone: $('#phone').val(),
-                            idline: $('#idline').val(),
-                            nrp: $('#nrp').val(),
-                            jurusan: $('#jurusan').val(),
-                            gender: $('#gender').val(),
-                            hobi: $('#hobi').val(),
-                            email: $('#email').val(),
-                            organisasi: $('#organisasi').val(),
-                            posisi: $('#posisi').val(),
-                            tgllahir: $('#tgllahir').val(),
-                            alergi: $('#alergi').val(),
-                            konsumsi: $('#konsumsi').val(),
-                            ipk: $('#ipk').val(),
-                        },
-                        success: function(data) {
-                            alert("Data berhasil disimpan!");
-                            // Setelah sukses, reload halaman agar kembali ke mode read-only dengan data baru
-                            window.location.replace("index.php");
-                        },
-                        error: function() {
-                            alert("Terjadi kesalahan koneksi.");
-                        }
-                    });
-                }
-            } else {
-                form.reportValidity();
-            }
+                var conf = Swal.fire({
+                                icon: 'question', 
+                                title: 'Konfirmasi',
+                                text: 'Apakah Anda yakin ingin menyimpan perubahan ini? ',
+                                showCancelButton: true
+                            }).then((result) => {
+                                 if (conf) {
+                                    $.ajax({
+                                        url: 'update.php',
+                                        method: 'POST',
+                                        data: {
+                                            nama: $('#nama').val(),
+                                            handphone: $('#phone').val(),
+                                            idline: $('#idline').val(),
+                                            nrp: $('#nrp').val(),
+                                            jurusan: $('#jurusan').val(),
+                                            gender: $('#gender').val(),
+                                            hobi: $('#hobi').val(),
+                                            email: $('#email').val(),
+                                            organisasi: $('#organisasi').val(),
+                                            posisi: $('#posisi').val(),
+                                            tgllahir: $('#tgllahir').val(),
+                                            alergi: $('#alergi').val(),
+                                            konsumsi: $('#konsumsi').val(),
+                                            ipk: $('#ipk').val(),
+                                        },
+                                        success: function(data) {
+                                            // alert("Data berhasil disimpan!");
+                                            swal.fire({
+                                                icon: 'success',
+                                                title: 'Berhasil',
+                                                text: 'Data berhasil disimpan!'
+                                            }).then((result) => {
+                                                if (result.isConfirmed && <?= json_encode($_SESSION['bio'] == 1) ?>) {
+                                                    window.location.replace("index.php");
+                                                }else{
+                                                    window.location.href = "http://localhost/tps/astor/ktb/index.php";
+                                                }
+                                            })
+                                        },
+                                        error: function() {
+                                            // alert("Terjadi kesalahan koneksi.");
+                                            swal.fire({
+                                                icon: 'error',
+                                                title: 'Error',
+                                                text: 'Terjadi kesalahan koneksi.'
+                                            })
+                                        }
+                                    
+                                });
+                            } else {
+                                form.reportValidity();
+                            }
+                        });
+            }     
         });
     });
 </script>

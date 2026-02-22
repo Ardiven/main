@@ -6,8 +6,9 @@ if (!isset($_SESSION)) {
 if (isset($_SESSION['username'])) {
     $nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
     $_SESSION['nama'] = $nama['nama'];
+    $_SESSION['ktb'] = $nama['id_jadwal_ktb'];
+    $_SESSION['bio'] = $nama['isi_biodata'];
 }
-
 
 ?>
 
@@ -72,7 +73,7 @@ if (isset($_SESSION['username'])) {
           <?php if (isset($_SESSION['username'])): ?>
             <a href="astor/absensi/absensi.php" class="rounded-md mr-1 px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">presensi LEG</a>
             <a href="astor/profile/"  class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Biodata</a>
-            <a href="#" id="btnKTB" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Daftar KTB</a>
+            <a href="<?php $a = $nama['isi_biodata'] == 0 ? 'astor/profile/index.php' : ($_SESSION['ktb'] == 0 ? 'astor/ktb/index.php'  : 'astor/ktb/lihat_ktb.php'); echo $a;?>" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white"><?= $_SESSION['ktb'] == 0 ? 'Daftar KTB' : 'Lihat KTB' ?></a>
             <a href="youtube.php" class="rounded-md px-2 py-2 text-md font-medium text-[#f68b1f] hover:bg-[#f68b1f] hover:text-white">Rekaman Briefing</a>
             <a href="http://tps.petra.ac.id/main/logout.php" class="rounded-md px-5 py-2 text-md font-medium bg-[#f68b1f] text-white hover:scale-105 transition-transform duration-300">Logout</a>
           <?php else: ?>

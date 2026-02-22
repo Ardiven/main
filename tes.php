@@ -69,7 +69,7 @@
 <body class="font-sans text-tps-dark">
     <?php include 'main.php'; ?>
   
-
+    <!-- image astor  -->
     <section class="hero-image-section relative w-full md:max-h-[100%]">
         <img src="img\TPS25\astor25-1.png" class="w-full h-full object-cover">
         
@@ -80,7 +80,7 @@
             </p>
         </div>
     </section>
-
+    <!-- visi -->
     <section class="bg-yellow-100 py-16 px-4 relative z-10">
         <div class="max-w-7xl mx-auto grid grid-cols-2 gap-6">
             <div>
@@ -93,8 +93,8 @@
             </div>
         </div>
     </section>
-
-    <section class="main-wrapper bg-[#FFFCF0] py-6 relative overflow-hidden">
+<!-- values -->
+    <section class="main-wrapper bg-[#FFFCF0] pb-6 pt-16 relative overflow-hidden">
         <div class="giant-oval-bg shadow-sm"></div>
 
         <div class="text-center sm:mb-10 px-4 relative z-10">
@@ -274,7 +274,7 @@
     </section>
 
       
-
+<!-- kegiatan -->
     <section class="bg-white py-16 relative overflow-hidden">
         <div class="text-center  px-4 relative z-10">
             <h2 class="text-3xl md:text-5xl font-extrabold text-[#FF8B00] mb-3">Kegiatan Pembinaan</h2>
@@ -471,14 +471,14 @@
                 initKegiatanSlider();
             </script>
     </section>
-
-    <?php if (!$login): ?>
+    <!-- kalender -->
+    <?php if (!isset($_SESSION['username'])): ?>
     <section class="bg-white py-4 px-4 max-w-7xl mx-auto text-center">
         <h2 class="text-orange-500 text-2xl md:text-6xl font-bold pb-10">
             Kalender Pembinaan Castor
         </h2>
 
-        <div class="grid grid-cols-3 gap-0 md:gap-8">
+        <div class="grid grid-cols-3 gap-0 md:gap-8 max-w-5xl mx-auto">
             
             <img 
                 src="img\TPS25\kalender\feb.png" 
@@ -520,6 +520,7 @@
         </div>
     </section>
     <?php endif; ?>
+    <!-- SOP -->
     <section id="sop" class="py-4 bg-white">
         <style>
             .sop-title {

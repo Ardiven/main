@@ -1,9 +1,5 @@
 <?php 
-
-$login = true;
-
-echo "<script>console.log('login: $login')</script>";
-if($login):
+if(isset($_SESSION['username'])):
 ?>
     <style>
         /* Custom scrollbar hide jika diperlukan */
@@ -30,7 +26,7 @@ if($login):
 
     <main class="grid grid-cols-1 md:grid-cols-12 min-h-screen">
         
-        <div class="lg:col-span-5 md:col-span-6  px-6 md:px-6 py-10 flex flex-col justify-center">
+        <div  class="lg:col-span-5 md:col-span-6  px-6 md:px-6 py-10 flex flex-col justify-center">
             
             <h1 class="text-4xl md:text-6xl font-extrabold text-[#FF8B00] mb-2">Welcome, Castor!</h1>
             <p class="text-gray-600 text-base md:text-lg  font-bold mb-8 max-w-md">
@@ -59,7 +55,7 @@ if($login):
         <div class="lg:col-span-7 md:col-span-6  flex flex-col items-center justify-center px-6 py-12 header-wrapper">
             <div class="giant-oval-bg shadow-sm overflow-hidden"></div>
             
-            <img src="Artboard 1hopes web ktb 2.png" alt="Characters" class="w-full max-w-md mb-6 object-contain drop-shadow-sm">
+            <img src="img/TPS25/assetktb.png" alt="Characters" class="w-full max-w-md mb-6 object-contain drop-shadow-sm">
 
             <div class="w-full max-w-lg">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-[#FF8B00] mb-2">This will be our journey!</h2>
@@ -71,8 +67,8 @@ if($login):
                         </div>
 
                     <?php 
-                    $cek = true;
-                    if($cek):
+                    
+                    if($nama['id_jadwal_ktb'] == 0):
                     ?>
                         <button class="bg-[#FF8B00] hover:bg-orange-600 text-white font-bold py-2 px-6 rounded-lg shadow-lg text-lg transition transform hover:-translate-y-1 w-fit ">
                             Daftar KTB
