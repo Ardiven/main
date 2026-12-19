@@ -315,34 +315,24 @@
 
 
     
-    
-    <!-- OPREC DESKTOP -->
-    <section id="oprec-astor-desktop" class="hidden md:block relative w-full overflow-hidden">
+        <!-- OPREC DESKTOP -->
+    <section id="oprec-astor-desktop" class="hidden md:block relative z-10 w-full" style="overflow-x: clip; background-color: #c4717d;">
 
-        <!-- Background atas dan bawah -->
-        <div class="relative w-full">
+        <!-- Background atas (berisi tulisan) -->
+        <img
+            src="assets/img/Desktop Atas.png"
+            alt="OPREC Background Atas"
+            class="block w-full h-auto"
+        >
 
-            <!-- Background atas -->
-            <img
-                src="assets/img/Desktop Atas.png"
-                alt="OPREC Background Atas"
-                class="block w-full h-auto"
-            >
-
-            <!-- Background bawah -->
-            <img
-                src="assets/img/Dekstop Bawah.png"
-                alt="OPREC Background Bawah"
-                class="block w-full h-auto -mt-px"
-            >
-
-        </div>
-
-        <!-- Overlay card dan tombol -->
-        <div class="absolute inset-0 w-full h-full pointer-events-none">
+        <!-- Area tengah: 3 card + tombol (background nyambung dengan gambar bawah) -->
+        <div
+            class="relative w-full -mt-px pb-[3%]"
+            style="background-image: url('assets/img/Dekstop Bawah.png'); background-repeat: no-repeat; background-position: top center; background-size: 100% 20000px;"
+        >
 
             <!-- Tiga card -->
-            <div class="absolute top-[34%] left-0 w-full px-[7%]">
+            <div class="w-full px-[7%] pt-[1%]">
 
                 <div class="grid grid-cols-3 items-center gap-[2%]">
 
@@ -378,23 +368,36 @@
             </div>
 
             <!-- Tombol Join Us -->
-            <a
-                href="#"
-                class="pointer-events-auto absolute bottom-[7%] left-1/2 -translate-x-1/2 w-[18%] max-w-[260px] transition-transform duration-200 hover:scale-105 active:scale-95"
-            >
-                <img
-                    src="assets/img/Button _Join us_ Desktop.png"
-                    alt="Join Us"
-                    class="block w-full h-auto object-contain drop-shadow-lg"
+            <div class="w-full flex justify-center mt-[8%]">
+                <a
+                    href="#"
+                    class="w-[18%] max-w-[260px] transition-transform duration-200 hover:scale-105 active:scale-95"
                 >
-            </a>
+                    <img
+                        src="assets/img/Button _Join us_ Desktop.png"
+                        alt="Join Us"
+                        class="block w-full h-auto object-contain drop-shadow-lg"
+                    >
+                </a>
+            </div>
 
         </div>
 
+        <!-- Background bawah (gambar orang-orang putih, utuh tanpa tertimpa) -->
+        <img
+            src="assets/img/Dekstop Bawah.png"
+            alt="OPREC Background Bawah"
+            class="block w-full h-auto -mt-px"
+        >
+
+        <!-- Transisi tipis ke section berikutnya -->
+        <div
+            class="relative w-full pointer-events-none"
+            style="height: 1.5vw; margin-bottom: -0.1vw; background: linear-gradient(to bottom, #c4717d 0%, rgba(196,113,125,0) 100%);"
+        ></div>
+
     </section>
     <!-- END OPREC DESKTOP -->
-
-
 
     <!-- image astor  -->
     <section class="hero-image-section relative w-full md:max-h-[100%]">
