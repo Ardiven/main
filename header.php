@@ -1,12 +1,12 @@
 <?php
-include "connect.php";
+// include "connect.php";
 // session_start();
 
 if (isset($_SESSION['username'])) {
-    $nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
-    $_SESSION['nama'] = $nama['nama'];
-    $_SESSION['ktb'] = $nama['id_jadwal_ktb'];
-    $_SESSION['bio'] = $nama['isi_biodata'];
+    // $nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
+    // $_SESSION['nama'] = $nama['nama'];
+    // $_SESSION['ktb'] = $nama['id_jadwal_ktb'];
+    // $_SESSION['bio'] = $nama['isi_biodata'];
 }
 
 // if(!isset($_SESSION['username'])){
