@@ -209,20 +209,29 @@
             </div>
         </div>
     <?php endif; ?>
-    <section id="oprec-astor" class="block md:hidden relative -mt-12 mb-10 z-10 rounded-t-[40px] overflow-hidden shadow-lg">
+    <section id="oprec-astor" class="block md:hidden relative -mt-12 mb-0 z-10 rounded-t-[40px] overflow-hidden">
         <style>
             .oprec-swiper {
                 width: 100%;
                 overflow: hidden;
             }
             .oprec-swiper .swiper-slide {
-                width: 60%;
+                width: 46%;
                 cursor: pointer;
-                transition: transform 0.3s ease, opacity 0.3s ease;
+                transform: scale(0.5);
+                opacity: 0.55;
+                filter: blur(2px);
+                z-index: 10;
+                transition: transform 0.45s ease, opacity 0.45s ease, filter 0.45s ease;
+            }
+            .oprec-swiper .swiper-slide-active {
+                transform: scale(1);
+                opacity: 1;
+                filter: blur(0px);
+                z-index: 20;
             }
             .oprec-swiper .swiper-slide img {
                 width: 100%;
-                height: auto;
                 display: block;
             }
         </style>
@@ -232,10 +241,10 @@
             <img src="assets/img/bg-oprec-astor-27.png" alt="Open Recruitment Astor Family" class="w-full h-full object-cover select-none pointer-events-none">
 
             <!-- Overlay Content: Infinite Carousel + Dots + Join Us Button -->
-            <div class="absolute inset-x-0 top-[49%] bottom-[8.5%] flex flex-col items-center justify-evenly">
+            <div class="absolute inset-x-0 top-[51%] bottom-[9%] flex flex-col items-center justify-center gap-3">
                 <!-- Infinite Horizontal Swiper (starts centered on "Apa itu Astor?") -->
                 <div class="swiper oprec-swiper">
-                    <div class="swiper-wrapper">
+                    <div class="swiper-wrapper items-center">
                         <div class="swiper-slide">
                             <img src="assets/img/oprec-astor-27/what-will-you-get.png" alt="What Will You Get" class="drop-shadow-md">
                         </div>
@@ -289,7 +298,7 @@
                 const oprecSwiper = new Swiper('.oprec-swiper', {
                     slidesPerView: 'auto',
                     centeredSlides: true,
-                    spaceBetween: 14,
+                    spaceBetween: -36,
                     initialSlide: 1,
                     loop: true,
                     slideToClickedSlide: true,
@@ -315,92 +324,66 @@
 
 
     
-        <!-- OPREC DESKTOP -->
-    <section id="oprec-astor-desktop" class="hidden md:block relative z-10 w-full" style="overflow-x: clip; background-color: #c4717d;">
+    <!-- OPREC DESKTOP -->
+    <section id="oprec-astor-desktop" class="hidden md:block relative z-10 w-full overflow-hidden -mb-20 lg:-mb-40">
 
-        <!-- Background atas (berisi tulisan) -->
-        <img
-            src="assets/img/Desktop Atas.png"
-            alt="OPREC Background Atas"
-            class="block w-full h-auto"
-        >
+        <div class="relative w-full">
 
-        <!-- Area tengah: 3 card + tombol (background nyambung dengan gambar bawah) -->
-        <div
-            class="relative w-full -mt-px pb-[3%]"
-            style="background-image: url('assets/img/Dekstop Bawah.png'); background-repeat: no-repeat; background-position: top center; background-size: 100% 20000px;"
-        >
-
-            <!-- Tiga card -->
-            <div class="w-full px-[7%] pt-[1%]">
-
-                <div class="grid grid-cols-3 items-center gap-[2%]">
-
-                    <!-- Card kiri -->
-                    <div class="w-full">
-                        <img
-                            src="assets/img/Desktop Kiri.png"
-                            alt="Apa Itu Astor"
-                            class="block w-full h-auto object-contain drop-shadow-xl"
-                        >
-                    </div>
-
-                    <!-- Card tengah -->
-                    <div class="w-full">
-                        <img
-                            src="assets/img/Desktop Tengah.png"
-                            alt="Informasi Astor"
-                            class="block w-full h-auto object-contain drop-shadow-xl"
-                        >
-                    </div>
-
-                    <!-- Card kanan -->
-                    <div class="w-full">
-                        <img
-                            src="assets/img/Desktop kanan.png"
-                            alt="Syarat Dasar"
-                            class="block w-full h-auto object-contain drop-shadow-xl"
-                        >
-                    </div>
-
-                </div>
-
+            <!-- Background gabungan Atas & Bawah tanpa celah -->
+            <div class="flex flex-col w-full gap-0 leading-none">
+                <img
+                    src="assets/img/Desktop Atas.png"
+                    alt="OPREC Desktop Atas"
+                    class="block w-full h-auto select-none pointer-events-none"
+                >
+                <img
+                    src="assets/img/Dekstop Bawah.png"
+                    alt="OPREC Desktop Bawah"
+                    class="block w-full h-auto -mt-px select-none pointer-events-none"
+                >
             </div>
 
-            <!-- Tombol Join Us -->
-            <div class="w-full flex justify-center mt-[8%]">
-                <a
-                    href="#"
-                    class="w-[18%] max-w-[260px] transition-transform duration-200 hover:scale-105 active:scale-95"
-                >
+            <!-- Overlay: Tiga kartu & tombol Join Us di atas background -->
+            <div class="absolute inset-x-0 top-[47%] bottom-[13%] flex flex-col items-center justify-center gap-[10%] px-[6%]">
+
+                <!-- Tiga gambar tulisan di atas background -->
+                <div class="w-full max-w-[92%] grid grid-cols-3 gap-[3%] items-stretch">
+                    <img
+                        src="assets/img/Desktop Kiri.png"
+                        alt="OPREC Desktop Kiri"
+                        class="block w-full h-auto object-contain drop-shadow-md"
+                    >
+                    <img
+                        src="assets/img/Desktop Tengah.png"
+                        alt="OPREC Desktop Tengah"
+                        class="block w-full h-auto object-contain drop-shadow-md"
+                    >
+                    <img
+                        src="assets/img/Desktop kanan.png"
+                        alt="OPREC Desktop Kanan"
+                        class="block w-full h-auto object-contain drop-shadow-md"
+                    >
+                </div>
+
+                <!-- Tombol Join Us -->
+                <a href="#" class="w-[22%] max-w-[460px] block hover:scale-105 active:scale-95 transition-transform duration-200 drop-shadow-md">
                     <img
                         src="assets/img/Button _Join us_ Desktop.png"
                         alt="Join Us"
-                        class="block w-full h-auto object-contain drop-shadow-lg"
+                        class="block w-full h-auto object-contain"
                     >
                 </a>
+
             </div>
 
         </div>
 
-        <!-- Background bawah (gambar orang-orang putih, utuh tanpa tertimpa) -->
-        <img
-            src="assets/img/Dekstop Bawah.png"
-            alt="OPREC Background Bawah"
-            class="block w-full h-auto -mt-px"
-        >
-
-        <!-- Transisi tipis ke section berikutnya -->
-        <div
-            class="relative w-full pointer-events-none"
-            style="height: 1.5vw; margin-bottom: -0.1vw; background: linear-gradient(to bottom, #c4717d 0%, rgba(196,113,125,0) 100%);"
-        ></div>
-
     </section>
     <!-- END OPREC DESKTOP -->
 
+
     <!-- image astor  -->
-    <section class="hero-image-section relative w-full md:max-h-[100%]">
+    <section class="hero-image-section relative w-full">
         <img src="assets/img/Astor 2026 (Edited).png" class="w-full h-full object-cover">
 
         <div class="absolute bottom-0 left-0 w-full p-8 text-center text-white overlay-gradient">
