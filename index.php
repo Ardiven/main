@@ -313,6 +313,78 @@
         </script>
     </section>
 
+
+    
+    <!-- OPREC DESKTOP -->
+    <section id="oprec-astor-desktop" class="hidden md:block w-full bg-white overflow-hidden">
+
+        <div class="max-w-6xl mx-auto px-6 py-10">
+
+            <!-- Bagian atas -->
+            <div class="w-full mb-6">
+                <img
+                    src="assets/img/Desktop Atas.png"
+                    alt="OPREC Desktop Atas"
+                    class="w-full h-auto object-contain"
+                >
+            </div>
+
+            <!-- Tiga bagian utama -->
+            <div class="grid grid-cols-3 gap-5 items-start">
+
+                <!-- Bagian kiri -->
+                <div class="w-full">
+                    <img
+                        src="assets/img/Desktop Kiri.png"
+                        alt="OPREC Desktop Kiri"
+                        class="w-full h-auto object-contain"
+                    >
+                </div>
+
+                <!-- Bagian tengah -->
+                <div class="w-full">
+                    <img
+                        src="assets/img/Desktop Tengah.png"
+                        alt="OPREC Desktop Tengah"
+                        class="w-full h-auto object-contain"
+                    >
+                </div>
+
+                <!-- Bagian kanan -->
+                <div class="w-full">
+                    <img
+                        src="assets/img/Desktop kanan.png"
+                        alt="OPREC Desktop Kanan"
+                        class="w-full h-auto object-contain"
+                    >
+                </div>
+
+            </div>
+
+            <!-- Bagian bawah -->
+            <div class="w-full mt-6">
+                <img
+                    src="assets/img/Dekstop Bawah.png"
+                    alt="OPREC Desktop Bawah"
+                    class="w-full h-auto object-contain"
+                >
+            </div>
+
+            <!-- Tombol Join Us -->
+            <div class="flex justify-center mt-8">
+                <img
+                    src="assets/img/Button Join us Desktop.png"
+                    alt="Join Us"
+                    class="w-56 h-auto object-contain"
+                >
+            </div>
+
+        </div>
+
+    </section>
+    <!-- END OPREC DESKTOP -->
+
+
     <!-- image astor  -->
     <section class="hero-image-section relative w-full md:max-h-[100%]">
         <img src="assets/img/Astor 2026 (Edited).png" class="w-full h-full object-cover">
