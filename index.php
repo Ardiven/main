@@ -211,12 +211,19 @@
     <?php endif; ?>
     <section id="oprec-astor" class="block md:hidden relative -mt-12 mb-10 z-10 rounded-t-[40px] overflow-hidden shadow-lg">
         <style>
-            .oprec-carousel {
-                scrollbar-width: none;
-                -ms-overflow-style: none;
+            .oprec-swiper {
+                width: 100%;
+                overflow: hidden;
             }
-            .oprec-carousel::-webkit-scrollbar {
-                display: none;
+            .oprec-swiper .swiper-slide {
+                width: 60%;
+                cursor: pointer;
+                transition: transform 0.3s ease, opacity 0.3s ease;
+            }
+            .oprec-swiper .swiper-slide img {
+                width: 100%;
+                height: auto;
+                display: block;
             }
         </style>
 
@@ -224,19 +231,37 @@
             <!-- Background Artwork -->
             <img src="assets/img/bg-oprec-astor-27.png" alt="Open Recruitment Astor Family" class="w-full h-full object-cover select-none pointer-events-none">
 
-            <!-- Overlay Content: Cards Carousel + Join Us Button -->
-            <div class="absolute inset-x-0 top-[51%] bottom-[10%] flex flex-col items-center justify-evenly">
-                <!-- Horizontal Snap Carousel (3 Cards, middle centered by default) -->
-                <div id="oprec-cards-carousel" class="oprec-carousel w-full flex items-center overflow-x-auto snap-x snap-mandatory gap-3 px-[27%] scroll-smooth">
-                    <div class="w-[46%] shrink-0 snap-center cursor-pointer transition-transform duration-300" onclick="this.scrollIntoView({behavior: 'smooth', inline: 'center', block: 'nearest'})">
-                        <img src="assets/img/oprec-astor-27/what-will-you-get.png" alt="What Will You Get" class="w-full h-auto drop-shadow-md">
+            <!-- Overlay Content: Infinite Carousel + Dots + Join Us Button -->
+            <div class="absolute inset-x-0 top-[49%] bottom-[8.5%] flex flex-col items-center justify-evenly">
+                <!-- Infinite Horizontal Swiper (starts centered on "Apa itu Astor?") -->
+                <div class="swiper oprec-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="assets/img/oprec-astor-27/what-will-you-get.png" alt="What Will You Get" class="drop-shadow-md">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/oprec-astor-27/apa-itu-astor.png" alt="Apa itu Astor?" class="drop-shadow-md">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/oprec-astor-27/syarat-dasar.png" alt="Syarat Dasar" class="drop-shadow-md">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/oprec-astor-27/what-will-you-get.png" alt="What Will You Get" class="drop-shadow-md">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/oprec-astor-27/apa-itu-astor.png" alt="Apa itu Astor?" class="drop-shadow-md">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/img/oprec-astor-27/syarat-dasar.png" alt="Syarat Dasar" class="drop-shadow-md">
+                        </div>
                     </div>
-                    <div id="oprec-card-center" class="w-[46%] shrink-0 snap-center cursor-pointer transition-transform duration-300" onclick="this.scrollIntoView({behavior: 'smooth', inline: 'center', block: 'nearest'})">
-                        <img src="assets/img/oprec-astor-27/apa-itu-astor.png" alt="Apa itu Astor?" class="w-full h-auto drop-shadow-md">
-                    </div>
-                    <div class="w-[46%] shrink-0 snap-center cursor-pointer transition-transform duration-300" onclick="this.scrollIntoView({behavior: 'smooth', inline: 'center', block: 'nearest'})">
-                        <img src="assets/img/oprec-astor-27/syarat-dasar.png" alt="Syarat Dasar" class="w-full h-auto drop-shadow-md">
-                    </div>
+                </div>
+
+                <!-- Dots Indicator (3 dots) -->
+                <div id="oprec-dots" class="flex justify-center gap-2">
+                    <span class="h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 cursor-pointer" data-slide="0"></span>
+                    <span class="h-1.5 w-5 rounded-full bg-white transition-all duration-300 cursor-pointer" data-slide="1"></span>
+                    <span class="h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 cursor-pointer" data-slide="2"></span>
                 </div>
 
                 <!-- Join Us Button -->
@@ -248,12 +273,42 @@
 
         <script>
             document.addEventListener('DOMContentLoaded', function() {
-                const carousel = document.getElementById('oprec-cards-carousel');
-                const centerCard = document.getElementById('oprec-card-center');
-                if (carousel && centerCard) {
-                    const centerOffset = centerCard.offsetLeft - (carousel.clientWidth - centerCard.clientWidth) / 2;
-                    carousel.scrollTo({ left: centerOffset, behavior: 'instant' });
+                const dots = document.querySelectorAll('#oprec-dots span');
+
+                function updateOprecDots(realIndex) {
+                    const activeIdx = realIndex % 3;
+                    dots.forEach((dot, idx) => {
+                        if (idx === activeIdx) {
+                            dot.className = 'h-1.5 w-5 rounded-full bg-white transition-all duration-300 cursor-pointer';
+                        } else {
+                            dot.className = 'h-1.5 w-1.5 rounded-full bg-white/40 transition-all duration-300 cursor-pointer';
+                        }
+                    });
                 }
+
+                const oprecSwiper = new Swiper('.oprec-swiper', {
+                    slidesPerView: 'auto',
+                    centeredSlides: true,
+                    spaceBetween: 14,
+                    initialSlide: 1,
+                    loop: true,
+                    slideToClickedSlide: true,
+                    on: {
+                        init: function(swiper) {
+                            updateOprecDots(swiper.realIndex);
+                        },
+                        slideChange: function(swiper) {
+                            updateOprecDots(swiper.realIndex);
+                        }
+                    }
+                });
+
+                dots.forEach((dot) => {
+                    dot.addEventListener('click', function() {
+                        const target = parseInt(this.getAttribute('data-slide'), 10);
+                        oprecSwiper.slideToLoop(target);
+                    });
+                });
             });
         </script>
     </section>
