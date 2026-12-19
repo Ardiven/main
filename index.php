@@ -274,7 +274,7 @@
                 </div>
 
                 <!-- Join Us Button -->
-                <a href="#" class="w-[46%] max-w-[190px] block active:scale-95 hover:scale-105 transition-transform duration-200 drop-shadow-md">
+                <a href="https://forms.gle/gdbHydZhyZBJggG97" class="w-[46%] max-w-[190px] block active:scale-95 hover:scale-105 transition-transform duration-200 drop-shadow-md">
                     <img src="assets/img/oprec-astor-27/join-us.png" alt="Join Us" class="w-full h-auto">
                 </a>
             </div>
@@ -366,7 +366,7 @@
                 </div>
 
                 <!-- Tombol Join Us -->
-                <a href="#" class="w-[22%] max-w-[460px] block hover:scale-105 active:scale-95 transition-transform duration-200 drop-shadow-md">
+                <a href="https://forms.gle/gdbHydZhyZBJggG97" class="w-[22%] max-w-[460px] block hover:scale-105 active:scale-95 transition-transform duration-200 drop-shadow-md">
                     <img
                         src="assets/img/Button _Join us_ Desktop.png"
                         alt="Join Us"
