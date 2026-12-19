@@ -4,5 +4,5 @@
         session_start(); 
     } 
 	session_destroy();
-	header("location: http://127.0.0.1/tps-new/index.php");
+	header("location: https://tps.petra.ac.id/main/index.php");
  ?>

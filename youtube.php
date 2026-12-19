@@ -172,7 +172,7 @@
   </div>
   
   <div class="text-center">
-    <a href="https://youtube.com/playlist?list=PLBsqriTr7ixSrtel7ENUqDko8jAcZcoEa&feature=shared" 
+    <a href="https://youtube.com/playlist?list=PLSGpeisb9198&si=Rv82zaUqb40-2FoG" 
        class="playlist-link" 
        target="_blank">
       <svg class="playlist-icon" fill="currentColor" viewBox="0 0 24 24">

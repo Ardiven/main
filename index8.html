@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id" class="overflow-x-hidden"> <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Circular Linked List - Tailwind & JS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans m-0 p-0 bg-slate-50 overflow-x-hidden w-full"> <div class="w-full max-w-[100vw] min-h-screen overflow-x-hidden flex justify-center items-center">
+        
+        <div id="circle-container" class="relative w-[280px] h-[280px] sm:w-[360px] sm:h-[360px] md:w-[460px] md:h-[460px] flex justify-center items-center border-2 border-dashed border-[#F59E0B]/50 rounded-full">
+            </div>
+
+    </div>
+
+    <script>
+        // 1. Data list of objects (Deskripsi Asli Tidak Diubah)
+        const nodesData = [
+            { id: 0, img: "https://picsum.photos/100?random=1", title: "Ketua", desc: "Keindahan alam pegunungan di pagi hari." },
+            { id: 1, img: "https://picsum.photos/100?random=2", title: "Sekum", desc: "Hiruk pikuk pusat perkotaan di malam hari." },
+            { id: 2, img: "img/TPS25/icon/sekret.webp", title: "Sekretariat", desc: "Bidang Sekretariat adalah bidang yang mendukung kegiatan pembinaan melalui administrasi surat menyurat dan keperluan proposal, serta laporan pertanggungjawaban. Buat kamu yang menekuni bidang ini, this may be a challenging place to grow." },
+            { id: 3, img: "img/TPS25/icon/ph.webp", title: "PH", desc: "Bidang PH adalah bidang yang memproduksi karya seni untuk penyampaian materi dan informasi, utuk mendukung pembinaan. PH menyusun mulai dari design, konten yang bersifat audiovisual, content writing, dan website. <br>Bidang Production House terdiri dari Tim Design, Content Writing, Content Creator, dan Website." },
+            { id: 4, img: "img/TPS25/icon/event.webp", title: "Event", desc: "Bidang Event merupakan bidang yang berfokus pada penyelenggaraan acara-acara untuk Astor dan Maba. Tim Event belajar menyusun secara menyeluruh mulai dari realita, pemetaan kebutuhan-kebutuhan peserta, serta menjawabnya melalui penyelenggaraan event. <br>Bidang Event terdiri dari 2 tim, Tim Kelas Besar dan Tim Festival." },
+            { id: 5, img: "img/TPS25/icon/commain.webp", title: "Commain", desc: "Bidang Commain merupakan bidang yang memperhatikan dan menyuarakan kebutuhan komunitas, serta menjadi Quality Assurance untuk memastikan Astor mendapat support melalui semua resources TPS. <br>Bidang Community Maintain terdiri dari 2 tim, Tim Commain Astor dan Tim Commain Mentor." },
+            { id: 6, img: "img/TPS25/icon/office.webp", title: "Office", desc: "Bidang Office adalah bidang yang berlatih untuk menyediakan dan memfasilitasi keperluan rumah tangga, perlengkapan, dan keperluan data untuk mendukung kegiatan pembinaan. Bidang Office juga yang dipercaya mengelola rumah TPS / House of Petra Sinergi. <br>Bidang Office terdiri dari Front Office, Data, Logistik." },
+            { id: 7, img: "img/TPS25/icon/eval.webp", title: "Evaluator", desc: "Bidang yang membuat, mengumpulkan, membaca, dan menyusun laporan analisa pada fenomena-fenomena di Maba agar kita benar-benar memiliki tolak ukur dalam merancang pembinaan untuk mendukung proses maba. <br>Bidang Evaluator terdiri dari Tim Polbangmawa dan Tim LEG." },
+            { id: 8, img: "img/TPS25/icon/branding.webp", title: "Branding", desc: "Bidang Branding adalah bidang yang membangun strategi untuk memperkenalkan Tim Petra Sinergi, supaya culture, values, dan messages pembinaan bisa tersampaikan kepada target audience." },
+            { id: 9, img: "https://picsum.photos/100?random=7", title: "Bendahara", desc: "Gugusan bintang dan galaksi yang memukau." }
+        ];
+
+        const container = document.getElementById('circle-container');
+        const totalItems = nodesData.length;
+        
+        // --- KALKULASI GARIS MATEMATIS OTOMATIS ---
+        const R_mobile = 110; 
+        const R_sm = 145; 
+        const R_md = 190;
+        
+        const sinVal = Math.sin(Math.PI / totalItems);
+        const w_mobile = 2 * R_mobile * sinVal;
+        const w_sm = 2 * R_sm * sinVal;
+        const w_md = 2 * R_md * sinVal;
+        const lineRotation = 90 + (180 / totalItems);
+
+        const styleBlock = `
+            <style>
+                .dynamic-line { width: ${w_mobile}px; transform: translateY(-50%) rotate(${lineRotation}deg); }
+                @media (min-width: 640px) { .dynamic-line { width: ${w_sm}px; } }
+                @media (min-width: 768px) { .dynamic-line { width: ${w_md}px; } }
+            </style>
+        `;
+        document.head.insertAdjacentHTML('beforeend', styleBlock);
+
+        // 2. Variabel HTML terpisah (Garis & Lingkaran)
+        let linesHTML = '';
+        let nodesHTML = '';
+
+        nodesData.forEach((item, index) => {
+            const positionClasses = `absolute w-14 h-14 sm:w-20 sm:h-20 md:w-24 md:h-24 [transform:rotate(calc(360deg/${totalItems}*${index}-90deg))_translate(110px)] sm:[transform:rotate(calc(360deg/${totalItems}*${index}-90deg))_translate(145px)] md:[transform:rotate(calc(360deg/${totalItems}*${index}-90deg))_translate(190px)]`;
+
+            // -- LOGIKA POPUP CERDAS UNTUK MOBILE --
+            let popupAlign = "left-1/2 -translate-x-1/2"; 
+            let arrowAlign = "left-1/2 -translate-x-1/2"; 
+
+            if (index > 0 && index < totalItems / 2) {
+                popupAlign = "right-[-10px] sm:right-[-20px]";
+                arrowAlign = "right-[20px] sm:right-[30px]";
+            } else if (index > totalItems / 2 && index < totalItems) {
+                popupAlign = "left-[-10px] sm:left-[-20px]";
+                arrowAlign = "left-[20px] sm:left-[30px]";
+            }
+
+            // RENDER GARIS DULU (z-0)
+            linesHTML += `
+            <div class="${positionClasses} pointer-events-none z-0">
+                <div class="absolute top-1/2 left-1/2 h-[2px] sm:h-[3px] bg-gradient-to-r from-[#F59E0B] to-[#F59E0B]/60 origin-left dynamic-line"></div>
+            </div>`;
+
+            // RENDER LINGKARAN & POPUP (hover:z-50)
+            nodesHTML += `
+            <div class="${positionClasses} hover:z-50 z-10 transition-all duration-300">
+                
+                <div class="group relative z-10 w-full h-full rounded-full border-2 sm:border-4 border-[#F59E0B] shadow-[0_0_15px_rgba(245,158,11,0.5)] cursor-pointer [transform:rotate(calc(-360deg/${totalItems}*${index}+90deg))]">
+                    
+                    <div class="relative w-full h-full rounded-full overflow-hidden bg-slate-100">
+                        <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                        
+                        <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end justify-center pb-1.5 sm:pb-2 md:pb-3 pointer-events-none transition-opacity duration-300">
+                            <span class="text-white font-bold text-[8px] sm:text-[10px] md:text-xs text-center px-1 leading-tight drop-shadow-md">
+                                ${item.title}
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="absolute bottom-full ${popupAlign} mb-4 w-[220px] sm:w-max sm:max-w-[280px] md:max-w-[320px] p-3 sm:p-4 bg-white/95 backdrop-blur-md border border-[#F59E0B] rounded-xl text-center opacity-0 invisible transition-all duration-300 group-hover:opacity-100 group-hover:visible group-hover:mb-6 sm:group-hover:mb-8 shadow-2xl z-50 pointer-events-none">
+                        <h4 class="text-[#F59E0B] font-bold text-sm sm:text-base mb-1.5">${item.title}</h4>
+                        <p class="text-slate-800 text-[10px] sm:text-xs leading-relaxed whitespace-normal">${item.desc}</p>
+                        
+                        <div class="absolute -bottom-1.5 ${arrowAlign} w-3 h-3 bg-white border-b border-r border-[#F59E0B] transform rotate-45"></div>
+                    </div>
+                </div>
+
+            </div>`;
+        });
+
+        // 3. Render ke dalam DOM
+        container.innerHTML = linesHTML + nodesHTML;
+    </script>
+
+</body>
+</html>

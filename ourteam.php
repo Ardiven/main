@@ -1,177 +1,380 @@
-
-
-    <!-- Main Content -->
-    <div class="max-w-[1129px] mx-auto pt-12">
-        <!-- Hero Section -->
-        <section class="px-4 ">
-            <div class="container  px-4 ">
-                <h2 class="text-[40px] font-bold text-[#FF8B00] mb-6">Meet Our Team</h2>
-                <p class="text-[14px] max-w-[360px] text-[#6E5A30] max-w-4xl  ">
-                    Tim Petra Sinergi terdiri dari 7 bidang yang membantu penyelenggaraan pembinaan Mahasiswa Baru dan Astor.
-                </p>
-            </div>
-        </section>
-
-        <!-- Specializations Section -->
-        <section class="py-16 ">
-            <div class="container mx-auto px-4">
-               
-                <!-- Left Column - Specializations -->
-                <div class="">
-                    <div class="grid grid-rows-8 md:grid-cols-12 sm:grid-cols-2 sm:grid-rows-4 md:grid-rows-9 gap-0 sm:gap-8">
-                        <!-- Administration -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/commain.png" alt="Admin" class="w-full h-full object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Community Maintain</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang Commain merupakan bidang yang memperhatikan dan menyuarakan kebutuhan komunitas, serta menjadi Quality Assurance untuk memastikan Astor mendapat support melalui semua resources TPS. <br>
-                                    Bidang Community Maintain terdiri dari 2 tim, Tim Commain Astor dan Tim Commain Mentor.
-                                </p>
+<!--about us-->
+    <section class="popup-our-story-wrapper" id="ourStoryPopup" style="display: none;">
+        <div class="popup-overlay" id="popupOverlay">
+            <div class="popup-container">
+                <div class="popup-content">
+                    <!-- Left Side - Single Large Image -->
+                    <div class="left-image">
+                        <img src="img/tps_gedung.webp" alt="Tim Petra Sinergi Building" class="main-img">
+                    </div>
+                    
+                    <!-- Center - Our Story Content -->
+                    <div class="center-content">
+                        <div class="scrollable-content">
+                            <h1 class="story-title">Our Story</h1>
+                            <h2 class="story-subtitle">Journey to be the REAL YOU</h2>
+                            
+                            <div class="story-text">
+                                <p>Tim Petra Sinergi adalah organisasi yang mengurus program pembinaan mahasiswa baru dan Astor. TPS dibentuk sebagai sinergi dari lembaga kemahasiswaan (diwakili BEM) - Pelma - DMU untuk menjadi keluarga pertama mahasiswa baru untuk mempersiapkan diri sebelum masuk pembinaan-pembinaan yang ada di Petra.</p>
+                                
+                                <p>Wujud sinergi itu adalah dengan teman-teman LK, Pelma, dan dosen-dosen DMU untuk menggarap pembinaan ini bersama-sama dengan menyambut adik-adik kelas mereka sebagai Astor, mentor, dan pembina dari Tim Petra Sinergi.</p>
+                                
+                                <p>Pembinaan yang dijalankan berupa kelompok diskusi dengan pembahasan yang dikurasi melalui Pusat Kepemimpinan Kristen. Pembinaan ini bertujuan untuk mengajak mahasiswa baru menyadari tentang makna hidup, makna diri, tujuan hidup, dan kritis berpikir tentang realitas kehidupan yang mereka jalani, supaya mereka dapat mulai membangun hidup yang berhasil dan bermakna.</p>
                             </div>
+                            <?php include('team.php');?>
                         </div>
-
-                        <!-- Design -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 bg-white min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/event.png" alt="Design" class="w-16 h-16 object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Event</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang Event merupakan bidang yang berfokus pada penyelenggaraan acara-acara untuk Astor dan Maba. Tim Event belajar menyusun secara menyeluruh mulai dari realita, pemetaan kebutuhan-kebutuhan peserta, serta menjawabnya melalui penyelenggaraan event. <br>
-                                    Bidang Event terdiri dari 2 tim, Tim Kelas Besar dan Tim Festival.
-                                </p>
-                            </div>
+                        <button class="back-btn" onclick="closePopup()">Back</button>
+                    </div>
+                    
+                    <!-- Right Side - 3 Stacked Images -->
+                    <div class="right-images">
+                        <div class="stacked-img">
+                            <img src="img/tps_01.webp" alt="TPS Activity 1">
                         </div>
-
-                        <!-- Video -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-9 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/ph.png" alt="Video" class="w-16 h-16 object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Production House</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang PH adalah bidang yang memproduksi karya seni untuk penyampaian materi dan informasi, utuk mendukung pembinaan. PH menyusun mulai dari design, konten yang bersifat audiovisual, content writing, dan website. <br>
-                                    Bidang Production House terdiri dari Tim Design, Content Writing, Content Creator, dan Website.
-                                </p>
-                            </div>
+                        <div class="stacked-img">
+                            <img src="img/foto_tpsweb.jpeg" alt="TPS Activity 2">
                         </div>
-
-                        <!-- Event -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/office.png" alt="Event" class="w-16 h-16 object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Office</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang Office adalah bidang yang berlatih untuk menyediakan dan memfasilitasi keperluan rumah tangga, perlengkapan, dan keperluan data untuk mendukung kegiatan pembinaan. Bidang Office juga yang dipercaya mengelola rumah TPS / House of Petra Sinergi. <br>
-                                    Bidang Office terdiri dari Front Office, Data, Logistik.
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Social Media -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-4 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/sekret.png" alt="Social Media" class="w-16 h-16 object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Sekretariat</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang Sekretariat adalah bidang yang mendukung kegiatan pembinaan melalui administrasi surat menyurat dan keperluan proposal, serta laporan pertanggungjawaban. Buat kamu yang menekuni bidang ini, this may be a challenging place to grow.
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Content Writing -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-1 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/branding.png" alt="Content Writing" class="w-16 h-16 object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Branding</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang Branding adalah bidang yang membangun strategi untuk memperkenalkan Tim Petra Sinergi, supaya culture, values, dan messages pembinaan bisa tersampaikan kepada target audience.
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Community Maintaining -->
-                        <div class="row-span-1 md:col-span-4 md:row-span-3 md:col-start-5 md:row-start-7 bg-white rounded-xl min-h-[400px] max-w-[250px] mx-auto md:mx-0 p-6 group">
-                            <div class="flex flex-col items-center ">
-                                <div class="w-[70px] h-[70px] rounded-full flex items-center justify-center mb-4 group-hover:bg-petra-blue/10 transition-colors duration-300">
-                                    <img src="img/TPS25/icon/eval.png" alt="Community" class="w-16 h-16 object-contain">
-                                </div>
-                                <h3 class="text-[14px] text-[#6E5A30] font-semibold mb-3 text-center">Evaluator</h3>
-                                <p class="text-[#6E5A30] text-[14px]">
-                                    Bidang yang membuat, mengumpulkan, membaca, dan menyusun laporan analisa pada fenomena-fenomena di Maba agar kita benar-benar memiliki tolak ukur dalam merancang pembinaan untuk mendukung proses maba. <br>
-                                    Bidang Evaluator terdiri dari Tim Polbangmawa dan Tim LEG.
-                                </p>
-                            </div>
-                        </div>
-                            <!-- Right Column - Image -->
-
-                        <div class="relative my-auto row-span-1 md:col-span-4 md:row-span-6 md:col-start-9 md:row-start-4">
-                            <img src="img/TPS25/icon/icon.png" alt="Team Photo" class="max-w-full h-auto">
-                            <div class="absolute inset-0 bg-petra-blue/10 rounded-2xl"></div>
+                        <div class="stacked-img">
+                            <img src="img/tps_whatmatters.webp" alt="TPS Activity 3">
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-
-       
-
-    <!-- Back to Top Button -->
-    <!-- <button id="backToTop" class="fixed bottom-8 right-8 bg-[#FF8B00] text-white p-3 rounded-full shadow-lg hover:scale-110 transform transition-all duration-300 opacity-0 pointer-events-none">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
-        </svg>
-    </button> -->
-
-    <a href="#" class="fixed hidden w-10 h-10 rounded-full right-4 bottom-4 bg-[#FF8B00] text-white transition-all duration-500 hover:scale-110 transform  z-50" id="back-to-top">
-        <svg  xmlns="http://www.w3.org/2000/svg" width="full" height="full"  
-            fill="currentColor" viewBox="0 0 24 24" >
-            <!--Boxicons v3.0 https://boxicons.com | License  https://docs.boxicons.com/free-->
-            <path d="M13 18V9.91l3.29 3.3 1.42-1.42L12 6.09l-5.71 5.7 1.42 1.42L11 9.91V18z"></path>
-        </svg>
-    </a>
-</div>
-
-    <script>
-       
-        // Add loading animation to cards
-        const cards = document.querySelectorAll('.group');
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
-                }
-            });
-        }, { threshold: 0.1 });
-
-        cards.forEach((card) => {
-            observer.observe(card);
+        </div>
+        
+        
+        <style>
+        .popup-our-story-wrapper {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+    
+        .popup-our-story-wrapper * {
+           
+            box-sizing: border-box;
+        }
+    
+        .popup-our-story-wrapper .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            backdrop-filter: blur(5px);
+            animation: fadeIn 0.3s ease-out;
+        }
+    
+        .popup-our-story-wrapper .popup-container {
+            position: relative;
+            width: 100%;
+            max-width: 1400px;
+            height: 90%;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            animation: slideUp 0.4s ease-out;
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+        }
+    
+        .popup-our-story-wrapper .popup-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            height: 100%;
+            gap: 0;
+        }
+    
+        .popup-our-story-wrapper .left-image {
+            background: #2C2C2C;
+            display: flex;
+            align-items: stretch;
+            justify-content: center;
+        }
+    
+        .popup-our-story-wrapper .main-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    
+        .popup-our-story-wrapper .center-content {
+            background: white;
+            padding: 30px; /* Padding tetap di container utama */
+            
+            /* Gunakan Flexbox */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Teks di atas, tombol di bawah */
+            
+            /* PENTING: Matikan scroll di parent utama ini */
+            overflow: hidden;
+        }
+        .popup-our-story-wrapper .scrollable-content {
+            /* Ambil sisa ruang yang ada */
+            flex: 1;
+            
+            /* Aktifkan Scroll HANYA di area ini */
+            overflow-y: auto;
+            
+            /* Beri jarak sedikit agar scrollbar tidak nempel teks */
+            padding-right: 15px; 
+            
+            /* Opsional: scrollbar cantik */
+            scrollbar-width: thin;
+            scrollbar-color: #FF8B00 #f0f0f0;
+        }
+        .popup-our-story-wrapper .back-btn {
+            margin-top: 20px; /* Jarak antara teks dan tombol */
+            flex-shrink: 0;   /* Mencegah tombol gepeng */
+            align-self: flex-start; /* Posisi tombol di kiri */
+        }
+    
+        .popup-our-story-wrapper .story-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 56px;
+            color: #FF8B00;
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+    
+        .popup-our-story-wrapper .story-subtitle {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: #FF8B00;
+            margin-bottom: 40px;
+            line-height: 1.2;
+        }
+    
+        .popup-our-story-wrapper .story-text {
+            /* margin-bottom: 30px; */
+            flex-grow: 1;
+        }
+    
+        .popup-our-story-wrapper .story-text p {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #6E5A30;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+    
+        .popup-our-story-wrapper .back-btn {
+            background: #FF8B00;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 139, 0, 0.3);
+            align-self: flex-start;
+            /* margin-top: 30px; */
+        }
+    
+        .popup-our-story-wrapper .back-btn:hover {
+            background: #e67a00;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 139, 0, 0.4);
+        }
+    
+        .popup-our-story-wrapper .right-images {
+            background: #2C2C2C;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+    
+        .popup-our-story-wrapper .stacked-img {
+            flex: 1;
+            overflow: hidden;
+        }
+    
+        .popup-our-story-wrapper .stacked-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(30px) scale(0.95);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+    
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+    
+        @keyframes slideDown {
+            from { 
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+            to { 
+                opacity: 0;
+                transform: translateY(30px) scale(0.95);
+            }
+        }
+    
+        /* MOBILE - VERY SMALL PHOTOS */
+        @media (max-width: 768px) {
+            .popup-our-story-wrapper .popup-container {
+                width: 95%;
+                max-height: 90%;
+            }
+            
+            .popup-our-story-wrapper .popup-content {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 0.2fr 1fr;
+            }
+            
+            .popup-our-story-wrapper .left-image {
+                max-height: 250px !important;
+                grid-row: 1;
+                grid-column: 1;
+            }
+            
+            .popup-our-story-wrapper .right-images {
+                grid-row: 1;
+                grid-column: 2;
+                flex-direction: column;
+                max-height: 250px !important;
+            }
+    
+            .popup-our-story-wrapper .center-content {
+                grid-row: 2;
+                grid-column: 1 / -1;
+                /* padding: 20px 40px; */
+                height: 100%;     /* Paksa tinggi mengikuti sisa grid */
+                max-height: 100%;
+            }
+            
+            .popup-our-story-wrapper .scrollable-content {
+                overflow-y: auto; /* Aktifkan scroll */
+            }
+            .popup-our-story-wrapper .back-btn {
+                margin-top: 20px; /* Jarak antara teks dan tombol */
+                flex-shrink: 0;   /* Mencegah tombol gepeng */
+                align-self: flex-start; /* Posisi tombol di kiri */
+            }
+        
+            .popup-our-story-wrapper .story-title {
+                font-size: 20px;
+                margin-bottom: 5px;
+            }
+            
+            .popup-our-story-wrapper .story-subtitle {
+                font-size: 16px;
+                margin-bottom: 8px;
+            }
+            
+            .popup-our-story-wrapper .story-text p {
+                font-size: 13px;
+                line-height: 1.2;
+                margin-bottom: 12px;
+            }
+            
+            .popup-our-story-wrapper .back-btn {
+                font-size: 13px;
+                padding: 6px 15px;
+                margin-top: 0px;
+            }
+        }
+    
+        @media (max-width: 480px) {
+            .popup-our-story-wrapper .popup-container {
+                width: 95%;
+                max-height: 85%;
+            }
+            .popup-our-story-wrapper .popup-content {
+                grid-template-rows: 0.15fr 1fr;
+            }
+            
+            .popup-our-story-wrapper .story-text p {
+                font-size: 13px;
+                margin-bottom: 12px;
+            }
+            .popup-our-story-wrapper .left-image {
+                max-height: 250px !important;
+                grid-row: 1;
+                grid-column: 1;
+            }
+            
+            .popup-our-story-wrapper .right-images {
+                grid-row: 1;
+                grid-column: 2;
+                flex-direction: column;
+                max-height: 250px !important;
+            }
+            .popup-our-story-wrapper .back-btn {
+                margin-top: 20px; /* Jarak antara teks dan tombol */
+                flex-shrink: 0;   /* Mencegah tombol gepeng */
+                align-self: flex-start; /* Posisi tombol di kiri */
+            }
+        }
+        </style>
+    
+        <script>
+        function openOurStoryPopup() {
+            document.getElementById('ourStoryPopup').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+    
+        function closePopup() {
+            const popup = document.getElementById('ourStoryPopup');
+            const overlay = popup.querySelector('.popup-overlay');
+            const container = popup.querySelector('.popup-container');
+            
+            overlay.style.animation = 'fadeOut 0.3s ease-out';
+            container.style.animation = 'slideDown 0.3s ease-out';
+            
+            setTimeout(() => {
+                popup.style.display = 'none';
+                document.body.style.overflow = 'auto';
+                overlay.style.animation = '';
+                container.style.animation = '';
+            }, 300);
+        }
+    
+        document.addEventListener('DOMContentLoaded', function() {
+            const overlay = document.getElementById('popupOverlay');
+            if (overlay) {
+                overlay.addEventListener('click', function(e) {
+                    if (e.target === this) closePopup();
+                });
+            }
         });
-
-        // Add CSS animation
-        const style = document.createElement('style');
-        style.textContent = `
-            @keyframes fadeInUp {
-                from {
-                    opacity: 0;
-                    transform: translateY(30px);
-                }
-                to {
-                    opacity: 1;
-                    transform: translateY(0);
+    
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const popup = document.getElementById('ourStoryPopup');
+                if (popup && popup.style.display === 'block') {
+                    closePopup();
                 }
             }
-        `;
-        document.head.appendChild(style);
-    </script>
+        });
+        </script>

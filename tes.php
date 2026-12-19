@@ -74,8 +74,8 @@
         <img src="img\TPS25\astor25-1.png" class="w-full h-full object-cover">
         
         <div class="absolute bottom-0 left-0 w-full p-8 text-center text-white overlay-gradient">
-            <p class="font-bold text-lg mb-2 bg-black/40 rounded-2xl w-fit mx-auto px-4">2 Korintus 4:1</p>
-            <p class="text-md md:text-2xl max-w-xl mx-auto bg-black/40 rounded-2xl opacity-100">
+            <p class="font-bold text-sm sm:text-lg md:text-2xl mb-2 bg-black/40 rounded-2xl w-fit mx-auto px-4">2 Korintus 4:1</p>
+            <p class="text-xs md:text-2xl max-w-xl mx-auto bg-black/40 rounded-2xl opacity-100">
                 Oleh kemurahan Allah kami telah menerima pelayanan ini. Karena itu kami tidak tawar hati.
             </p>
         </div>
@@ -128,30 +128,31 @@
             // 1. Data Slider
             const slidesData = [
                 {
+                    id: 5,
+                    img: "img/TPS25/values/Group 301.webp", 
+                    desc: "Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus."
+                },
+                {
                     id: 1,
-                    img: "img/TPS25/values/value-1.png", 
+                    img: "img/TPS25/values/Group 305.webp", 
                     desc: "Kristus yang telah mati bagi dosa kita, dan bangkit menjadi pembela kita, menjadi dasar hidup dari apa yang kita kejar, cintai, dan anggap paling penting."
                 },
                 {
                     id: 2,
-                    img: "img/TPS25/values/value-2.png", 
-                    desc: "Berproses menjadi murid, yaitu menjadi pengikut yang memiliki hubungan dan belajar dari Yesus, Guru kita, agar kita berproses menghidupi manusia baru yang mencerminkan terang Kristus."
+                    img: "img/TPS25/values/Group 303.webp", 
+                    desc: "Belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpauan yang Tuhan beri pada kita."
                 },
                 {
                     id: 3,
-                    img: "img/TPS25/values/value-3.png", 
+                    img: "img/TPS25/values/Group 304.webp", 
                     desc: "Hal terutama yang menyatukan kita adalah bahwa kita sama-sama orang yang ditebus dan diperdamaikan kembali dengan Allah. Setiap interaksi dan relasi adalah anugerah supaya kita bisa saling membangun, menajamkan, dan menyadari bagian apa dalam diri yang bisa dibangun dalam hidup."
                 },
                 {
                     id: 4,
-                    img: "img/TPS25/values/value-4.png", 
+                    img: "img/TPS25/values/Group 302.webp", 
                     desc: "Mulai dari menyadari dan menerima diri apa adanya karena kita sudah diterima dan dikasihi oleh Tuhan. Setelah itu bertumbuh dalam keinginan, cara berpikir, dan perilaku yang bukan lagi menjadi produk masa lalu, tapi terbangun dengan memberikan kekecewaan, kemarahan, dan luka kepada Tuhan supaya diproses dan terus-terusan dibentuk di dalam Tuhan."
-                },
-                {
-                    id: 5,
-                    img: "img/TPS25/values/value-5.png", 
-                    desc: "belajar menghidupi kabar baik yang telah dinyatakan-Nya dalam Yesus dengan menjadi kabar baik buat orang di sekitar kita, terutama mereka yang membutuhkan peran, karya, kontribusi, support, lewat semua kelimpauan yang Tuhan beri pada kita."
                 }
+                
             ];
 
             let currentIndex = 1;
@@ -261,7 +262,7 @@
             });
 
             function startAutoPlay() {
-                autoPlayInterval = setInterval(nextSlide, 3500); // 3.5 detik
+                autoPlayInterval = setInterval(nextSlide, 10000); // 3.5 detik
             }
 
             function resetAutoPlay() {
@@ -275,7 +276,7 @@
 
       
 <!-- kegiatan -->
-    <section class="bg-white py-16 relative overflow-hidden">
+    <section id="kegiatan" class="bg-white py-16 relative overflow-hidden">
         <div class="text-center  px-4 relative z-10">
             <h2 class="text-3xl md:text-5xl font-extrabold text-[#FF8B00] mb-3">Kegiatan Pembinaan</h2>
             <p class="text-[#FF8B00] font-medium max-w-2xl mx-auto text-lg">
@@ -283,13 +284,13 @@
             </p>
         </div>
 
-        <div class="max-w-7xl mx-auto px-4 flex items-center justify-center gap-2 md:gap-8 relative  pb-6 z-10">
+        <div class="max-w-7xl max-h-[500px] mx-auto px-4 flex items-center justify-center gap-2 md:gap-8 relative  pb-6 z-10">
             
             <button id="btnKegiatanPrev" class="z-30 w-10 h-10 md:w-12 md:h-12 flex-shrink-0 rounded-full bg-white shadow-lg flex items-center justify-center text-[#FF8B00] border border-gray-100 hover:bg-orange-50 transition transform hover:-translate-y-1">
                 <i class="fas fa-chevron-left"></i>
             </button>
 
-            <div id="kegiatanTrack" class="flex items-center justify-center w-full relative h-[400px] md:h-[450px] overflow-visible">
+            <div id="kegiatanTrack" class="flex items-center justify-center w-full relative h-[450px] md:h-[500px] overflow-visible">
                 </div>
 
             <button id="btnKegiatanNext" class="z-30 w-10 h-10 md:w-12 md:h-12 flex-shrink-0 rounded-full bg-white shadow-lg flex items-center justify-center text-[#FF8B00] border border-gray-100 hover:bg-orange-50 transition transform hover:-translate-y-1">
@@ -297,7 +298,7 @@
             </button>
         </div>
 
-        <div class="text-center mt-2 px-6 relative z-10">
+        <div class="text-center mt-6 px-6 relative z-10">
             <div id="kegiatanDots" class="flex justify-center gap-2">
                 </div>
         </div>
@@ -318,32 +319,32 @@
                     },
                     {
                         id: 3,
-                        img: "img/TPS25/LEG.png", 
+                        img: "img/TPS25/LEG.webp", 
                         title: "Life Enrichment Grace",
                         desc: "Kami menyelenggarakan program buat jadi keluarga pertama maba untuk nemenin maba yang sedang masuk fase baru dalam kuliah, untuk mulai memikirkan hidup yang berhasil dan bermakna bersama-sama kelompok yang difasilitasi / dilayani oleh Asisten Tutor (Astor)."
                     },
                     {
                         id: 4,
-                        img: "img/TPS25/icamp.png", 
+                        img: "img/TPS25/icamp.webp", 
                         title: "Impartation Camp (I-Camp)",
                         desc: "Sejauh ini, ini camp paling jauh! buat nemuin diri kita sebenarnya di dalam Tuhan! kata Grace, Felita, dan Ferdy, kakak Astor yang mengikuti camp ini tahun 2025. Camp ini adalah pembinaan final bagi Calon Astor sebelum bertemu Mahasiswa Baru, dimana visi Tim Petra Sinergi di-impartasikan secara menyeluruh</span> ke rekan-rekan Castor. Castor akan dibina dengan intensif untuk lebih mengenal pelayanan LEG."
                     },
                     {
                         id: 5,
-                        img: "img/TPS25/ktb.png", 
+                        img: "img/TPS25/ktb.webp", 
                         title: "Kelompok Tumbuh Bersama (KTB)",
                         desc: "Kelompok kecil eksklusif (tertutup) dimentori oleh Alumni PCU yang pernah melayani sebagai Astor dan sudah menjalani dunia kerja, untuk bersama-sama belajar cara membangun hidup di dalam Tuhan."
                     },
                     {
                         id: 6,
-                        img: "img/TPS25/briefing.png", 
+                        img: "img/TPS25/briefing.webp", 
                         title: "Briefing Life Enrichment Grace (LEG)",
                         desc: "Pembinaan untuk memberikan penjelasan materi, pedoman, dan instruksi untuk membantu persiapan Astor dalam program Life Enrichment Grace."
                     },
                     {
                         id: 7,
-                        img: "img/TPS25/PERAN.jpg", 
-                        title: "Divisi (Persiapan) PERAN WGG",
+                        img: "img/TPS25/PERAN.webp", 
+                        title: "Divisi Persiapan (PERAN) WGG",
                         desc: "Diselenggarakan di pembinaan / persiapan Divisi (Persiapan) PERAN WGG, sebagai wadah bagi Astor untuk melatih skill yang diperlukan  dalam pelayanan LEG, seperti skill penyampaian materi, dinamika kelompok, dan digging-planting."
                     }
                 ];
@@ -362,17 +363,17 @@
                         const cardEl = document.createElement('div');
                         
                         // Base class untuk ukuran Card. Menggunakan top-1/2 -translate-y-1/2 agar presisi di tengah
-                        const baseClasses = "absolute bottom-0 transition-all duration-700 ease-in-out w-[280px] sm:w-[320px] md:w-[420px] h-[350px] md:h-[400px] origin-center bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col";
+                        const baseClasses = "absolute bottom-0 transition-all duration-700 ease-in-out w-[280px] sm:w-[320px] md:w-[420px] h-[350px] md:h-[450px] origin-center bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col";
                         cardEl.className = baseClasses;
                         
                         // Struktur Dalam Card (Gambar di atas, Teks di bawah)
                         cardEl.innerHTML = `
-                            <div class="h-[45%] md:h-[50%] w-full bg-gray-200 relative">
+                            <div class="h-[45%] md:h-[45%] w-full bg-gray-200 relative">
                                 <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover">
                             </div>
                             <div class="flex-1 p-5 md:p-6 flex flex-col">
                                 <h3 class="font-bold text-gray-800 text-sm md:text-base mb-2">${item.title}</h3>
-                                <p class="text-xs md:text-sm text-gray-500 leading-relaxed line-clamp-4">${item.desc}</p>
+                                <p class="text-xs md:text-sm text-gray-500 leading-relaxed">${item.desc}</p>
                             </div>
                         `;
                         
@@ -428,7 +429,7 @@
                         }
 
                         // Update Class
-                        const baseClasses = "absolute bottom-0 transition-all duration-700 ease-in-out w-[280px] sm:w-[320px] md:w-[420px] h-[350px] md:h-[400px] origin-center bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col border border-gray-100/50";
+                        const baseClasses = "absolute bottom-0 transition-all duration-700 ease-in-out w-[280px] sm:w-[320px] md:w-[420px] h-[420px] md:h-[450px] origin-center bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col border border-gray-100/50";
                         kegiatanElements[index].className = `${baseClasses} ${positionClass} ${zIndex} ${opacityScale}`;
 
                         // Update Dots
@@ -459,7 +460,7 @@
 
                 function startKegiatanAutoPlay() {
                     // Ganti 4000 menjadi durasi yang kamu inginkan (4000 = 4 detik)
-                    kegiatanAutoPlay = setInterval(nextKegiatan, 4000);
+                    kegiatanAutoPlay = setInterval(nextKegiatan, 10000);
                 }
 
                 function resetKegiatanAutoPlay() {
@@ -473,7 +474,7 @@
     </section>
     <!-- kalender -->
     <?php if (!isset($_SESSION['username'])): ?>
-    <section class="bg-white py-4 px-4 max-w-7xl mx-auto text-center">
+    <section id="kalender" class="bg-white py-4 px-4 max-w-7xl mx-auto text-center">
         <h2 class="text-orange-500 text-2xl md:text-6xl font-bold pb-10">
             Kalender Pembinaan Castor
         </h2>
@@ -514,7 +515,7 @@
             </div>
 
         <div class="mt-12">
-            <a href="#" class="bg-orange-500 hover:bg-orange-600 text-white text-xs sm:text-base font-semibold py-2 px-5 sm:px-8 sm:py-3 rounded-lg shadow-md transition-colors inline-block">
+            <a href="https://calendar.google.com/calendar/u/4?cid=YjA0MjEzYTdmMWI2NmE0NGY3NGNiMTM2MDE3M2Y4NzdlNGI3MWNlYzVmZTE5NWUzYTQwNjI3N2NmY2Q1YmFjYUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" class="bg-orange-500 hover:bg-orange-600 text-white text-xs sm:text-base font-semibold py-2 px-5 sm:px-8 sm:py-3 rounded-lg shadow-md transition-colors inline-block">
             Get your calendar here!
             </a>
         </div>
@@ -952,60 +953,6 @@
                 }
             }
         </style>
-        
-        <!-- SOP ASTOR -->
-        <!-- <div class="text-center mb-12">
-            <h2 class="sop-title">SOP ASTOR</h2>
-        </div> -->
-        
-        <!-- <div class="sop-container">
-            <div class="sop-item" onclick="openModal('modal-persiapan')">
-                <h3>A. Persiapan</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-pembukaan')">
-                <h3>B. Pembukaan</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-penyampaian')">
-                <h3>C. Penyampaian</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-penutupan')">
-                <h3>D. Penutupan</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-personal')">
-                <h3>E. Personal dan Relational</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-        </div> -->
-        
-        <!-- KODE ETIK -->
-        <!-- <div class="text-center mt-16 mb-12">
-            <h2 class="sop-title">Kode Etik ASTOR</h2>
-        </div> -->
-        
-        <!-- <div class="sop-container">
-            <div class="sop-item" onclick="openModal('modal-pelaksanaan')">
-                <h3>A. Pelaksanaan LIFE ENRICHMENT GRACE</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-kewajiban')">
-                <h3>B. Kewajiban ASTOR</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-prosedur')">
-                <h3>C. Prosedur Teknis Pelaksanaan</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-        </div> -->
 
         <!-- FAQ -->
         <div class="text-center mt-16 mb-12" id="faq">
@@ -1014,12 +961,12 @@
 
         <div class="sop-container">
             <div class="sop-item" onclick="openModal('modal-faq-a')">
-                <h3>A. Apa maksudnya menjadi calon ASTOR</h3>
+                <h3>A. Apa maksudnya menjadi calon Astor</h3>
                 <span class="sop-arrow">›</span>
             </div>
             
             <div class="sop-item" onclick="openModal('modal-faq-b')">
-                <h3>B. Apa menjadi calon ASTOR pasti bakal menjadi ASTOR?</h3>
+                <h3>B. Apa menjadi calon Astor pasti bakal menjadi Astor?</h3>
                 <span class="sop-arrow">›</span>
             </div>
             
@@ -1033,193 +980,17 @@
                 <span class="sop-arrow">›</span>
             </div>
             
-            <!-- <div class="sop-item" onclick="openModal('modal-faq-e')">
-                <h3>E. Kalau saya mau ikut WGG tapi di divisi lain apa boleh?</h3>
-                <span class="sop-arrow">›</span>
-            </div>
-            
-            <div class="sop-item" onclick="openModal('modal-faq-f')">
-                <h3>F. Kalau saya sudah ada KTB Life apa tetap perlu ikut KTB untuk ASTOR?</h3>
-                <span class="sop-arrow">›</span>
-            </div> -->
+        
         </div>
 
-        <!-- SOP -->
         
-        <!-- A. Persiapan -->
-        <!-- <div id="modal-persiapan" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">A.</div>
-                    <div class="section-title">Persiapan</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Mempersiapkan diri. Baik fisik, mental, dan memahami materi yang akan disampaikan</li>
-                        <li>Membuat kerangka materi berdasarkan modul</li>
-                        <li>Membuat script yang terorganisir boleh berupa poin / main map / dll. Lebih ringkas lebih baik, agar jadi pengingat saat <span class="italic-text">nge-blank</span></li>
-                        <li>Mencari pengalaman / contoh / ilustrasi yang tepat dan relevan dengan mahasiswa baru</li>
-                        <li>Membuat <span class="italic-text">bridging</span> antar topik materi agar berkesinambungan</li>
-                        <li>Mengerti esensi dan tujuan dari setiap diskusi dan aktivitas</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- B. Pembukaan -->
-        <!-- <div id="modal-pembukaan" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">B.</div>
-                    <div class="section-title">Pembukaan</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Memperhatikan suasana kelompok dan kondisi mahasiswa baru</li>
-                        <li>Mencari tempat yang nyaman dan mengatur agar dapat melakukan eye-contact dengan semua anggota kelompok</li>
-                        <li>Memperhatikan manajemen waktu pada saat penyampaian materi sehingga tidak tergesa-gesa ketika menyampaikan dan justru melewatkan kesempatan untuk mahasiswa baru menghayati materi yang disampaikan</li>
-                        <li>Membuka pertemuan kelompok dengan pancingan pembicaraan dengan pertanyaan yang berhubungan dengan topik materi</li>
-                        <li>Membuat <span class="italic-text">bridging</span> antar topik materi agar berkesinambungan</li>
-                        <li>Mengerti esensi dan tujuan dari setiap diskusi dan aktivitas</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- C. Penyampaian -->
-        <!-- <div id="modal-penyampaian" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">C.</div>
-                    <div class="section-title">Penyampaian</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Menyesuaikan kedalaman materi sesuai dengan kondisi kelompok</li>
-                        <li>Berbicara dengan intonasi yang sesuai penggunaan, artikulasi yang jelas, serta menggunakan bahasa yang mudah dipahami</li>
-                        <li>Jika terjadi distraksi / kejadian tak terduga, tetap tenang dan tidak panik, lihat kerangka materi yang sudah dipersiapkan lalu fokus pada penekanan poin-poin utama / penting</li>
-                        <li>Komunikasikan materi dengan tidak kaku dan menggunakan candaan yang relevan</li>
-                        <li>Banyak lakukan interaksi dan diskusi, dan batasi dialog 1 arah</li>
-                        <li>Pahami dan tanggapi pendapat mahasiswa baru dengan rasa ingin tahu tinggi. Usahakan untuk menyambungkan pendapat peserta satu dan yang lainnya agar terasa kebersamaan</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- D. Penutupan -->
-        <!-- <div id="modal-penutupan" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">D.</div>
-                    <div class="section-title">Penutupan</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Mengenal setiap mahasiswa baru secara personal di dalam dan di luar pertemuan</li>
-                        <li>Memberikan kesimpulan pada akhir pertemuan serta memberi rangkuman poin-poin utama</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- E. Personal dan Relational -->
-        <!-- <div id="modal-personal" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">E.</div>
-                    <div class="section-title">Personal dan Relational</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Mengenal setiap mahasiswa baru secara personal di dalam dan di luar pertemuan</li>
-                        <li>Perlu diingat Astor bukan pengajar mahasiswa baru, melainkan merupakan teman berproses dan bertumbuh bersama</li>
-                        <li>Pentingnya ekspresi wajah, gestur, body language, dan eye contact pada saat berkomunikasi sehingga dapat membangun respect melalui kepedulian dan relasi</li>
-                    </ol>
-                    
-                    <div class="tips-section">
-                        <div class="tips-title">Berikut beberapa tips untuk mengurangi gugup:</div>
-                        <ol class="tips-list">
-                            <li>Latih nafas dengan baik. Coba untuk tarik napas dalam dalam dan buang napas secara perlahan. Ulangi 2-3 kali sampai merasa lebih tenang</li>
-                            <li>Bergeraklah. Coba untuk menyalurkan ketakutan/ gugup lewat gerakan seperti menggunakan tangan saat berbicara</li>
-                            <li>Tersenyum! Sadar atau tidak, tersenyum dapat memberi aura positif saat orang lain melihatnya dan dapat membantu menaikkan kepercayaan diri kamu</li>
-                            <li>Dapatkan perhatian mahasiswa baru. Tunggulah sampai suasana tenang sebelum memulai pertemuan Life Enrichment Grace</li>
-                        </ol>
-                    </div>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- KODE ETIK -->
-        
-        <!-- A. Pelaksanaan LIFE ENRICHMENT GRACE -->
-        <!-- <div id="modal-pelaksanaan" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">A.</div>
-                    <div class="section-title">Pelaksanaan LIFE ENRICHMENT GRACE</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Life Enrichment Grace merupakan responsi dari mata kuliah Agama dan Hidup Bermakna (4 sks) sehingga bersifat akademis dari segala aspek kegiatan. Pertemuan berupa kelompok kecil yang terdiri dari Astor/Pendamping dan Mahasiswa Baru.</li>
-                        <li>Life Enrichment Grace bertujuan untuk mengajak mahasiswa baru mulai memikirkan hidup yang berhasil dan bermakna yang terbagi menjadi 4 fase (11 pertemuan).</li>
-                        <li>Kelompok LEG adalah eksklusif milik Maba dan Astor untuk berdiskusi topik yang relate dengan LEG, tidak untuk mempromosikan PO, acara seminar/ kegiatan/ kepanitiaan di luar LEG</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- B. Kewajiban ASTOR -->
-        <!-- <div id="modal-kewajiban" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">B.</div>
-                    <div class="section-title">Kewajiban ASTOR</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Memahami peta konsep materi Life Enrichment Grace, spirit dan tujuan tiap pertemuan, serta dapat menghubungkan setiap prosedur/aktivitas dengan tujuan pertemuan tersebut.</li>
-                        <li>Mengusahakan agar penyelenggaran Life Enrichment Grace dapat berjalan dengan baik sesuai dengan sifat akademis dalam hal ini antara lain program, tujuan dan jadwal pelaksanaan kegiatan.</li>
-                        <li>Mencegah timbulnya penyimpangan dan atau pelanggaran terhadap kode etik ASTOR, peserta maupun pihak lain yang bertujuan mengganggu kelancaran jalannya Life Enrichment Grace.
-                            <div class="contoh-section">
-                                <div class="contoh-title">Contoh:</div>
-                                <ul class="contoh-list">
-                                    <li>i. Mengajak pihak lain diluar kelompok yang tidak berkaitan dengan kepentingan kelompok</li>
-                                    <li>ii. Memiliki relasi khusus dengan MABA yang bertujuan selain bertumbuh bersama dalam program LEG (Contoh: Pacaran, dsb)</li>
-                                    <li>iii. Menyalahgunakan tanggung jawab yang diberikan untuk memenuhi agenda pribadi (Contoh: melakukan tindakan ancaman ke MABA)</li>
-                                </ul>
-                            </div>
-                        </li>
-                        <li>Menjalankan tugas dan pelaksanaan Life Enrichment Grace hanya di dalam lingkup UK Petra yang telah diprogramkan dan disetujui.</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- <div id="modal-prosedur" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">C.</div>
-                    <div class="section-title">Prosedur Teknis Pelaksanaan</div>
-                </div>
-                <div class="modal-body">
-                    <ol class="sop-list">
-                        <li>Hadir pada waktu yang telah ditentukan (Jumat, 10.30-12.30)</li>
-                        <li>Menggunakan pakaian bebas dan rapi sesuai standar universitas</li>
-                        <li>Dilarang membawa dan menggunakan barang-barang atau mengundang orang lain di luar kebutuhan kegiatan Life Enrichment Grace</li>
-                        <li>Menjaga dan memelihara inventaris UK Petra dan merapikan kembali ruangan kelas yang digunakan serta menjaga kebersihan.</li>
-                    </ol>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- FAQ POP UP -->
 
         <!-- FAQ A -->
         <div id="modal-faq-a" class="modal-overlay">
             <div class="modal-content">
                 <div class="modal-header">
                     <div class="big-letter">A.</div>
-                    <div class="section-title">Apa maksudnya menjadi calon ASTOR</div>
+                    <div class="section-title">Apa maksudnya menjadi calon Astor</div>
                 </div>
                 <div class="modal-body">
                     <div class="faq-answer">
@@ -1234,7 +1005,7 @@
             <div class="modal-content">
                 <div class="modal-header">
                     <div class="big-letter">B.</div>
-                    <div class="section-title">Apa menjadi calon ASTOR pasti bakal menjadi ASTOR?</div>
+                    <div class="section-title">Apa menjadi calon Astor pasti bakal menjadi Astor?</div>
                 </div>
                 <div class="modal-body">
                     <div class="faq-answer">
@@ -1273,36 +1044,46 @@
                 </div>
             </div>
         </div>
-
-        <!-- FAQ E -->
-        <!-- <div id="modal-faq-e" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">E.</div>
-                    <div class="section-title">Kalau saya mau ikut WGG tapi di divisi lain apa boleh?</div>
-                </div>
-                <div class="modal-body">
-                    <div class="faq-answer">
-                        <p>Astor dan WGG ada sebuah kesatuan rangkaian pelayanan. Jadi, Astor dianjurkan menjadi bagian Divisi Persiapan (PERAN) WGG. Jika bisa mengikuti WGG maka Calon Astor akan diarahkan untuk mendaftar di Divisi PERAN.</p>
-                    </div>
-                </div>
-            </div>
-        </div> -->
-
-        <!-- FAQ F -->
-        <!-- <div id="modal-faq-f" class="modal-overlay">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <div class="big-letter">F.</div>
-                    <div class="section-title">Kalau saya sudah ada KTB Life apa tetap perlu ikut KTB untuk ASTOR?</div>
-                </div>
-                <div class="modal-body">
-                    <div class="faq-answer">
-                        <p>Yes, KTB Life dan KTB untuk Astor memiliki jadwal, mentor, dan pembahasan yang berbeda.</p>
-                    </div>
-                </div>
-            </div>
-        </div> -->
+        <script>
+            window.openModal = function(modalId) {
+                var modal = document.getElementById(modalId);
+                if (modal) {
+                    modal.classList.add('show');
+                    document.body.style.overflow = 'hidden';
+                }
+            };
+        
+            window.closeModal = function(modalId) {
+                var modal = document.getElementById(modalId);
+                if (modal) {
+                    modal.classList.remove('show');
+                    document.body.style.overflow = 'auto';
+                }
+            };
+             document.addEventListener('DOMContentLoaded', function() {
+                // tutup dengan ESC
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape') {
+                        var openModals = document.querySelectorAll('.modal-overlay.show');
+                        for (var i = 0; i < openModals.length; i++) {
+                            openModals[i].classList.remove('show');
+                        }
+                        document.body.style.overflow = 'auto';
+                    }
+                });
+                
+                // click diluar modal
+                var overlays = document.querySelectorAll('.modal-overlay');
+                for (var i = 0; i < overlays.length; i++) {
+                    overlays[i].addEventListener('click', function(e) {
+                        if (e.target === this) {
+                            this.classList.remove('show');
+                            document.body.style.overflow = 'auto';
+                        }
+                    });
+                }
+            });
+        </script>
 
     </section>
     <footer class="footer py-5">
@@ -1576,12 +1357,13 @@
 
                 <div class="footer-section ourteam">
                     <h3>Our team</h3>
-                    <a href="ourteam.php">Community Maintain</a>
-                    <a href="ourteam.php">Event</a>
-                    <a href="ourteam.php">Production House</a>
-                    <a href="ourteam.php">Secretariat</a>
-                    <a href="ourteam.php">Branding</a>
-                    <a href="ourteam.php">Office</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Community Maintain</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Event</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Production House</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Secretariat</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Branding</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Office</a>
+                    <a href="#" onclick="openOurStoryPopup(); return false;">Evaluator</a>
                 </div>
                 
                 <!-- Section 4: Social Media -->
@@ -1603,10 +1385,13 @@
             
             <div class="footer-bottom">
                 <p class="footer-copyright">
-                    © 2025 <span class="brand">Tim Petra Sinergi</span>
+                    © 2026 <span class="brand">Tim Petra Sinergi</span>
                 </p>
             </div>
         </div>
     </footer>
+
+
+    
 </body>
 </html>
