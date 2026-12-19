@@ -315,74 +315,85 @@
 
 
     
+    
     <!-- OPREC DESKTOP -->
-    <section id="oprec-astor-desktop" class="hidden md:block w-full bg-white overflow-hidden">
+    <section id="oprec-astor-desktop" class="hidden md:block relative w-full overflow-hidden">
 
-        <div class="max-w-6xl mx-auto px-6 py-10">
+        <!-- Background atas dan bawah -->
+        <div class="relative w-full">
 
-            <!-- Bagian atas -->
-            <div class="w-full mb-6">
-                <img
-                    src="assets/img/Desktop Atas.png"
-                    alt="OPREC Desktop Atas"
-                    class="w-full h-auto object-contain"
-                >
-            </div>
+            <!-- Background atas -->
+            <img
+                src="assets/img/Desktop Atas.png"
+                alt="OPREC Background Atas"
+                class="block w-full h-auto"
+            >
 
-            <!-- Tiga bagian utama -->
-            <div class="grid grid-cols-3 gap-5 items-start">
+            <!-- Background bawah -->
+            <img
+                src="assets/img/Dekstop Bawah.png"
+                alt="OPREC Background Bawah"
+                class="block w-full h-auto -mt-px"
+            >
 
-                <!-- Bagian kiri -->
-                <div class="w-full">
-                    <img
-                        src="assets/img/Desktop Kiri.png"
-                        alt="OPREC Desktop Kiri"
-                        class="w-full h-auto object-contain"
-                    >
+        </div>
+
+        <!-- Overlay card dan tombol -->
+        <div class="absolute inset-0 w-full h-full pointer-events-none">
+
+            <!-- Tiga card -->
+            <div class="absolute top-[34%] left-0 w-full px-[7%]">
+
+                <div class="grid grid-cols-3 items-center gap-[2%]">
+
+                    <!-- Card kiri -->
+                    <div class="w-full">
+                        <img
+                            src="assets/img/Desktop Kiri.png"
+                            alt="Apa Itu Astor"
+                            class="block w-full h-auto object-contain drop-shadow-xl"
+                        >
+                    </div>
+
+                    <!-- Card tengah -->
+                    <div class="w-full">
+                        <img
+                            src="assets/img/Desktop Tengah.png"
+                            alt="Informasi Astor"
+                            class="block w-full h-auto object-contain drop-shadow-xl"
+                        >
+                    </div>
+
+                    <!-- Card kanan -->
+                    <div class="w-full">
+                        <img
+                            src="assets/img/Desktop kanan.png"
+                            alt="Syarat Dasar"
+                            class="block w-full h-auto object-contain drop-shadow-xl"
+                        >
+                    </div>
+
                 </div>
 
-                <!-- Bagian tengah -->
-                <div class="w-full">
-                    <img
-                        src="assets/img/Desktop Tengah.png"
-                        alt="OPREC Desktop Tengah"
-                        class="w-full h-auto object-contain"
-                    >
-                </div>
-
-                <!-- Bagian kanan -->
-                <div class="w-full">
-                    <img
-                        src="assets/img/Desktop kanan.png"
-                        alt="OPREC Desktop Kanan"
-                        class="w-full h-auto object-contain"
-                    >
-                </div>
-
-            </div>
-
-            <!-- Bagian bawah -->
-            <div class="w-full mt-6">
-                <img
-                    src="assets/img/Dekstop Bawah.png"
-                    alt="OPREC Desktop Bawah"
-                    class="w-full h-auto object-contain"
-                >
             </div>
 
             <!-- Tombol Join Us -->
-            <div class="flex justify-center mt-8">
+            <a
+                href="#"
+                class="pointer-events-auto absolute bottom-[7%] left-1/2 -translate-x-1/2 w-[18%] max-w-[260px] transition-transform duration-200 hover:scale-105 active:scale-95"
+            >
                 <img
-                    src="assets/img/Button Join us Desktop.png"
+                    src="assets/img/Button _Join us_ Desktop.png"
                     alt="Join Us"
-                    class="w-56 h-auto object-contain"
+                    class="block w-full h-auto object-contain drop-shadow-lg"
                 >
-            </div>
+            </a>
 
         </div>
 
     </section>
     <!-- END OPREC DESKTOP -->
+
 
 
     <!-- image astor  -->
