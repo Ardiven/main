@@ -2,8 +2,7 @@
 include "connect.php";
 // session_start();
 
-$_SESSION['username'] = 'c14230245';
-$_SESSION['jenis'] = "astor";
+
 if (isset($_SESSION['username'])) {
     $nama = mysqli_fetch_array(mysqli_query($con, "SELECT * FROM astor WHERE nrp='" . $_SESSION['username'] . "'"));
     $_SESSION['nama'] = $nama['nama'];
