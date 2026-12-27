@@ -8,7 +8,7 @@ ini_set('display_errors', 1);
 if (!isset($_SESSION)) {
     session_start();
 }
-$_SESSION['username'] != 'c14230245';
+$_SESSION['username'] = 'c14230245';
 
 // if ($_SESSION['username'] != 'c14230245'){
 //     echo "<script>alert('Session tidak valid. Silakan login kembali.'); window.location.href = 'login.php';</script>";
