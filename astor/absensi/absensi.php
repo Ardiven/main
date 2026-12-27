@@ -617,44 +617,121 @@ function getSesi($con)
         `;
 
         // File upload functionality
+        // File upload functionality
+        // Revisi untuk mengurangi ERR_UPLOAD_FILE_CHANGED
+
         const uploadBoxes = document.querySelectorAll('.upload-box');
+        const fileStatus = new Map();
+
+        const MAX_FILE_SIZE = 5 * 1024 * 1024;
 
         uploadBoxes.forEach((box) => {
             const addFileBtn = box.querySelector('.add-file-btn');
             const fileInput = box.querySelector('.file-input');
             const fileDisplay = box.querySelector('.file-display');
 
-            addFileBtn.addEventListener('click', function(e) {
+            let currentVersion = 0;
+
+            // Buka file picker
+            addFileBtn.addEventListener('click', function (e) {
                 e.preventDefault();
                 fileInput.click();
             });
 
-            fileInput.addEventListener('change', function(e) {
-                const files = Array.from(e.target.files);
+            // Ketika file dipilih
+            fileInput.addEventListener('change', async function () {
+                const version = ++currentVersion;
+                const files = Array.from(this.files);
 
-                if (files.length > 0) {
-                    // Check file size (2MB limit)
-                    const invalidFiles = files.filter(file => file.size > 5 * 1024 * 1024);
-                    if (invalidFiles.length > 0) {
-                        Swal.fire({
-                            icon: 'error',
-                            title: 'Oops...',
-                            text: 'Beberapa file melebihi batas 2MB. Silakan pilih file yang lebih kecil.'
-                        });
-                        e.target.value = '';
-                        fileDisplay.classList.add('hidden');
+                fileStatus.set(fileInput.id, 'loading');
+
+                if (files.length === 0) {
+                    fileStatus.delete(fileInput.id);
+                    fileDisplay.classList.add('hidden');
+                    return;
+                }
+
+                // Validasi ukuran file
+                const invalidFiles = files.filter(
+                    file => file.size > MAX_FILE_SIZE
+                );
+
+                if (invalidFiles.length > 0) {
+                    this.value = '';
+                    fileStatus.delete(fileInput.id);
+                    fileDisplay.classList.add('hidden');
+
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Oops...',
+                        text: 'Ukuran file maksimal 5MB.'
+                    });
+
+                    return;
+                }
+
+                try {
+                    fileDisplay.textContent = 'Menyiapkan file...';
+                    fileDisplay.classList.remove('hidden');
+
+                    // Salin seluruh file ke memori browser
+                    const cachedFiles = await Promise.all(
+                        files.map(async (file) => {
+                            const buffer = await file.arrayBuffer();
+
+                            return new File(
+                                [buffer],
+                                file.name,
+                                {
+                                    type: file.type,
+                                    lastModified: file.lastModified
+                                }
+                            );
+                        })
+                    );
+
+                    // Abaikan jika pengguna memilih file baru
+                    // ketika proses pembacaan sebelumnya berjalan
+                    if (version !== currentVersion) {
                         return;
                     }
 
-                    // Display selected files
-                    if (files.length === 1) {
-                        fileDisplay.textContent = `Selected: ${files[0].name}`;
+                    // Masukkan salinan file ke input
+                    const transfer = new DataTransfer();
+
+                    cachedFiles.forEach(file => {
+                        transfer.items.add(file);
+                    });
+
+                    fileInput.files = transfer.files;
+
+                    fileStatus.set(fileInput.id, 'ready');
+
+                    // Tampilkan nama file
+                    if (cachedFiles.length === 1) {
+                        fileDisplay.textContent =
+                            `Selected: ${cachedFiles[0].name}`;
                     } else {
-                        fileDisplay.textContent = `Selected: ${files.length} files`;
+                        fileDisplay.textContent =
+                            `Selected: ${cachedFiles.length} files`;
                     }
-                    fileDisplay.classList.remove('hidden');
-                } else {
+
+                } catch (error) {
+                    if (version !== currentVersion) {
+                        return;
+                    }
+
+                    console.error('File preparation error:', error);
+
+                    fileInput.value = '';
+                    fileStatus.delete(fileInput.id);
                     fileDisplay.classList.add('hidden');
+
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'File gagal dibaca',
+                        text: 'Silakan pilih ulang file presensi.'
+                    });
                 }
             });
         });
@@ -781,6 +858,23 @@ function getSesi($con)
         $("#theForm").submit(function(e) {
             console.log('submit');
             e.preventDefault();
+            
+             // BARU: Pastikan seluruh file selesai disiapkan
+            const isPreparing = Array.from(
+                fileStatus.values()
+            ).some(status => status === 'loading');
+
+            if (isPreparing) {
+                Swal.fire({
+                    icon: 'warning',
+                    title: 'Mohon tunggu',
+                    text: 'File masih disiapkan. Silakan coba lagi.'
+                });
+
+                return;
+            }
+
+
             let p1;
             let p2;
             let p4;
