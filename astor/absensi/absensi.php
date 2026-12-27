@@ -561,6 +561,7 @@ function getSesi($con)
 </div>
 
 <script>
+    const fileStatus = new Map();
     document.addEventListener('DOMContentLoaded', function() {
         const othersCheckbox = document.querySelector('input[value="others"]');
         const otherInput = document.getElementById('otherInput');
@@ -623,7 +624,7 @@ function getSesi($con)
         // Revisi untuk mengurangi ERR_UPLOAD_FILE_CHANGED
 
         const uploadBoxes = document.querySelectorAll('.upload-box');
-        const fileStatus = new Map();
+        
 
         const MAX_FILE_SIZE = 5 * 1024 * 1024;
 
